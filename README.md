@@ -6,6 +6,7 @@
 
 **Physics-Attributed Microenvironment Hypotheses Prevent Force-Field Overfitting in Natural-Language-Guided Multi-Point Protein Stability Editing**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24683173.svg)](https://doi.org/10.5281/zenodo.24683173)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](./LICENSE)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-green.svg)](https://www.python.org/)
@@ -203,6 +204,7 @@ If you find VeriThermo or its benchmarks useful in your research, please cite ou
   author  = {VeriThermo Authors},
   journal = {Briefings in Bioinformatics (Under Review)},
   year    = {2026},
-  url     = {https://github.com/kight687687-coder/VeriThermo}
+  url     = {https://github.com/kight687687-coder/VeriThermo},
+  doi     = {10.5281/zenodo.24683173}
 }
 ```
