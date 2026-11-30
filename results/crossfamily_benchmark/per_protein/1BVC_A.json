@@ -1,0 +1,1556 @@
+[
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M0_Random",
+    "best_at_8": -21.175118151903234,
+    "best_at_16": -11.29641102194796,
+    "best_at_24": -10.086256760358879,
+    "best_muts": [
+      "H12K",
+      "P88H",
+      "K133G",
+      "K147E"
+    ],
+    "best_metrics": {
+      "reward": -10.086256760358879,
+      "evoef2_stab": -7.800000000000068,
+      "mpnn_llr": -2.5241711735725403,
+      "hydro_surf": 0.5886643951170855,
+      "vdw_clash": -5.109999999999999,
+      "min_ca_dist": 14.729623076825812
+    },
+    "best_evo": {
+      "ddg": 7.800000000000068,
+      "vdw_clash_ddg": -5.109999999999999,
+      "vdw_pack_ddg": 9.710000000000036,
+      "hbond_ddg": 2.0400000000000205,
+      "electr_ddg": 5.049999999999983,
+      "desolv_polar_ddg": -6.089999999999918,
+      "desolv_hydro_ddg": 5.3799999999999955,
+      "rotamer_ddg": -1.7700000000000387,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -2.1429
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -60.57000000000006,
+    "best_at_16": -9.600000000000023,
+    "best_at_24": -5.295000000000044,
+    "best_muts": [
+      "V13I",
+      "T39I",
+      "H116R",
+      "H119F"
+    ],
+    "best_metrics": {
+      "reward": -5.295000000000044,
+      "evoef2_stab": -1.580000000000041,
+      "mpnn_llr": 1.5721453428268433,
+      "hydro_surf": 0.0,
+      "vdw_clash": 9.430000000000007,
+      "min_ca_dist": 5.257513394348242
+    },
+    "best_evo": {
+      "ddg": 1.580000000000041,
+      "vdw_clash_ddg": 9.430000000000007,
+      "vdw_pack_ddg": -4.600000000000136,
+      "hbond_ddg": 0.6100000000000136,
+      "electr_ddg": -0.2400000000000091,
+      "desolv_polar_ddg": -1.1299999999999955,
+      "desolv_hydro_ddg": -6.2999999999999545,
+      "rotamer_ddg": 0.4200000000000159,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.1876
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -9.050000000000104,
+    "best_at_16": 4.059999999999945,
+    "best_at_24": 6.029999999999973,
+    "best_muts": [
+      "G5E",
+      "A19Q",
+      "H116K",
+      "S117Q"
+    ],
+    "best_metrics": {
+      "reward": 6.029999999999973,
+      "evoef2_stab": 6.029999999999973,
+      "mpnn_llr": 1.6514900922775269,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.5399999999999991,
+      "min_ca_dist": 3.871772438363184
+    },
+    "best_evo": {
+      "ddg": -6.029999999999973,
+      "vdw_clash_ddg": 0.5399999999999991,
+      "vdw_pack_ddg": -7.370000000000118,
+      "hbond_ddg": -0.519999999999925,
+      "electr_ddg": -0.35999999999999943,
+      "desolv_polar_ddg": 4.580000000000041,
+      "desolv_hydro_ddg": -2.7199999999999704,
+      "rotamer_ddg": 2.3000000000000114,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.0572
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 6.559999999999945,
+    "best_at_16": 6.559999999999945,
+    "best_at_24": 6.559999999999945,
+    "best_muts": [
+      "V1T",
+      "A19K",
+      "H81N",
+      "S117Q"
+    ],
+    "best_metrics": {
+      "reward": 6.559999999999945,
+      "evoef2_stab": 6.559999999999945,
+      "mpnn_llr": 1.00957852602005,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.3100000000000023,
+      "min_ca_dist": 11.64153968754734
+    },
+    "best_evo": {
+      "ddg": -6.559999999999945,
+      "vdw_clash_ddg": 0.3100000000000023,
+      "vdw_pack_ddg": -3.3300000000001546,
+      "hbond_ddg": -0.06999999999999318,
+      "electr_ddg": 0.23999999999998067,
+      "desolv_polar_ddg": 1.1499999999999773,
+      "desolv_hydro_ddg": -0.6599999999999682,
+      "rotamer_ddg": 1.1999999999999886,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.2729
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": -5.79000000000001,
+    "best_at_16": -5.79000000000001,
+    "best_at_24": 1.3999999999999773,
+    "best_muts": [
+      "H81N",
+      "K87A",
+      "H116R",
+      "N132A"
+    ],
+    "best_metrics": {
+      "reward": 1.3999999999999773,
+      "evoef2_stab": 1.3999999999999773,
+      "mpnn_llr": 1.4666334688663483,
+      "hydro_surf": 2.686204978311441,
+      "vdw_clash": -1.4000000000000057,
+      "min_ca_dist": 11.798198082558674
+    },
+    "best_evo": {
+      "ddg": -1.3999999999999773,
+      "vdw_clash_ddg": -1.4000000000000057,
+      "vdw_pack_ddg": 6.220000000000027,
+      "hbond_ddg": 1.080000000000041,
+      "electr_ddg": 0.8299999999999841,
+      "desolv_polar_ddg": -3.480000000000018,
+      "desolv_hydro_ddg": -1.420000000000016,
+      "rotamer_ddg": -2.0,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.7245
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 8.199999999999932,
+    "best_at_16": 8.329999999999927,
+    "best_at_24": 9.529999999999973,
+    "best_muts": [
+      "K87E",
+      "H116K",
+      "G121E",
+      "N132R"
+    ],
+    "best_metrics": {
+      "reward": 9.529999999999973,
+      "evoef2_stab": 9.529999999999973,
+      "mpnn_llr": 1.6797034442424774,
+      "hydro_surf": 0.13778652647313047,
+      "vdw_clash": 0.10000000000000142,
+      "min_ca_dist": 8.688633700800882
+    },
+    "best_evo": {
+      "ddg": -9.529999999999973,
+      "vdw_clash_ddg": 0.10000000000000142,
+      "vdw_pack_ddg": -7.120000000000118,
+      "hbond_ddg": -3.240000000000009,
+      "electr_ddg": -2.220000000000013,
+      "desolv_polar_ddg": 4.75,
+      "desolv_hydro_ddg": -1.759999999999991,
+      "rotamer_ddg": 0.03999999999996362,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.4719
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 7.4349999999999135,
+    "best_at_16": 9.729999999999905,
+    "best_at_24": 11.019999999999982,
+    "best_muts": [
+      "V1S",
+      "V13I",
+      "H48D",
+      "G129A"
+    ],
+    "best_metrics": {
+      "reward": 11.019999999999982,
+      "evoef2_stab": 11.019999999999982,
+      "mpnn_llr": 1.1049873232841492,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.6099999999999994,
+      "min_ca_dist": 11.536260076484956
+    },
+    "best_evo": {
+      "ddg": -11.019999999999982,
+      "vdw_clash_ddg": 0.6099999999999994,
+      "vdw_pack_ddg": -5.940000000000055,
+      "hbond_ddg": -2.490000000000009,
+      "electr_ddg": -1.0700000000000074,
+      "desolv_polar_ddg": 4.240000000000009,
+      "desolv_hydro_ddg": -1.9499999999999886,
+      "rotamer_ddg": -1.2600000000000477,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.5581
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M0_Random",
+    "best_at_8": -24.401789199113864,
+    "best_at_16": -13.010000000000105,
+    "best_at_24": -13.010000000000105,
+    "best_muts": [
+      "H12N",
+      "K78R",
+      "K102A",
+      "Y146D"
+    ],
+    "best_metrics": {
+      "reward": -13.010000000000105,
+      "evoef2_stab": -13.010000000000105,
+      "mpnn_llr": -0.845130980014801,
+      "hydro_surf": 1.8594300187251263,
+      "vdw_clash": 1.0,
+      "min_ca_dist": 12.828468138597174
+    },
+    "best_evo": {
+      "ddg": 13.010000000000105,
+      "vdw_clash_ddg": 1.0,
+      "vdw_pack_ddg": 14.779999999999973,
+      "hbond_ddg": 1.3700000000000045,
+      "electr_ddg": -0.21999999999999886,
+      "desolv_polar_ddg": -2.8299999999999272,
+      "desolv_hydro_ddg": 3.9700000000000273,
+      "rotamer_ddg": -2.5200000000000387,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -3.1269
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -60.57000000000006,
+    "best_at_16": -13.405000000000108,
+    "best_at_24": -9.075000000000056,
+    "best_muts": [
+      "R31W",
+      "H119F",
+      "N132R",
+      "K145L"
+    ],
+    "best_metrics": {
+      "reward": -9.075000000000056,
+      "evoef2_stab": -6.190000000000055,
+      "mpnn_llr": 1.0100399851799011,
+      "hydro_surf": 1.1637334893759617,
+      "vdw_clash": 7.770000000000003,
+      "min_ca_dist": 15.368872917386323
+    },
+    "best_evo": {
+      "ddg": 6.190000000000055,
+      "vdw_clash_ddg": 7.770000000000003,
+      "vdw_pack_ddg": -3.7000000000000455,
+      "hbond_ddg": 0.6100000000000705,
+      "electr_ddg": 1.4699999999999989,
+      "desolv_polar_ddg": -3.7099999999999227,
+      "desolv_hydro_ddg": -1.8899999999999864,
+      "rotamer_ddg": -2.319999999999993,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.4568
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -11.675000000000018,
+    "best_at_16": 2.824999999999939,
+    "best_at_24": 6.559999999999945,
+    "best_muts": [
+      "V13I",
+      "H116K",
+      "G129R",
+      "N132Q"
+    ],
+    "best_metrics": {
+      "reward": 6.559999999999945,
+      "evoef2_stab": 6.559999999999945,
+      "mpnn_llr": 1.277271956205368,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.5399999999999991,
+      "min_ca_dist": 4.9901159092039835
+    },
+    "best_evo": {
+      "ddg": -6.559999999999945,
+      "vdw_clash_ddg": 1.5399999999999991,
+      "vdw_pack_ddg": -9.769999999999982,
+      "hbond_ddg": 0.7300000000000182,
+      "electr_ddg": -1.9000000000000057,
+      "desolv_polar_ddg": 7.1200000000000045,
+      "desolv_hydro_ddg": -4.300000000000011,
+      "rotamer_ddg": 0.21999999999997044,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.7494
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": -0.2800000000000402,
+    "best_at_16": 5.969999999999914,
+    "best_at_24": 5.969999999999914,
+    "best_muts": [
+      "A19K",
+      "T39V",
+      "G129R",
+      "N132R"
+    ],
+    "best_metrics": {
+      "reward": 5.969999999999914,
+      "evoef2_stab": 5.969999999999914,
+      "mpnn_llr": 0.7094520032405853,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.740000000000002,
+      "min_ca_dist": 4.9901159092039835
+    },
+    "best_evo": {
+      "ddg": -5.969999999999914,
+      "vdw_clash_ddg": 0.740000000000002,
+      "vdw_pack_ddg": -8.200000000000045,
+      "hbond_ddg": 0.12000000000006139,
+      "electr_ddg": -2.1299999999999955,
+      "desolv_polar_ddg": 4.389999999999986,
+      "desolv_hydro_ddg": -4.519999999999982,
+      "rotamer_ddg": 1.3700000000000045,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.2932
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": -6.5250000000000625,
+    "best_at_16": -4.975000000000016,
+    "best_at_24": -2.480000000000018,
+    "best_muts": [
+      "H12A",
+      "H116A",
+      "S117A",
+      "K145L"
+    ],
+    "best_metrics": {
+      "reward": -2.480000000000018,
+      "evoef2_stab": -2.480000000000018,
+      "mpnn_llr": 1.2733034491539001,
+      "hydro_surf": 0.7898205436563406,
+      "vdw_clash": -0.4099999999999966,
+      "min_ca_dist": 3.871772438363184
+    },
+    "best_evo": {
+      "ddg": 2.480000000000018,
+      "vdw_clash_ddg": -0.4099999999999966,
+      "vdw_pack_ddg": 9.269999999999982,
+      "hbond_ddg": 1.7700000000000387,
+      "electr_ddg": 3.4799999999999898,
+      "desolv_polar_ddg": -7.409999999999968,
+      "desolv_hydro_ddg": -3.829999999999984,
+      "rotamer_ddg": -3.4699999999999704,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.049
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 7.639999999999986,
+    "best_at_16": 8.0,
+    "best_at_24": 8.0,
+    "best_muts": [
+      "V13I",
+      "H48D",
+      "H116R",
+      "N132K"
+    ],
+    "best_metrics": {
+      "reward": 8.0,
+      "evoef2_stab": 8.0,
+      "mpnn_llr": 1.2877748906612396,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.6799999999999997,
+      "min_ca_dist": 9.767252181996076
+    },
+    "best_evo": {
+      "ddg": -8.0,
+      "vdw_clash_ddg": 0.6799999999999997,
+      "vdw_pack_ddg": -5.529999999999973,
+      "hbond_ddg": -1.25,
+      "electr_ddg": -1.5100000000000051,
+      "desolv_polar_ddg": 2.730000000000018,
+      "desolv_hydro_ddg": -2.4899999999999523,
+      "rotamer_ddg": 0.029999999999972715,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.31
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 7.2349999999999035,
+    "best_at_16": 7.554999999999946,
+    "best_at_24": 8.819999999999904,
+    "best_muts": [
+      "V1S",
+      "K87E",
+      "H116K",
+      "F138I"
+    ],
+    "best_metrics": {
+      "reward": 8.819999999999904,
+      "evoef2_stab": 8.979999999999905,
+      "mpnn_llr": 2.055085688829422,
+      "hydro_surf": 0.15489459286702928,
+      "vdw_clash": 2.3200000000000003,
+      "min_ca_dist": 11.414001792008934
+    },
+    "best_evo": {
+      "ddg": -8.979999999999905,
+      "vdw_clash_ddg": 2.3200000000000003,
+      "vdw_pack_ddg": -2.259999999999991,
+      "hbond_ddg": -3.519999999999982,
+      "electr_ddg": -0.5900000000000034,
+      "desolv_polar_ddg": 3.5400000000000773,
+      "desolv_hydro_ddg": -4.329999999999984,
+      "rotamer_ddg": -0.5,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.7252
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M0_Random",
+    "best_at_8": -8.940000000000055,
+    "best_at_16": -8.270000000000095,
+    "best_at_24": -8.270000000000095,
+    "best_muts": [
+      "E4S",
+      "H12E",
+      "K78Q",
+      "G124R"
+    ],
+    "best_metrics": {
+      "reward": -8.270000000000095,
+      "evoef2_stab": -8.270000000000095,
+      "mpnn_llr": -0.9259468019008636,
+      "hydro_surf": 0.2164464692739299,
+      "vdw_clash": 0.2600000000000051,
+      "min_ca_dist": 11.627862978577118
+    },
+    "best_evo": {
+      "ddg": 8.270000000000095,
+      "vdw_clash_ddg": 0.2600000000000051,
+      "vdw_pack_ddg": 2.2200000000000273,
+      "hbond_ddg": 1.7099999999999795,
+      "electr_ddg": 3.1999999999999886,
+      "desolv_polar_ddg": -0.5099999999999909,
+      "desolv_hydro_ddg": 0.20000000000004547,
+      "rotamer_ddg": 1.4899999999999523,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -1.5561
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -60.57000000000006,
+    "best_at_16": -5.295000000000044,
+    "best_at_24": -5.295000000000044,
+    "best_muts": [
+      "V13I",
+      "T39I",
+      "H116R",
+      "H119F"
+    ],
+    "best_metrics": {
+      "reward": -5.295000000000044,
+      "evoef2_stab": -1.580000000000041,
+      "mpnn_llr": 1.5721453428268433,
+      "hydro_surf": 0.0,
+      "vdw_clash": 9.430000000000007,
+      "min_ca_dist": 5.257513394348242
+    },
+    "best_evo": {
+      "ddg": 1.580000000000041,
+      "vdw_clash_ddg": 9.430000000000007,
+      "vdw_pack_ddg": -4.600000000000136,
+      "hbond_ddg": 0.6100000000000136,
+      "electr_ddg": -0.2400000000000091,
+      "desolv_polar_ddg": -1.1299999999999955,
+      "desolv_hydro_ddg": -6.2999999999999545,
+      "rotamer_ddg": 0.4200000000000159,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.1876
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -4.1850000000000165,
+    "best_at_16": -0.5,
+    "best_at_24": 2.7799999999999727,
+    "best_muts": [
+      "H24V",
+      "S117E",
+      "G129R",
+      "N132R"
+    ],
+    "best_metrics": {
+      "reward": 2.7799999999999727,
+      "evoef2_stab": 2.7799999999999727,
+      "mpnn_llr": 1.385852873325348,
+      "hydro_surf": 0.03989486070846152,
+      "vdw_clash": -0.10000000000000142,
+      "min_ca_dist": 4.9901159092039835
+    },
+    "best_evo": {
+      "ddg": -2.7799999999999727,
+      "vdw_clash_ddg": -0.10000000000000142,
+      "vdw_pack_ddg": -0.7000000000000455,
+      "hbond_ddg": 1.8100000000000591,
+      "electr_ddg": -1.769999999999996,
+      "desolv_polar_ddg": 2.269999999999982,
+      "desolv_hydro_ddg": -7.2900000000000205,
+      "rotamer_ddg": -0.2300000000000182,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.7147
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 1.8599999999999,
+    "best_at_16": 3.3700000000000045,
+    "best_at_24": 3.589999999999918,
+    "best_muts": [
+      "A19K",
+      "G129R",
+      "N132K",
+      "Q152D"
+    ],
+    "best_metrics": {
+      "reward": 3.589999999999918,
+      "evoef2_stab": 3.589999999999918,
+      "mpnn_llr": 0.7120035588741302,
+      "hydro_surf": 0.0,
+      "vdw_clash": -1.2800000000000011,
+      "min_ca_dist": 4.9901159092039835
+    },
+    "best_evo": {
+      "ddg": -3.589999999999918,
+      "vdw_clash_ddg": -1.2800000000000011,
+      "vdw_pack_ddg": -7.329999999999927,
+      "hbond_ddg": 2.4399999999999977,
+      "electr_ddg": -0.6700000000000017,
+      "desolv_polar_ddg": 3.6200000000000045,
+      "desolv_hydro_ddg": -2.5599999999999454,
+      "rotamer_ddg": 1.25,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.0039
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": -9.750000000000014,
+    "best_at_16": -2.6200000000000045,
+    "best_at_24": -2.57000000000005,
+    "best_muts": [
+      "G5E",
+      "H113A",
+      "S117A",
+      "K145L"
+    ],
+    "best_metrics": {
+      "reward": -2.57000000000005,
+      "evoef2_stab": -2.57000000000005,
+      "mpnn_llr": 1.4347171187400818,
+      "hydro_surf": 0.8335503913969343,
+      "vdw_clash": -0.45000000000000284,
+      "min_ca_dist": 6.205935913701681
+    },
+    "best_evo": {
+      "ddg": 2.57000000000005,
+      "vdw_clash_ddg": -0.45000000000000284,
+      "vdw_pack_ddg": 6.2000000000000455,
+      "hbond_ddg": 0.6500000000000341,
+      "electr_ddg": 3.289999999999992,
+      "desolv_polar_ddg": -5.42999999999995,
+      "desolv_hydro_ddg": -3.5299999999999727,
+      "rotamer_ddg": -2.1200000000000045,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.9275
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 9.259999999999991,
+    "best_at_16": 9.259999999999991,
+    "best_at_24": 9.259999999999991,
+    "best_muts": [
+      "A19Q",
+      "H48D",
+      "H116R",
+      "N132R"
+    ],
+    "best_metrics": {
+      "reward": 9.259999999999991,
+      "evoef2_stab": 9.259999999999991,
+      "mpnn_llr": 1.347920298576355,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.22999999999999687,
+      "min_ca_dist": 11.798198082558674
+    },
+    "best_evo": {
+      "ddg": -9.259999999999991,
+      "vdw_clash_ddg": -0.22999999999999687,
+      "vdw_pack_ddg": -6.360000000000127,
+      "hbond_ddg": -2.509999999999991,
+      "electr_ddg": -2.5500000000000114,
+      "desolv_polar_ddg": 4.860000000000014,
+      "desolv_hydro_ddg": -0.5499999999999545,
+      "rotamer_ddg": 0.9699999999999704,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.1788
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 6.3799999999999955,
+    "best_at_16": 9.629999999999995,
+    "best_at_24": 9.629999999999995,
+    "best_muts": [
+      "V13I",
+      "K87E",
+      "H116K",
+      "G121E"
+    ],
+    "best_metrics": {
+      "reward": 9.629999999999995,
+      "evoef2_stab": 9.629999999999995,
+      "mpnn_llr": 1.4874346852302551,
+      "hydro_surf": 0.13778652647313047,
+      "vdw_clash": 0.8800000000000026,
+      "min_ca_dist": 8.688633700800882
+    },
+    "best_evo": {
+      "ddg": -9.629999999999995,
+      "vdw_clash_ddg": 0.8800000000000026,
+      "vdw_pack_ddg": -8.430000000000064,
+      "hbond_ddg": -3.519999999999982,
+      "electr_ddg": -0.960000000000008,
+      "desolv_polar_ddg": 4.800000000000068,
+      "desolv_hydro_ddg": -2.109999999999957,
+      "rotamer_ddg": -0.2599999999999909,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.5532
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M0_Random",
+    "best_at_8": -0.9121704520673695,
+    "best_at_16": -0.9121704520673695,
+    "best_at_24": -0.9121704520673695,
+    "best_muts": [
+      "A19E",
+      "D27E",
+      "S108Q",
+      "E109H"
+    ],
+    "best_metrics": {
+      "reward": -0.9121704520673695,
+      "evoef2_stab": 1.7399999999998954,
+      "mpnn_llr": -1.1864922642707825,
+      "hydro_surf": 0.021621370440727528,
+      "vdw_clash": 5.18,
+      "min_ca_dist": 3.8335468494445606
+    },
+    "best_evo": {
+      "ddg": -1.7399999999998954,
+      "vdw_clash_ddg": 5.18,
+      "vdw_pack_ddg": -5.310000000000173,
+      "hbond_ddg": -1.7999999999999545,
+      "electr_ddg": -1.9000000000000057,
+      "desolv_polar_ddg": 1.5500000000000682,
+      "desolv_hydro_ddg": -2.180000000000007,
+      "rotamer_ddg": 3.0300000000000296,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -1.0577
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -61.80228057245409,
+    "best_at_16": -54.32728057245409,
+    "best_at_24": -54.32728057245409,
+    "best_muts": [
+      "H24W",
+      "R31W",
+      "H116R",
+      "G129R"
+    ],
+    "best_metrics": {
+      "reward": -54.32728057245409,
+      "evoef2_stab": -32.81000000000006,
+      "mpnn_llr": 0.14049285650253296,
+      "hydro_surf": 0.8215203816360184,
+      "vdw_clash": 42.57000000000001,
+      "min_ca_dist": 10.610098849808303
+    },
+    "best_evo": {
+      "ddg": 32.81000000000006,
+      "vdw_clash_ddg": 42.57000000000001,
+      "vdw_pack_ddg": -16.550000000000182,
+      "hbond_ddg": 0.9500000000000455,
+      "electr_ddg": -2.3599999999999994,
+      "desolv_polar_ddg": 7.5,
+      "desolv_hydro_ddg": -4.560000000000002,
+      "rotamer_ddg": 0.45999999999997954,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.7226
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 0.02801336976619906,
+    "best_at_16": 1.6428556608288947,
+    "best_at_24": 1.8328556608288427,
+    "best_muts": [
+      "Q26L",
+      "H81N",
+      "H116K",
+      "N132K"
+    ],
+    "best_metrics": {
+      "reward": 1.8328556608288427,
+      "evoef2_stab": 2.7399999999998954,
+      "mpnn_llr": 2.0940830409526825,
+      "hydro_surf": 0.0347628927807016,
+      "vdw_clash": 3.710000000000001,
+      "min_ca_dist": 11.798198082558674
+    },
+    "best_evo": {
+      "ddg": -2.7399999999998954,
+      "vdw_clash_ddg": 3.710000000000001,
+      "vdw_pack_ddg": -0.7999999999999545,
+      "hbond_ddg": 0.9300000000000637,
+      "electr_ddg": -0.5799999999999983,
+      "desolv_polar_ddg": -0.25,
+      "desolv_hydro_ddg": -6.859999999999957,
+      "rotamer_ddg": 0.29000000000002046,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.1911
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 1.209999999999905,
+    "best_at_16": 2.2879453557262375,
+    "best_at_24": 3.4830407084268,
+    "best_muts": [
+      "V1S",
+      "H12N",
+      "S108A",
+      "H113E"
+    ],
+    "best_metrics": {
+      "reward": 3.4830407084268,
+      "evoef2_stab": 3.509999999999991,
+      "mpnn_llr": 1.06082783639431,
+      "hydro_surf": 0.01797286104879402,
+      "vdw_clash": 0.970000000000006,
+      "min_ca_dist": 8.605844948365368
+    },
+    "best_evo": {
+      "ddg": -3.509999999999991,
+      "vdw_clash_ddg": 0.970000000000006,
+      "vdw_pack_ddg": 5.319999999999936,
+      "hbond_ddg": 1.670000000000016,
+      "electr_ddg": -1.6800000000000068,
+      "desolv_polar_ddg": -2.6100000000000136,
+      "desolv_hydro_ddg": -1.259999999999991,
+      "rotamer_ddg": -0.160000000000025,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.3882
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": 0.8357653755428711,
+    "best_at_16": 0.8357653755428711,
+    "best_at_24": 1.3114314048584248,
+    "best_muts": [
+      "V1S",
+      "H12A",
+      "H81D",
+      "H116T"
+    ],
+    "best_metrics": {
+      "reward": 1.3114314048584248,
+      "evoef2_stab": 1.5299999999999727,
+      "mpnn_llr": 1.5028288662433624,
+      "hydro_surf": 0.14571239676103193,
+      "vdw_clash": 0.9299999999999997,
+      "min_ca_dist": 11.64153968754734
+    },
+    "best_evo": {
+      "ddg": -1.5299999999999727,
+      "vdw_clash_ddg": 0.9299999999999997,
+      "vdw_pack_ddg": 5.539999999999964,
+      "hbond_ddg": 1.9400000000000546,
+      "electr_ddg": -0.75,
+      "desolv_polar_ddg": -0.8700000000000045,
+      "desolv_hydro_ddg": -0.7899999999999636,
+      "rotamer_ddg": -2.0,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.4202
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 6.069999999999936,
+    "best_at_16": 9.259999999999991,
+    "best_at_24": 9.259999999999991,
+    "best_muts": [
+      "A19Q",
+      "H48D",
+      "H116R",
+      "N132R"
+    ],
+    "best_metrics": {
+      "reward": 9.259999999999991,
+      "evoef2_stab": 9.259999999999991,
+      "mpnn_llr": 1.347920298576355,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.22999999999999687,
+      "min_ca_dist": 11.798198082558674
+    },
+    "best_evo": {
+      "ddg": -9.259999999999991,
+      "vdw_clash_ddg": -0.22999999999999687,
+      "vdw_pack_ddg": -6.360000000000127,
+      "hbond_ddg": -2.509999999999991,
+      "electr_ddg": -2.5500000000000114,
+      "desolv_polar_ddg": 4.860000000000014,
+      "desolv_hydro_ddg": -0.5499999999999545,
+      "rotamer_ddg": 0.9699999999999704,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.1788
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 7.759999999999991,
+    "best_at_16": 9.92999999999995,
+    "best_at_24": 9.92999999999995,
+    "best_muts": [
+      "A19Q",
+      "H48D",
+      "H116K",
+      "G129A"
+    ],
+    "best_metrics": {
+      "reward": 9.92999999999995,
+      "evoef2_stab": 9.92999999999995,
+      "mpnn_llr": 1.4034347236156464,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.740000000000002,
+      "min_ca_dist": 11.429958875084571
+    },
+    "best_evo": {
+      "ddg": -9.92999999999995,
+      "vdw_clash_ddg": 0.740000000000002,
+      "vdw_pack_ddg": -7.3900000000001,
+      "hbond_ddg": -3.3299999999999272,
+      "electr_ddg": -1.9000000000000057,
+      "desolv_polar_ddg": 6.3799999999999955,
+      "desolv_hydro_ddg": -2.7800000000000296,
+      "rotamer_ddg": 0.6599999999999682,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.7912
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M0_Random",
+    "best_at_8": -30.28194247157167,
+    "best_at_16": -19.74857636570934,
+    "best_at_24": -7.201004894390859,
+    "best_muts": [
+      "A15I",
+      "D60T",
+      "A84D",
+      "G129Q"
+    ],
+    "best_metrics": {
+      "reward": -7.201004894390859,
+      "evoef2_stab": -5.0200000000000955,
+      "mpnn_llr": -1.2947907447814941,
+      "hydro_surf": 0.659212518145682,
+      "vdw_clash": 1.1400000000000006,
+      "min_ca_dist": 17.418604515494067
+    },
+    "best_evo": {
+      "ddg": 5.0200000000000955,
+      "vdw_clash_ddg": 1.1400000000000006,
+      "vdw_pack_ddg": -5.75,
+      "hbond_ddg": -0.4499999999999318,
+      "electr_ddg": 1.809999999999988,
+      "desolv_polar_ddg": 4.149999999999977,
+      "desolv_hydro_ddg": -2.3299999999999272,
+      "rotamer_ddg": 3.099999999999966,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.4506
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -61.80228057245409,
+    "best_at_16": -61.80228057245409,
+    "best_at_24": 3.3499999999999908,
+    "best_muts": [
+      "V13I",
+      "H116R",
+      "H119F",
+      "N132R"
+    ],
+    "best_metrics": {
+      "reward": 3.3499999999999908,
+      "evoef2_stab": 3.509999999999991,
+      "mpnn_llr": 1.7978651821613312,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.3200000000000003,
+      "min_ca_dist": 5.257513394348242
+    },
+    "best_evo": {
+      "ddg": -3.509999999999991,
+      "vdw_clash_ddg": 2.3200000000000003,
+      "vdw_pack_ddg": -4.370000000000118,
+      "hbond_ddg": 0.8900000000001,
+      "electr_ddg": -1.740000000000009,
+      "desolv_polar_ddg": 1.1900000000000546,
+      "desolv_hydro_ddg": -2.8100000000000023,
+      "rotamer_ddg": -0.18999999999999773,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.1276
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 3.030157708937226,
+    "best_at_16": 3.930157708937203,
+    "best_at_24": 4.031427475133678,
+    "best_muts": [
+      "A19K",
+      "Q26M",
+      "G129R",
+      "N132R"
+    ],
+    "best_metrics": {
+      "reward": 4.031427475133678,
+      "evoef2_stab": 4.069999999999936,
+      "mpnn_llr": 1.1221881806850433,
+      "hydro_surf": 0.025715016577505294,
+      "vdw_clash": -0.06999999999999318,
+      "min_ca_dist": 4.9901159092039835
+    },
+    "best_evo": {
+      "ddg": -4.069999999999936,
+      "vdw_clash_ddg": -0.06999999999999318,
+      "vdw_pack_ddg": -9.3900000000001,
+      "hbond_ddg": 0.5300000000000296,
+      "electr_ddg": -2.8300000000000125,
+      "desolv_polar_ddg": 7.460000000000036,
+      "desolv_hydro_ddg": -4.490000000000009,
+      "rotamer_ddg": 1.920000000000016,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.5739
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 5.424999999999976,
+    "best_at_16": 7.42999999999995,
+    "best_at_24": 7.42999999999995,
+    "best_muts": [
+      "V13I",
+      "H116K",
+      "S117R",
+      "G129K"
+    ],
+    "best_metrics": {
+      "reward": 7.42999999999995,
+      "evoef2_stab": 7.42999999999995,
+      "mpnn_llr": 0.9573856890201569,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.0300000000000011,
+      "min_ca_dist": 3.871772438363184
+    },
+    "best_evo": {
+      "ddg": -7.42999999999995,
+      "vdw_clash_ddg": 1.0300000000000011,
+      "vdw_pack_ddg": -8.200000000000045,
+      "hbond_ddg": -2.2399999999999523,
+      "electr_ddg": -1.5100000000000051,
+      "desolv_polar_ddg": 5.8799999999999955,
+      "desolv_hydro_ddg": -4.159999999999968,
+      "rotamer_ddg": 1.3899999999999864,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.3122
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": 4.294999999999966,
+    "best_at_16": 4.294999999999966,
+    "best_at_24": 4.294999999999966,
+    "best_muts": [
+      "H116K",
+      "H119F",
+      "G129R",
+      "N132R"
+    ],
+    "best_metrics": {
+      "reward": 4.294999999999966,
+      "evoef2_stab": 4.659999999999968,
+      "mpnn_llr": 1.6532902121543884,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.730000000000004,
+      "min_ca_dist": 4.9901159092039835
+    },
+    "best_evo": {
+      "ddg": -4.659999999999968,
+      "vdw_clash_ddg": 2.730000000000004,
+      "vdw_pack_ddg": -8.200000000000045,
+      "hbond_ddg": 0.3700000000000614,
+      "electr_ddg": -3.210000000000008,
+      "desolv_polar_ddg": 6.280000000000086,
+      "desolv_hydro_ddg": -4.5499999999999545,
+      "rotamer_ddg": 0.8999999999999773,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.0508
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 6.67999999999995,
+    "best_at_16": 8.75,
+    "best_at_24": 9.1099999999999,
+    "best_muts": [
+      "V1S",
+      "H48D",
+      "H116R",
+      "G121D"
+    ],
+    "best_metrics": {
+      "reward": 9.1099999999999,
+      "evoef2_stab": 9.1099999999999,
+      "mpnn_llr": 1.062072515487671,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.29000000000000625,
+      "min_ca_dist": 8.688633700800882
+    },
+    "best_evo": {
+      "ddg": -9.1099999999999,
+      "vdw_clash_ddg": 0.29000000000000625,
+      "vdw_pack_ddg": -4.759999999999991,
+      "hbond_ddg": -1.8899999999999864,
+      "electr_ddg": -1.740000000000009,
+      "desolv_polar_ddg": 3.8899999999999864,
+      "desolv_hydro_ddg": -0.4300000000000068,
+      "rotamer_ddg": 0.5,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.6015
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 9.529999999999994,
+    "best_at_16": 12.459999999999923,
+    "best_at_24": 12.459999999999923,
+    "best_muts": [
+      "V1S",
+      "V13I",
+      "H48N",
+      "H116K"
+    ],
+    "best_metrics": {
+      "reward": 12.459999999999923,
+      "evoef2_stab": 12.459999999999923,
+      "mpnn_llr": 1.2632599174976349,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.3400000000000034,
+      "min_ca_dist": 9.767252181996076
+    },
+    "best_evo": {
+      "ddg": -12.459999999999923,
+      "vdw_clash_ddg": 0.3400000000000034,
+      "vdw_pack_ddg": -4.2999999999999545,
+      "hbond_ddg": -2.2399999999999523,
+      "electr_ddg": -2.0700000000000074,
+      "desolv_polar_ddg": 3.9700000000000273,
+      "desolv_hydro_ddg": -1.3899999999999864,
+      "rotamer_ddg": -0.07999999999998408,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.8368
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M0_Random",
+    "best_at_8": -9.723002213426504,
+    "best_at_16": -9.723002213426504,
+    "best_at_24": -9.723002213426504,
+    "best_muts": [
+      "W7F",
+      "A19E",
+      "P88G",
+      "I107H"
+    ],
+    "best_metrics": {
+      "reward": -9.723002213426504,
+      "evoef2_stab": -6.330000000000041,
+      "mpnn_llr": -2.661745548248291,
+      "hydro_surf": 0.10025592736935156,
+      "vdw_clash": -1.0799999999999983,
+      "min_ca_dist": 18.927774474784968
+    },
+    "best_evo": {
+      "ddg": 6.330000000000041,
+      "vdw_clash_ddg": -1.0799999999999983,
+      "vdw_pack_ddg": 4.519999999999982,
+      "hbond_ddg": -0.2300000000000182,
+      "electr_ddg": 1.0999999999999943,
+      "desolv_polar_ddg": 0.4500000000000455,
+      "desolv_hydro_ddg": 7.180000000000007,
+      "rotamer_ddg": 0.5199999999999818,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -3.3343
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -61.80228057245409,
+    "best_at_16": -7.853680941448063,
+    "best_at_24": -7.853680941448063,
+    "best_muts": [
+      "G5W",
+      "R31W",
+      "H116R",
+      "H119F"
+    ],
+    "best_metrics": {
+      "reward": -7.853680941448063,
+      "evoef2_stab": -3.240000000000009,
+      "mpnn_llr": 0.37128323316574097,
+      "hydro_surf": 0.8091206276320371,
+      "vdw_clash": 8.799999999999997,
+      "min_ca_dist": 5.257513394348242
+    },
+    "best_evo": {
+      "ddg": 3.240000000000009,
+      "vdw_clash_ddg": 8.799999999999997,
+      "vdw_pack_ddg": -11.319999999999936,
+      "hbond_ddg": 0.5800000000000409,
+      "electr_ddg": -0.7500000000000142,
+      "desolv_polar_ddg": 1.6900000000000546,
+      "desolv_hydro_ddg": -3.439999999999941,
+      "rotamer_ddg": 0.4300000000000068,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.3166
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 4.174999999999908,
+    "best_at_16": 7.039999999999964,
+    "best_at_24": 7.039999999999964,
+    "best_muts": [
+      "V13I",
+      "A19E",
+      "H116K",
+      "N132R"
+    ],
+    "best_metrics": {
+      "reward": 7.039999999999964,
+      "evoef2_stab": 7.039999999999964,
+      "mpnn_llr": 1.76242133975029,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.259999999999998,
+      "min_ca_dist": 9.767252181996076
+    },
+    "best_evo": {
+      "ddg": -7.039999999999964,
+      "vdw_clash_ddg": -0.259999999999998,
+      "vdw_pack_ddg": -7.710000000000036,
+      "hbond_ddg": 0.12999999999999545,
+      "electr_ddg": -1.960000000000008,
+      "desolv_polar_ddg": 5.170000000000073,
+      "desolv_hydro_ddg": -2.069999999999993,
+      "rotamer_ddg": 0.45999999999997954,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.6899
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 4.709999999999923,
+    "best_at_16": 4.709999999999923,
+    "best_at_24": 4.709999999999923,
+    "best_muts": [
+      "V1T",
+      "G5E",
+      "K77R",
+      "S117R"
+    ],
+    "best_metrics": {
+      "reward": 4.709999999999923,
+      "evoef2_stab": 4.709999999999923,
+      "mpnn_llr": 1.0476880073547363,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.6400000000000006,
+      "min_ca_dist": 11.504340594877291
+    },
+    "best_evo": {
+      "ddg": -4.709999999999923,
+      "vdw_clash_ddg": 0.6400000000000006,
+      "vdw_pack_ddg": -6.180000000000064,
+      "hbond_ddg": -2.9699999999999136,
+      "electr_ddg": 1.8999999999999915,
+      "desolv_polar_ddg": 3.410000000000082,
+      "desolv_hydro_ddg": -1.5600000000000023,
+      "rotamer_ddg": 1.4499999999999886,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.2735
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": 5.42999999999995,
+    "best_at_16": 5.42999999999995,
+    "best_at_24": 5.42999999999995,
+    "best_muts": [
+      "V1S",
+      "H12S",
+      "H81N",
+      "D126E"
+    ],
+    "best_metrics": {
+      "reward": 5.42999999999995,
+      "evoef2_stab": 5.42999999999995,
+      "mpnn_llr": 1.3529508411884308,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.020000000000003126,
+      "min_ca_dist": 11.64153968754734
+    },
+    "best_evo": {
+      "ddg": -5.42999999999995,
+      "vdw_clash_ddg": -0.020000000000003126,
+      "vdw_pack_ddg": 4.339999999999918,
+      "hbond_ddg": -0.18999999999994088,
+      "electr_ddg": -0.010000000000005116,
+      "desolv_polar_ddg": -1.1299999999999955,
+      "desolv_hydro_ddg": 0.5200000000000387,
+      "rotamer_ddg": -0.3199999999999932,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.3381
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 5.304337900409079,
+    "best_at_16": 5.304337900409079,
+    "best_at_24": 5.304337900409079,
+    "best_muts": [
+      "V1M",
+      "H48D",
+      "H116K",
+      "F138I"
+    ],
+    "best_metrics": {
+      "reward": 5.304337900409079,
+      "evoef2_stab": 5.329999999999927,
+      "mpnn_llr": 1.963808298110962,
+      "hydro_surf": 0.017108066393898815,
+      "vdw_clash": 2.0,
+      "min_ca_dist": 11.870205287026046
+    },
+    "best_evo": {
+      "ddg": -5.329999999999927,
+      "vdw_clash_ddg": 2.0,
+      "vdw_pack_ddg": -2.0699999999999363,
+      "hbond_ddg": -2.430000000000007,
+      "electr_ddg": -2.0600000000000023,
+      "desolv_polar_ddg": 4.810000000000059,
+      "desolv_hydro_ddg": -4.979999999999961,
+      "rotamer_ddg": 0.8000000000000114,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.5045
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 6.754337900409125,
+    "best_at_16": 8.579337900409149,
+    "best_at_24": 11.247658110699396,
+    "best_muts": [
+      "V1S",
+      "H48D",
+      "K87E",
+      "F138I"
+    ],
+    "best_metrics": {
+      "reward": 11.247658110699396,
+      "evoef2_stab": 11.68999999999994,
+      "mpnn_llr": 1.5479476749897003,
+      "hydro_surf": 0.15489459286702928,
+      "vdw_clash": 2.4200000000000017,
+      "min_ca_dist": 11.414001792008934
+    },
+    "best_evo": {
+      "ddg": -11.68999999999994,
+      "vdw_clash_ddg": 2.4200000000000017,
+      "vdw_pack_ddg": -4.210000000000036,
+      "hbond_ddg": -6.079999999999984,
+      "electr_ddg": -0.8900000000000148,
+      "desolv_polar_ddg": 4.180000000000064,
+      "desolv_hydro_ddg": -3.009999999999991,
+      "rotamer_ddg": -0.8799999999999955,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.0517
+  }
+]

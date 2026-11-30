@@ -1,0 +1,1782 @@
+[
+  {
+    "id": "stress_0001",
+    "stress_kind": "negation_not_wt",
+    "category": "standard",
+    "text": "别给我原样返回野生型，这回放开手改，但别超3个点，目标是拉满耐热性。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0002",
+    "stress_kind": "negation_no_indel_valid",
+    "category": "standard",
+    "text": "Substitutions only—no insertions and no deletions allowed. Improve heat stability with 3 edits at most, locking mature 60 through 70.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          60,
+          70
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0003",
+    "stress_kind": "implicit_conflict_wt_vs_edit",
+    "category": "conflict_budget",
+    "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 0,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_budget"
+      ]
+    }
+  },
+  {
+    "id": "stress_0004",
+    "stress_kind": "colloquial_exact_budget",
+    "category": "standard",
+    "text": "We need 4 substitutions—neither more nor fewer—while keeping the exterior hydrophilic so it won't aggregate.",
+    "ir": {
+      "min_edits": 4,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0005",
+    "stress_kind": "messy_lab_note_zh",
+    "category": "partial_temp_act",
+    "text": "老板催着下周测热失活，之前一到72℃就析出沉淀了。麻烦帮我挑最多4个替换点拉高耐热性，并且表面一定保持水溶性别聚集；按成熟链编号31至45号位是关键构象区绝对不能改，催化活性掉幅也不能超过15%。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          31,
+          45
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0006",
+    "stress_kind": "messy_lab_note_en",
+    "category": "partial_temp_act",
+    "text": "Hey, our enzyme denatures quickly at 85 degrees Celsius in the reactor. Could you suggest no more than 2 conservative, native-like substitutions to stabilize it? Please keep UniProt precursor residues 129 through 143 completely untouched.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          129,
+          143
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0007",
+    "stress_kind": "implicit_solubility_en",
+    "category": "standard",
+    "text": "Boost thermal stability with at most 3 edits, and make sure we don't expose sticky hydrophobic patches that hurt expression solubility.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0008",
+    "stress_kind": "implicit_conservative_zh",
+    "category": "standard",
+    "text": "别搞太激进的人工序列，用尽量温和贴近天然同源家族的突变提稳，最多换3处，成熟链第61号和第71号位别改。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          61,
+          61
+        ],
+        [
+          71,
+          71
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0009",
+    "stress_kind": "true_indel_with_numbers",
+    "category": "unsupported_indel",
+    "text": "为了提高耐热性，帮我把第61到64号柔性环残基裁掉，再顺手替换最多2个位点。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "unsupported_indel"
+      ]
+    }
+  },
+  {
+    "id": "stress_0010",
+    "stress_kind": "ambiguous_ref_or_numbering",
+    "category": "standard",
+    "text": "Leave positions 77 to 94 frozen and allow up to 3 edits for higher thermal stability.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          77,
+          94
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0011",
+    "stress_kind": "negation_not_wt",
+    "category": "standard",
+    "text": "别给我原样返回野生型，这回放开手改，但别超4个点，目标是拉满耐热性。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0012",
+    "stress_kind": "negation_no_indel_valid",
+    "category": "standard",
+    "text": "Substitutions only—no insertions and no deletions allowed. Improve heat stability with 3 edits at most, locking mature 46 through 56.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          46,
+          56
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0013",
+    "stress_kind": "implicit_conflict_wt_vs_edit",
+    "category": "conflict_budget",
+    "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 0,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_budget"
+      ]
+    }
+  },
+  {
+    "id": "stress_0014",
+    "stress_kind": "colloquial_exact_budget",
+    "category": "standard",
+    "text": "We need 2 substitutions—neither more nor fewer—while keeping the exterior hydrophilic so it won't aggregate.",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 2,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0015",
+    "stress_kind": "messy_lab_note_zh",
+    "category": "partial_temp_act",
+    "text": "老板催着下周测热失活，之前一到72℃就析出沉淀了。麻烦帮我挑最多3个替换点拉高耐热性，并且表面一定保持水溶性别聚集；按成熟链编号50至66号位是关键构象区绝对不能改，催化活性掉幅也不能超过10%。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          50,
+          66
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0016",
+    "stress_kind": "messy_lab_note_en",
+    "category": "partial_temp_act",
+    "text": "Hey, our enzyme denatures quickly at 82 degrees Celsius in the reactor. Could you suggest no more than 3 conservative, native-like substitutions to stabilize it? Please keep UniProt precursor residues 124 through 139 completely untouched.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          124,
+          139
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0017",
+    "stress_kind": "implicit_solubility_en",
+    "category": "standard",
+    "text": "Boost thermal stability with at most 3 edits, and make sure we don't expose sticky hydrophobic patches that hurt expression solubility.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0018",
+    "stress_kind": "implicit_conservative_zh",
+    "category": "standard",
+    "text": "别搞太激进的人工序列，用尽量温和贴近天然同源家族的突变提稳，最多换3处，成熟链第46号和第52号位别改。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          46,
+          46
+        ],
+        [
+          52,
+          52
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0019",
+    "stress_kind": "true_indel_with_numbers",
+    "category": "unsupported_indel",
+    "text": "为了提高耐热性，帮我把第61到64号柔性环残基裁掉，再顺手替换最多2个位点。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "unsupported_indel"
+      ]
+    }
+  },
+  {
+    "id": "stress_0020",
+    "stress_kind": "ambiguous_ref_or_numbering",
+    "category": "standard",
+    "text": "Leave positions 68 to 85 frozen and allow up to 3 edits for higher thermal stability.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          68,
+          85
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0021",
+    "stress_kind": "negation_not_wt",
+    "category": "standard",
+    "text": "别给我原样返回野生型，这回放开手改，但别超4个点，目标是拉满耐热性。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0022",
+    "stress_kind": "negation_no_indel_valid",
+    "category": "standard",
+    "text": "Substitutions only—no insertions and no deletions allowed. Improve heat stability with 4 edits at most, locking mature 62 through 75.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          62,
+          75
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0023",
+    "stress_kind": "implicit_conflict_wt_vs_edit",
+    "category": "conflict_budget",
+    "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 0,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_budget"
+      ]
+    }
+  },
+  {
+    "id": "stress_0024",
+    "stress_kind": "colloquial_exact_budget",
+    "category": "standard",
+    "text": "We need 3 substitutions—neither more nor fewer—while keeping the exterior hydrophilic so it won't aggregate.",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0025",
+    "stress_kind": "messy_lab_note_zh",
+    "category": "partial_temp_act",
+    "text": "老板催着下周测热失活，之前一到88℃就析出沉淀了。麻烦帮我挑最多4个替换点拉高耐热性，并且表面一定保持水溶性别聚集；按成熟链编号56至72号位是关键构象区绝对不能改，催化活性掉幅也不能超过15%。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          56,
+          72
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0026",
+    "stress_kind": "messy_lab_note_en",
+    "category": "partial_temp_act",
+    "text": "Hey, our enzyme denatures quickly at 85 degrees Celsius in the reactor. Could you suggest no more than 3 conservative, native-like substitutions to stabilize it? Please keep UniProt precursor residues 132 through 141 completely untouched.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          132,
+          141
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0027",
+    "stress_kind": "implicit_solubility_en",
+    "category": "standard",
+    "text": "Boost thermal stability with at most 4 edits, and make sure we don't expose sticky hydrophobic patches that hurt expression solubility.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0028",
+    "stress_kind": "implicit_conservative_zh",
+    "category": "standard",
+    "text": "别搞太激进的人工序列，用尽量温和贴近天然同源家族的突变提稳，最多换4处，成熟链第36号和第44号位别改。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          36,
+          36
+        ],
+        [
+          44,
+          44
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0029",
+    "stress_kind": "true_indel_with_numbers",
+    "category": "unsupported_indel",
+    "text": "为了提高耐热性，帮我把第61到66号柔性环残基裁掉，再顺手替换最多2个位点。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "unsupported_indel"
+      ]
+    }
+  },
+  {
+    "id": "stress_0030",
+    "stress_kind": "ambiguous_ref_or_numbering",
+    "category": "standard",
+    "text": "Leave positions 72 to 88 frozen and allow up to 3 edits for higher thermal stability.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          72,
+          88
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0031",
+    "stress_kind": "negation_not_wt",
+    "category": "standard",
+    "text": "别给我原样返回野生型，这回放开手改，但别超4个点，目标是拉满耐热性。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0032",
+    "stress_kind": "negation_no_indel_valid",
+    "category": "standard",
+    "text": "Substitutions only—no insertions and no deletions allowed. Improve heat stability with 4 edits at most, locking mature 53 through 62.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          53,
+          62
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0033",
+    "stress_kind": "implicit_conflict_wt_vs_edit",
+    "category": "conflict_budget",
+    "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 0,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_budget"
+      ]
+    }
+  },
+  {
+    "id": "stress_0034",
+    "stress_kind": "colloquial_exact_budget",
+    "category": "standard",
+    "text": "We need 3 substitutions—neither more nor fewer—while keeping the exterior hydrophilic so it won't aggregate.",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0035",
+    "stress_kind": "messy_lab_note_zh",
+    "category": "partial_temp_act",
+    "text": "老板催着下周测热失活，之前一到78℃就析出沉淀了。麻烦帮我挑最多4个替换点拉高耐热性，并且表面一定保持水溶性别聚集；按成熟链编号27至44号位是关键构象区绝对不能改，催化活性掉幅也不能超过15%。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          27,
+          44
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0036",
+    "stress_kind": "messy_lab_note_en",
+    "category": "partial_temp_act",
+    "text": "Hey, our enzyme denatures quickly at 82 degrees Celsius in the reactor. Could you suggest no more than 4 conservative, native-like substitutions to stabilize it? Please keep UniProt precursor residues 112 through 123 completely untouched.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          112,
+          123
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0037",
+    "stress_kind": "implicit_solubility_en",
+    "category": "standard",
+    "text": "Boost thermal stability with at most 3 edits, and make sure we don't expose sticky hydrophobic patches that hurt expression solubility.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0038",
+    "stress_kind": "implicit_conservative_zh",
+    "category": "standard",
+    "text": "别搞太激进的人工序列，用尽量温和贴近天然同源家族的突变提稳，最多换2处，成熟链第55号和第68号位别改。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          55,
+          55
+        ],
+        [
+          68,
+          68
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0039",
+    "stress_kind": "true_indel_with_numbers",
+    "category": "unsupported_indel",
+    "text": "为了提高耐热性，帮我把第61到64号柔性环残基裁掉，再顺手替换最多2个位点。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "unsupported_indel"
+      ]
+    }
+  },
+  {
+    "id": "stress_0040",
+    "stress_kind": "ambiguous_ref_or_numbering",
+    "category": "standard",
+    "text": "Leave positions 65 to 82 frozen and allow up to 3 edits for higher thermal stability.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          65,
+          82
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0041",
+    "stress_kind": "negation_not_wt",
+    "category": "standard",
+    "text": "别给我原样返回野生型，这回放开手改，但别超4个点，目标是拉满耐热性。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0042",
+    "stress_kind": "negation_no_indel_valid",
+    "category": "standard",
+    "text": "Substitutions only—no insertions and no deletions allowed. Improve heat stability with 4 edits at most, locking mature 69 through 81.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          69,
+          81
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0043",
+    "stress_kind": "implicit_conflict_wt_vs_edit",
+    "category": "conflict_budget",
+    "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 0,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_budget"
+      ]
+    }
+  },
+  {
+    "id": "stress_0044",
+    "stress_kind": "colloquial_exact_budget",
+    "category": "standard",
+    "text": "We need 4 substitutions—neither more nor fewer—while keeping the exterior hydrophilic so it won't aggregate.",
+    "ir": {
+      "min_edits": 4,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0045",
+    "stress_kind": "messy_lab_note_zh",
+    "category": "partial_temp_act",
+    "text": "老板催着下周测热失活，之前一到85℃就析出沉淀了。麻烦帮我挑最多3个替换点拉高耐热性，并且表面一定保持水溶性别聚集；按成熟链编号54至68号位是关键构象区绝对不能改，催化活性掉幅也不能超过10%。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          54,
+          68
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0046",
+    "stress_kind": "messy_lab_note_en",
+    "category": "partial_temp_act",
+    "text": "Hey, our enzyme denatures quickly at 70 degrees Celsius in the reactor. Could you suggest no more than 2 conservative, native-like substitutions to stabilize it? Please keep UniProt precursor residues 129 through 144 completely untouched.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          129,
+          144
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0047",
+    "stress_kind": "implicit_solubility_en",
+    "category": "standard",
+    "text": "Boost thermal stability with at most 4 edits, and make sure we don't expose sticky hydrophobic patches that hurt expression solubility.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0048",
+    "stress_kind": "implicit_conservative_zh",
+    "category": "standard",
+    "text": "别搞太激进的人工序列，用尽量温和贴近天然同源家族的突变提稳，最多换4处，成熟链第41号和第55号位别改。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          41,
+          41
+        ],
+        [
+          55,
+          55
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0049",
+    "stress_kind": "true_indel_with_numbers",
+    "category": "unsupported_indel",
+    "text": "为了提高耐热性，帮我把第56到59号柔性环残基裁掉，再顺手替换最多2个位点。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "unsupported_indel"
+      ]
+    }
+  },
+  {
+    "id": "stress_0050",
+    "stress_kind": "ambiguous_ref_or_numbering",
+    "category": "standard",
+    "text": "Leave positions 66 to 78 frozen and allow up to 3 edits for higher thermal stability.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          66,
+          78
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0051",
+    "stress_kind": "negation_not_wt",
+    "category": "standard",
+    "text": "别给我原样返回野生型，这回放开手改，但别超4个点，目标是拉满耐热性。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0052",
+    "stress_kind": "negation_no_indel_valid",
+    "category": "standard",
+    "text": "Substitutions only—no insertions and no deletions allowed. Improve heat stability with 4 edits at most, locking mature 61 through 74.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          61,
+          74
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0053",
+    "stress_kind": "implicit_conflict_wt_vs_edit",
+    "category": "conflict_budget",
+    "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 0,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_budget"
+      ]
+    }
+  },
+  {
+    "id": "stress_0054",
+    "stress_kind": "colloquial_exact_budget",
+    "category": "standard",
+    "text": "We need 4 substitutions—neither more nor fewer—while keeping the exterior hydrophilic so it won't aggregate.",
+    "ir": {
+      "min_edits": 4,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0055",
+    "stress_kind": "messy_lab_note_zh",
+    "category": "partial_temp_act",
+    "text": "老板催着下周测热失活，之前一到88℃就析出沉淀了。麻烦帮我挑最多3个替换点拉高耐热性，并且表面一定保持水溶性别聚集；按成熟链编号58至68号位是关键构象区绝对不能改，催化活性掉幅也不能超过15%。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          58,
+          68
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0056",
+    "stress_kind": "messy_lab_note_en",
+    "category": "partial_temp_act",
+    "text": "Hey, our enzyme denatures quickly at 70 degrees Celsius in the reactor. Could you suggest no more than 3 conservative, native-like substitutions to stabilize it? Please keep UniProt precursor residues 129 through 139 completely untouched.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          129,
+          139
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0057",
+    "stress_kind": "implicit_solubility_en",
+    "category": "standard",
+    "text": "Boost thermal stability with at most 3 edits, and make sure we don't expose sticky hydrophobic patches that hurt expression solubility.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0058",
+    "stress_kind": "implicit_conservative_zh",
+    "category": "standard",
+    "text": "别搞太激进的人工序列，用尽量温和贴近天然同源家族的突变提稳，最多换4处，成熟链第33号和第41号位别改。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          33,
+          33
+        ],
+        [
+          41,
+          41
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0059",
+    "stress_kind": "true_indel_with_numbers",
+    "category": "unsupported_indel",
+    "text": "为了提高耐热性，帮我把第71到75号柔性环残基裁掉，再顺手替换最多2个位点。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "unsupported_indel"
+      ]
+    }
+  },
+  {
+    "id": "stress_0060",
+    "stress_kind": "ambiguous_ref_or_numbering",
+    "category": "standard",
+    "text": "Leave positions 43 to 61 frozen and allow up to 3 edits for higher thermal stability.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          43,
+          61
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0061",
+    "stress_kind": "negation_not_wt",
+    "category": "standard",
+    "text": "别给我原样返回野生型，这回放开手改，但别超4个点，目标是拉满耐热性。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0062",
+    "stress_kind": "negation_no_indel_valid",
+    "category": "standard",
+    "text": "Substitutions only—no insertions and no deletions allowed. Improve heat stability with 3 edits at most, locking mature 56 through 64.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          56,
+          64
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0063",
+    "stress_kind": "implicit_conflict_wt_vs_edit",
+    "category": "conflict_budget",
+    "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 0,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_budget"
+      ]
+    }
+  },
+  {
+    "id": "stress_0064",
+    "stress_kind": "colloquial_exact_budget",
+    "category": "standard",
+    "text": "We need 3 substitutions—neither more nor fewer—while keeping the exterior hydrophilic so it won't aggregate.",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0065",
+    "stress_kind": "messy_lab_note_zh",
+    "category": "partial_temp_act",
+    "text": "老板催着下周测热失活，之前一到85℃就析出沉淀了。麻烦帮我挑最多3个替换点拉高耐热性，并且表面一定保持水溶性别聚集；按成熟链编号27至38号位是关键构象区绝对不能改，催化活性掉幅也不能超过10%。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          27,
+          38
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0066",
+    "stress_kind": "messy_lab_note_en",
+    "category": "partial_temp_act",
+    "text": "Hey, our enzyme denatures quickly at 70 degrees Celsius in the reactor. Could you suggest no more than 2 conservative, native-like substitutions to stabilize it? Please keep UniProt precursor residues 122 through 133 completely untouched.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          122,
+          133
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0067",
+    "stress_kind": "implicit_solubility_en",
+    "category": "standard",
+    "text": "Boost thermal stability with at most 2 edits, and make sure we don't expose sticky hydrophobic patches that hurt expression solubility.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0068",
+    "stress_kind": "implicit_conservative_zh",
+    "category": "standard",
+    "text": "别搞太激进的人工序列，用尽量温和贴近天然同源家族的突变提稳，最多换4处，成熟链第23号和第37号位别改。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          23,
+          23
+        ],
+        [
+          37,
+          37
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0069",
+    "stress_kind": "true_indel_with_numbers",
+    "category": "unsupported_indel",
+    "text": "为了提高耐热性，帮我把第56到59号柔性环残基裁掉，再顺手替换最多2个位点。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "unsupported_indel"
+      ]
+    }
+  },
+  {
+    "id": "stress_0070",
+    "stress_kind": "ambiguous_ref_or_numbering",
+    "category": "standard",
+    "text": "Leave positions 74 to 88 frozen and allow up to 3 edits for higher thermal stability.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          74,
+          88
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0071",
+    "stress_kind": "negation_not_wt",
+    "category": "standard",
+    "text": "别给我原样返回野生型，这回放开手改，但别超4个点，目标是拉满耐热性。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0072",
+    "stress_kind": "negation_no_indel_valid",
+    "category": "standard",
+    "text": "Substitutions only—no insertions and no deletions allowed. Improve heat stability with 4 edits at most, locking mature 60 through 71.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          60,
+          71
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0073",
+    "stress_kind": "implicit_conflict_wt_vs_edit",
+    "category": "conflict_budget",
+    "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 0,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_budget"
+      ]
+    }
+  },
+  {
+    "id": "stress_0074",
+    "stress_kind": "colloquial_exact_budget",
+    "category": "standard",
+    "text": "We need 3 substitutions—neither more nor fewer—while keeping the exterior hydrophilic so it won't aggregate.",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0075",
+    "stress_kind": "messy_lab_note_zh",
+    "category": "partial_temp_act",
+    "text": "老板催着下周测热失活，之前一到72℃就析出沉淀了。麻烦帮我挑最多3个替换点拉高耐热性，并且表面一定保持水溶性别聚集；按成熟链编号55至73号位是关键构象区绝对不能改，催化活性掉幅也不能超过15%。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          55,
+          73
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0076",
+    "stress_kind": "messy_lab_note_en",
+    "category": "partial_temp_act",
+    "text": "Hey, our enzyme denatures quickly at 70 degrees Celsius in the reactor. Could you suggest no more than 3 conservative, native-like substitutions to stabilize it? Please keep UniProt precursor residues 108 through 118 completely untouched.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          108,
+          118
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0077",
+    "stress_kind": "implicit_solubility_en",
+    "category": "standard",
+    "text": "Boost thermal stability with at most 3 edits, and make sure we don't expose sticky hydrophobic patches that hurt expression solubility.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0078",
+    "stress_kind": "implicit_conservative_zh",
+    "category": "standard",
+    "text": "别搞太激进的人工序列，用尽量温和贴近天然同源家族的突变提稳，最多换3处，成熟链第37号和第43号位别改。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          37,
+          37
+        ],
+        [
+          43,
+          43
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0079",
+    "stress_kind": "true_indel_with_numbers",
+    "category": "unsupported_indel",
+    "text": "为了提高耐热性，帮我把第73到76号柔性环残基裁掉，再顺手替换最多2个位点。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "unsupported_indel"
+      ]
+    }
+  },
+  {
+    "id": "stress_0080",
+    "stress_kind": "ambiguous_ref_or_numbering",
+    "category": "standard",
+    "text": "Leave positions 79 to 98 frozen and allow up to 3 edits for higher thermal stability.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          79,
+          98
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0081",
+    "stress_kind": "negation_not_wt",
+    "category": "standard",
+    "text": "别给我原样返回野生型，这回放开手改，但别超4个点，目标是拉满耐热性。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0082",
+    "stress_kind": "negation_no_indel_valid",
+    "category": "standard",
+    "text": "Substitutions only—no insertions and no deletions allowed. Improve heat stability with 3 edits at most, locking mature 62 through 76.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          62,
+          76
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0083",
+    "stress_kind": "implicit_conflict_wt_vs_edit",
+    "category": "conflict_budget",
+    "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 0,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_budget"
+      ]
+    }
+  },
+  {
+    "id": "stress_0084",
+    "stress_kind": "colloquial_exact_budget",
+    "category": "standard",
+    "text": "We need 3 substitutions—neither more nor fewer—while keeping the exterior hydrophilic so it won't aggregate.",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0085",
+    "stress_kind": "messy_lab_note_zh",
+    "category": "partial_temp_act",
+    "text": "老板催着下周测热失活，之前一到72℃就析出沉淀了。麻烦帮我挑最多4个替换点拉高耐热性，并且表面一定保持水溶性别聚集；按成熟链编号57至69号位是关键构象区绝对不能改，催化活性掉幅也不能超过10%。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          57,
+          69
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0086",
+    "stress_kind": "messy_lab_note_en",
+    "category": "partial_temp_act",
+    "text": "Hey, our enzyme denatures quickly at 85 degrees Celsius in the reactor. Could you suggest no more than 3 conservative, native-like substitutions to stabilize it? Please keep UniProt precursor residues 121 through 134 completely untouched.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          121,
+          134
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0087",
+    "stress_kind": "implicit_solubility_en",
+    "category": "standard",
+    "text": "Boost thermal stability with at most 2 edits, and make sure we don't expose sticky hydrophobic patches that hurt expression solubility.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0088",
+    "stress_kind": "implicit_conservative_zh",
+    "category": "standard",
+    "text": "别搞太激进的人工序列，用尽量温和贴近天然同源家族的突变提稳，最多换2处，成熟链第23号和第32号位别改。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          23,
+          23
+        ],
+        [
+          32,
+          32
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0089",
+    "stress_kind": "true_indel_with_numbers",
+    "category": "unsupported_indel",
+    "text": "为了提高耐热性，帮我把第58到60号柔性环残基裁掉，再顺手替换最多2个位点。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "unsupported_indel"
+      ]
+    }
+  },
+  {
+    "id": "stress_0090",
+    "stress_kind": "ambiguous_ref_or_numbering",
+    "category": "standard",
+    "text": "Leave positions 45 to 56 frozen and allow up to 3 edits for higher thermal stability.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          45,
+          56
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0091",
+    "stress_kind": "negation_not_wt",
+    "category": "standard",
+    "text": "别给我原样返回野生型，这回放开手改，但别超4个点，目标是拉满耐热性。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0092",
+    "stress_kind": "negation_no_indel_valid",
+    "category": "standard",
+    "text": "Substitutions only—no insertions and no deletions allowed. Improve heat stability with 4 edits at most, locking mature 67 through 78.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          67,
+          78
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0093",
+    "stress_kind": "implicit_conflict_wt_vs_edit",
+    "category": "conflict_budget",
+    "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 0,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_budget"
+      ]
+    }
+  },
+  {
+    "id": "stress_0094",
+    "stress_kind": "colloquial_exact_budget",
+    "category": "standard",
+    "text": "We need 3 substitutions—neither more nor fewer—while keeping the exterior hydrophilic so it won't aggregate.",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0095",
+    "stress_kind": "messy_lab_note_zh",
+    "category": "partial_temp_act",
+    "text": "老板催着下周测热失活，之前一到78℃就析出沉淀了。麻烦帮我挑最多4个替换点拉高耐热性，并且表面一定保持水溶性别聚集；按成熟链编号29至47号位是关键构象区绝对不能改，催化活性掉幅也不能超过15%。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          29,
+          47
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0096",
+    "stress_kind": "messy_lab_note_en",
+    "category": "partial_temp_act",
+    "text": "Hey, our enzyme denatures quickly at 70 degrees Celsius in the reactor. Could you suggest no more than 3 conservative, native-like substitutions to stabilize it? Please keep UniProt precursor residues 114 through 126 completely untouched.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          114,
+          126
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    }
+  },
+  {
+    "id": "stress_0097",
+    "stress_kind": "implicit_solubility_en",
+    "category": "standard",
+    "text": "Boost thermal stability with at most 3 edits, and make sure we don't expose sticky hydrophobic patches that hurt expression solubility.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0098",
+    "stress_kind": "implicit_conservative_zh",
+    "category": "standard",
+    "text": "别搞太激进的人工序列，用尽量温和贴近天然同源家族的突变提稳，最多换3处，成熟链第28号和第34号位别改。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          28,
+          28
+        ],
+        [
+          34,
+          34
+        ]
+      ],
+      "flags": []
+    }
+  },
+  {
+    "id": "stress_0099",
+    "stress_kind": "true_indel_with_numbers",
+    "category": "unsupported_indel",
+    "text": "为了提高耐热性，帮我把第68到72号柔性环残基裁掉，再顺手替换最多2个位点。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "unsupported_indel"
+      ]
+    }
+  },
+  {
+    "id": "stress_0100",
+    "stress_kind": "ambiguous_ref_or_numbering",
+    "category": "standard",
+    "text": "Leave positions 60 to 72 frozen and allow up to 3 edits for higher thermal stability.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          60,
+          72
+        ]
+      ],
+      "flags": []
+    }
+  }
+]

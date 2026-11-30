@@ -1,0 +1,22 @@
+section,name,metric_1,metric_2,metric_3
+planner_summary,Frozen 1.7B,0.83,16.957,-15.054
+planner_summary,Random,21.67,18.48,-16.577
+planner_summary,LoRA SFT,33.33,15.78,-13.877
+planner_summary,SFT + DPO,36.67,15.589,-13.686
+planner_summary,Hybrid + Guard,38.33,15.019,-13.116
+planner_summary,Prog. VeriThermo,44.58,11.884,-9.982
+family_delta,4LYZ_A,8.733,-9.45,-18.183
+family_delta,1SNC_A,6.965,-2.48,-9.445
+family_delta,1CEY_A,6.031,0.153,-5.878
+family_delta,1XNB_A,3.057,-26.746,-29.803
+family_delta,1FKB_A,0.542,-3.616,-4.158
+family_delta,1TEN_A,0.406,-0.042,-0.448
+family_delta,2AFG_A,-1.178,-2.734,-1.556
+family_delta,2IFB_A,-1.184,3.445,4.629
+family_delta,1PIN_A,-1.592,-0.956,0.636
+family_delta,1UBQ_A,-2.078,1.126,3.204
+family_delta,2ABD_A,-3.657,-9.556,-5.899
+family_delta,1BVC_A,-6.695,-13.629,-6.934
+family_delta,1CA2_A,-7.359,-13.599,-6.24
+family_delta,1BTL_A,-14.68,-17.662,-2.982
+family_delta,1RTB_A,-34.323,-100.993,-66.67

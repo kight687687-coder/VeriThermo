@@ -1,0 +1,353 @@
+[
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "fold": "all_beta_lipocalin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": 1.6841331883292536,
+    "best_at_16": 2.1086180157718295,
+    "best_at_24": 4.957787855094992,
+    "best_muts": [
+      "M18L",
+      "V26E",
+      "D67E",
+      "N111G"
+    ],
+    "best_metrics": {
+      "reward": 4.957787855094992,
+      "evoef2_stab": 6.810000000000059,
+      "mpnn_llr": 2.9065366983413696,
+      "hydro_surf": 1.2348080966033785,
+      "vdw_clash": -0.7600000000000051,
+      "min_ca_dist": 10.962448632695674
+    },
+    "best_evo": {
+      "ddg": -6.810000000000059,
+      "vdw_clash_ddg": -0.7600000000000051,
+      "vdw_pack_ddg": 4.039999999999964,
+      "hbond_ddg": 0.9399999999999409,
+      "electr_ddg": 0.05999999999998806,
+      "desolv_polar_ddg": -4.560000000000002,
+      "desolv_hydro_ddg": 0.5000000000000568,
+      "rotamer_ddg": -2.57000000000005,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.4269,
+    "soluble_mpnn_wt_llr": 2.7368,
+    "soluble_mpnn_joint_llr": 2.8175
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "fold": "all_beta_lipocalin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": 5.8760370605714325,
+    "best_at_16": 9.356750794523522,
+    "best_at_24": 9.356750794523522,
+    "best_muts": [
+      "V25E",
+      "V26E",
+      "S52E",
+      "N111G"
+    ],
+    "best_metrics": {
+      "reward": 9.356750794523522,
+      "evoef2_stab": 11.080000000000041,
+      "mpnn_llr": 2.155752182006836,
+      "hydro_surf": 1.1488328036510125,
+      "vdw_clash": -3.7900000000000063,
+      "min_ca_dist": 3.778649467074619
+    },
+    "best_evo": {
+      "ddg": -11.080000000000041,
+      "vdw_clash_ddg": -3.7900000000000063,
+      "vdw_pack_ddg": 0.7299999999999045,
+      "hbond_ddg": 1.0300000000000296,
+      "electr_ddg": 0.03999999999999204,
+      "desolv_polar_ddg": -2.590000000000032,
+      "desolv_hydro_ddg": 2.060000000000059,
+      "rotamer_ddg": -1.2100000000000364,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.5871,
+    "soluble_mpnn_wt_llr": 2.56,
+    "soluble_mpnn_joint_llr": 3.3004
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "fold": "all_beta_lipocalin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 8.019999999999982,
+    "best_at_16": 8.019999999999982,
+    "best_at_24": 8.019999999999982,
+    "best_muts": [
+      "V25E",
+      "S52E",
+      "A69K",
+      "I108M"
+    ],
+    "best_metrics": {
+      "reward": 8.019999999999982,
+      "evoef2_stab": 8.019999999999982,
+      "mpnn_llr": 1.9473649859428406,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.6200000000000045,
+      "min_ca_dist": 18.027623674225953
+    },
+    "best_evo": {
+      "ddg": -8.019999999999982,
+      "vdw_clash_ddg": 1.6200000000000045,
+      "vdw_pack_ddg": -4.190000000000168,
+      "hbond_ddg": -2.109999999999957,
+      "electr_ddg": -2.200000000000003,
+      "desolv_polar_ddg": 1.75,
+      "desolv_hydro_ddg": 0.9900000000000659,
+      "rotamer_ddg": 1.3799999999999386,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.9647,
+    "soluble_mpnn_wt_llr": 2.0949,
+    "soluble_mpnn_joint_llr": 2.7023
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "fold": "all_beta_lipocalin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": 1.6841331883292536,
+    "best_at_16": 2.3777878550949505,
+    "best_at_24": 2.931037060571446,
+    "best_muts": [
+      "M18L",
+      "V25E",
+      "H33N",
+      "A69T"
+    ],
+    "best_metrics": {
+      "reward": 2.931037060571446,
+      "evoef2_stab": 3.3799999999999955,
+      "mpnn_llr": 2.57388374209404,
+      "hydro_surf": 0.08597529295236611,
+      "vdw_clash": 2.6400000000000006,
+      "min_ca_dist": 9.221858889650363
+    },
+    "best_evo": {
+      "ddg": -3.3799999999999955,
+      "vdw_clash_ddg": 2.6400000000000006,
+      "vdw_pack_ddg": -1.720000000000141,
+      "hbond_ddg": 0.19000000000005457,
+      "electr_ddg": -0.030000000000001137,
+      "desolv_polar_ddg": 0.6899999999999977,
+      "desolv_hydro_ddg": -0.15999999999996817,
+      "rotamer_ddg": -0.3300000000000409,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.2518,
+    "soluble_mpnn_wt_llr": 2.5956,
+    "soluble_mpnn_joint_llr": 2.9752
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "fold": "all_beta_lipocalin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": 7.630830160676956,
+    "best_at_16": 7.630830160676956,
+    "best_at_24": 7.630830160676956,
+    "best_muts": [
+      "A69K",
+      "S71T",
+      "I108E",
+      "T118K"
+    ],
+    "best_metrics": {
+      "reward": 7.630830160676956,
+      "evoef2_stab": 7.810000000000059,
+      "mpnn_llr": 0.8701940774917603,
+      "hydro_surf": 0.02611322621540183,
+      "vdw_clash": 2.280000000000001,
+      "min_ca_dist": 6.912939093360803
+    },
+    "best_evo": {
+      "ddg": -7.810000000000059,
+      "vdw_clash_ddg": 2.280000000000001,
+      "vdw_pack_ddg": -7.080000000000041,
+      "hbond_ddg": -2.8999999999999773,
+      "electr_ddg": -2.250000000000014,
+      "desolv_polar_ddg": 4.409999999999968,
+      "desolv_hydro_ddg": 1.4499999999999886,
+      "rotamer_ddg": 0.22999999999996135,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.9724,
+    "soluble_mpnn_wt_llr": 1.2801,
+    "soluble_mpnn_joint_llr": 1.9341
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "fold": "all_beta_lipocalin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 3.9688741827317626,
+    "best_at_16": 6.769999999999982,
+    "best_at_24": 6.769999999999982,
+    "best_muts": [
+      "V25D",
+      "A69K",
+      "M84R",
+      "I108M"
+    ],
+    "best_metrics": {
+      "reward": 6.769999999999982,
+      "evoef2_stab": 6.769999999999982,
+      "mpnn_llr": 2.096781224012375,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.029999999999987,
+      "min_ca_dist": 12.699237060358474
+    },
+    "best_evo": {
+      "ddg": -6.769999999999982,
+      "vdw_clash_ddg": 1.029999999999987,
+      "vdw_pack_ddg": -2.2700000000000955,
+      "hbond_ddg": -3.6599999999999113,
+      "electr_ddg": -4.670000000000002,
+      "desolv_polar_ddg": 2.8000000000000114,
+      "desolv_hydro_ddg": 5.4500000000000455,
+      "rotamer_ddg": 1.9799999999999613,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.2855,
+    "soluble_mpnn_wt_llr": 2.1681,
+    "soluble_mpnn_joint_llr": 2.1514
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "fold": "all_beta_lipocalin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": 1.6841331883292536,
+    "best_at_16": 1.6841331883292536,
+    "best_at_24": 3.327787855094996,
+    "best_muts": [
+      "M18L",
+      "V25E",
+      "G110D",
+      "N111G"
+    ],
+    "best_metrics": {
+      "reward": 3.327787855094996,
+      "evoef2_stab": 5.180000000000064,
+      "mpnn_llr": 2.7026354372501373,
+      "hydro_surf": 1.2348080966033785,
+      "vdw_clash": -0.6700000000000017,
+      "min_ca_dist": 3.784275388386222
+    },
+    "best_evo": {
+      "ddg": -5.180000000000064,
+      "vdw_clash_ddg": -0.6700000000000017,
+      "vdw_pack_ddg": 1.740000000000009,
+      "hbond_ddg": 0.9399999999999409,
+      "electr_ddg": 0.44999999999998863,
+      "desolv_polar_ddg": -3.3000000000000114,
+      "desolv_hydro_ddg": 1.0500000000000682,
+      "rotamer_ddg": -2.509999999999991,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.6522,
+    "soluble_mpnn_wt_llr": 2.801,
+    "soluble_mpnn_joint_llr": 2.9444
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "fold": "all_beta_lipocalin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": 7.0067507945235,
+    "best_at_16": 7.0067507945235,
+    "best_at_24": 7.0067507945235,
+    "best_muts": [
+      "V25E",
+      "G110D",
+      "N111G",
+      "T118K"
+    ],
+    "best_metrics": {
+      "reward": 7.0067507945235,
+      "evoef2_stab": 8.730000000000018,
+      "mpnn_llr": 1.780036062002182,
+      "hydro_surf": 1.1488328036510125,
+      "vdw_clash": -3.8599999999999994,
+      "min_ca_dist": 3.784275388386222
+    },
+    "best_evo": {
+      "ddg": -8.730000000000018,
+      "vdw_clash_ddg": -3.8599999999999994,
+      "vdw_pack_ddg": 0.7599999999998772,
+      "hbond_ddg": 0.8100000000000023,
+      "electr_ddg": -0.17000000000001592,
+      "desolv_polar_ddg": -2.420000000000016,
+      "desolv_hydro_ddg": 1.740000000000066,
+      "rotamer_ddg": -1.3899999999999864,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.3943,
+    "soluble_mpnn_wt_llr": 2.0733,
+    "soluble_mpnn_joint_llr": 2.6173
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "fold": "all_beta_lipocalin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 1.3925542717179857,
+    "best_at_16": 3.460000000000008,
+    "best_at_24": 3.460000000000008,
+    "best_muts": [
+      "V25D",
+      "H33N",
+      "N98D",
+      "I108M"
+    ],
+    "best_metrics": {
+      "reward": 3.460000000000008,
+      "evoef2_stab": 3.490000000000009,
+      "mpnn_llr": 1.7224766612052917,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.0600000000000023,
+      "min_ca_dist": 12.867920557807595
+    },
+    "best_evo": {
+      "ddg": -3.490000000000009,
+      "vdw_clash_ddg": 2.0600000000000023,
+      "vdw_pack_ddg": -5.529999999999973,
+      "hbond_ddg": 0.660000000000025,
+      "electr_ddg": -2.1700000000000017,
+      "desolv_polar_ddg": 3.5,
+      "desolv_hydro_ddg": 3.0100000000000477,
+      "rotamer_ddg": -0.25,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.2033,
+    "soluble_mpnn_wt_llr": 1.8305,
+    "soluble_mpnn_joint_llr": 2.0316
+  }
+]

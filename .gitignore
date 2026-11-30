@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Large third-party models, binaries, and local caches
+models/
+third_party/
+**/evoef2_cache/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+*.whl
+*.exe
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

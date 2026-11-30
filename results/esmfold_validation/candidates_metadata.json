@@ -1,0 +1,1187 @@
+[
+  {
+    "seq_id": "4LYZ_A__WT",
+    "pdb": "4LYZ_A",
+    "name": "HEW_Lysozyme",
+    "group": "WT",
+    "method": "WT",
+    "mode": "WT",
+    "mutations": [],
+    "reward_24": 0.0,
+    "sequence": "KVFGRCELAAAMKRHGLDNYRGYSLGNWVCAAKFESNFNTQATNRNTDGSTDYGILQINSRWWCNDGRTPGSRNLCNIPCSALLSSDITASVNCAKKIVSDGNGMNAWVAWRNRCKGTDVQAWIRGCRL"
+  },
+  {
+    "seq_id": "4LYZ_A__M5_TEH2_Full_ModeA",
+    "pdb": "4LYZ_A",
+    "name": "HEW_Lysozyme",
+    "group": "M5_TEH2_Full_ModeA",
+    "method": "M5_TEH2_Full",
+    "mode": "max_stability",
+    "seed": 43,
+    "mutations": [
+      "A10Q",
+      "N27D",
+      "V109P",
+      "A122Q"
+    ],
+    "reward_24": 18.96,
+    "sequence": "KVFGRCELAQAMKRHGLDNYRGYSLGDWVCAAKFESNFNTQATNRNTDGSTDYGILQINSRWWCNDGRTPGSRNLCNIPCSALLSSDITASVNCAKKIVSDGNGMNAWPAWRNRCKGTDVQQWIRGCRL"
+  },
+  {
+    "seq_id": "4LYZ_A__M5_TEH2_Full_ModeB",
+    "pdb": "4LYZ_A",
+    "name": "HEW_Lysozyme",
+    "group": "M5_TEH2_Full_ModeB",
+    "method": "M5_TEH2_Full",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "mutations": [
+      "A10Q",
+      "N27D",
+      "V109P",
+      "A122Q"
+    ],
+    "reward_24": 18.96,
+    "sequence": "KVFGRCELAQAMKRHGLDNYRGYSLGDWVCAAKFESNFNTQATNRNTDGSTDYGILQINSRWWCNDGRTPGSRNLCNIPCSALLSSDITASVNCAKKIVSDGNGMNAWPAWRNRCKGTDVQQWIRGCRL"
+  },
+  {
+    "seq_id": "4LYZ_A__M1_TopK_Stacking_ModeB",
+    "pdb": "4LYZ_A",
+    "name": "HEW_Lysozyme",
+    "group": "M1_TopK_Stacking_ModeB",
+    "method": "M1_TopK_Stacking",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "A10I",
+      "C30A",
+      "N37G",
+      "S91A"
+    ],
+    "reward_24": -1.622,
+    "sequence": "KVFGRCELAIAMKRHGLDNYRGYSLGNWVAAAKFESGFNTQATNRNTDGSTDYGILQINSRWWCNDGRTPGSRNLCNIPCSALLSSDITAAVNCAKKIVSDGNGMNAWVAWRNRCKGTDVQAWIRGCRL"
+  },
+  {
+    "seq_id": "4LYZ_A__M3_Evo_GA_ModeB",
+    "pdb": "4LYZ_A",
+    "name": "HEW_Lysozyme",
+    "group": "M3_Evo_GA_ModeB",
+    "method": "M3_Evo_GA",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "A10K",
+      "V109P",
+      "T118K",
+      "A122R"
+    ],
+    "reward_24": 17.1,
+    "sequence": "KVFGRCELAKAMKRHGLDNYRGYSLGNWVCAAKFESNFNTQATNRNTDGSTDYGILQINSRWWCNDGRTPGSRNLCNIPCSALLSSDITASVNCAKKIVSDGNGMNAWPAWRNRCKGKDVQRWIRGCRL"
+  },
+  {
+    "seq_id": "1BVC_A__WT",
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "group": "WT",
+    "method": "WT",
+    "mode": "WT",
+    "mutations": [],
+    "reward_24": 0.0,
+    "sequence": "VLSEGEWQLVLHVWAKVEADVAGHGQDILIRLFKSHPETLEKFDRFKHLKTEAEMKASEDLKKHGVTVLTALGAILKKKGHHEAELKPLAQSHATKHKIPIKYLEFISEAIIHVLHSRHPGDFGADAQGAMNKALELFRKDIAAKYKELGYQG"
+  },
+  {
+    "seq_id": "1BVC_A__M5_TEH2_Full_ModeA",
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "group": "M5_TEH2_Full_ModeA",
+    "method": "M5_TEH2_Full",
+    "mode": "max_stability",
+    "seed": 7,
+    "mutations": [
+      "V1S",
+      "V13I",
+      "H48D",
+      "G129A"
+    ],
+    "reward_24": 11.02,
+    "sequence": "SLSEGEWQLVLHIWAKVEADVAGHGQDILIRLFKSHPETLEKFDRFKDLKTEAEMKASEDLKKHGVTVLTALGAILKKKGHHEAELKPLAQSHATKHKIPIKYLEFISEAIIHVLHSRHPGDFGADAQAAMNKALELFRKDIAAKYKELGYQG"
+  },
+  {
+    "seq_id": "1BVC_A__M5_TEH2_Full_ModeB",
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "group": "M5_TEH2_Full_ModeB",
+    "method": "M5_TEH2_Full",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "mutations": [
+      "V1S",
+      "V13I",
+      "H48N",
+      "H116K"
+    ],
+    "reward_24": 12.46,
+    "sequence": "SLSEGEWQLVLHIWAKVEADVAGHGQDILIRLFKSHPETLEKFDRFKNLKTEAEMKASEDLKKHGVTVLTALGAILKKKGHHEAELKPLAQSHATKHKIPIKYLEFISEAIIHVLKSRHPGDFGADAQGAMNKALELFRKDIAAKYKELGYQG"
+  },
+  {
+    "seq_id": "1BVC_A__M1_TopK_Stacking_ModeB",
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "group": "M1_TopK_Stacking_ModeB",
+    "method": "M1_TopK_Stacking",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "mutations": [
+      "V13I",
+      "H116R",
+      "H119F",
+      "N132R"
+    ],
+    "reward_24": 3.35,
+    "sequence": "VLSEGEWQLVLHIWAKVEADVAGHGQDILIRLFKSHPETLEKFDRFKHLKTEAEMKASEDLKKHGVTVLTALGAILKKKGHHEAELKPLAQSHATKHKIPIKYLEFISEAIIHVLRSRFPGDFGADAQGAMRKALELFRKDIAAKYKELGYQG"
+  },
+  {
+    "seq_id": "1BVC_A__M3_Evo_GA_ModeB",
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "group": "M3_Evo_GA_ModeB",
+    "method": "M3_Evo_GA",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "mutations": [
+      "V13I",
+      "H116K",
+      "S117R",
+      "G129K"
+    ],
+    "reward_24": 7.43,
+    "sequence": "VLSEGEWQLVLHIWAKVEADVAGHGQDILIRLFKSHPETLEKFDRFKHLKTEAEMKASEDLKKHGVTVLTALGAILKKKGHHEAELKPLAQSHATKHKIPIKYLEFISEAIIHVLKRRHPGDFGADAQKAMNKALELFRKDIAAKYKELGYQG"
+  },
+  {
+    "seq_id": "1SNC_A__WT",
+    "pdb": "1SNC_A",
+    "name": "Staph_Nuclease",
+    "group": "WT",
+    "method": "WT",
+    "mode": "WT",
+    "mutations": [],
+    "reward_24": 0.0,
+    "sequence": "LHKEPATLIKAIDGDTVKLMYKGQPMTFRLLLVDTPETKHPKKGVEKYGPEASAFTKKMVENAKKIEVEFDKGQRTDKYGRGLAYIYADGKMVNEALVRQGLAKVAYVYKPNNTHEQHLRKSEAQAKKEKLNIWS"
+  },
+  {
+    "seq_id": "1SNC_A__M5_TEH2_Full_ModeA",
+    "pdb": "1SNC_A",
+    "name": "Staph_Nuclease",
+    "group": "M5_TEH2_Full_ModeA",
+    "method": "M5_TEH2_Full",
+    "mode": "max_stability",
+    "seed": 7,
+    "mutations": [
+      "A17V",
+      "H46N",
+      "V66L",
+      "K116P"
+    ],
+    "reward_24": 17.11,
+    "sequence": "LHKEPATLIKVIDGDTVKLMYKGQPMTFRLLLVDTPETKNPKKGVEKYGPEASAFTKKMLENAKKIEVEFDKGQRTDKYGRGLAYIYADGKMVNEALVRQGLAKVAYVYPPNNTHEQHLRKSEAQAKKEKLNIWS"
+  },
+  {
+    "seq_id": "1SNC_A__M5_TEH2_Full_ModeB",
+    "pdb": "1SNC_A",
+    "name": "Staph_Nuclease",
+    "group": "M5_TEH2_Full_ModeB",
+    "method": "M5_TEH2_Full",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "A17V",
+      "H46N",
+      "P56E",
+      "V66L"
+    ],
+    "reward_24": 15.52,
+    "sequence": "LHKEPATLIKVIDGDTVKLMYKGQPMTFRLLLVDTPETKNPKKGVEKYGEEASAFTKKMLENAKKIEVEFDKGQRTDKYGRGLAYIYADGKMVNEALVRQGLAKVAYVYKPNNTHEQHLRKSEAQAKKEKLNIWS"
+  },
+  {
+    "seq_id": "1SNC_A__M1_TopK_Stacking_ModeB",
+    "pdb": "1SNC_A",
+    "name": "Staph_Nuclease",
+    "group": "M1_TopK_Stacking_ModeB",
+    "method": "M1_TopK_Stacking",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "mutations": [
+      "A17V",
+      "H46N",
+      "V66L",
+      "K116P"
+    ],
+    "reward_24": 14.749,
+    "sequence": "LHKEPATLIKVIDGDTVKLMYKGQPMTFRLLLVDTPETKNPKKGVEKYGPEASAFTKKMLENAKKIEVEFDKGQRTDKYGRGLAYIYADGKMVNEALVRQGLAKVAYVYPPNNTHEQHLRKSEAQAKKEKLNIWS"
+  },
+  {
+    "seq_id": "1SNC_A__M3_Evo_GA_ModeB",
+    "pdb": "1SNC_A",
+    "name": "Staph_Nuclease",
+    "group": "M3_Evo_GA_ModeB",
+    "method": "M3_Evo_GA",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "mutations": [
+      "A17V",
+      "S59K",
+      "V66L",
+      "Y115R"
+    ],
+    "reward_24": 13.48,
+    "sequence": "LHKEPATLIKVIDGDTVKLMYKGQPMTFRLLLVDTPETKHPKKGVEKYGPEAKAFTKKMLENAKKIEVEFDKGQRTDKYGRGLAYIYADGKMVNEALVRQGLAKVAYVRKPNNTHEQHLRKSEAQAKKEKLNIWS"
+  },
+  {
+    "seq_id": "1UBQ_A__WT",
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "group": "WT",
+    "method": "WT",
+    "mode": "WT",
+    "mutations": [],
+    "reward_24": 0.0,
+    "sequence": "MQIFVKTLTGKTITLEVEPSDTIENVKAKIQDKEGIPPDQQRLIFAGKQLEDGRTLSDYNIQKESTLHLVLRLRGG"
+  },
+  {
+    "seq_id": "1UBQ_A__M5_TEH2_Full_ModeA",
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "group": "M5_TEH2_Full_ModeA",
+    "method": "M5_TEH2_Full",
+    "mode": "max_stability",
+    "seed": 43,
+    "mutations": [
+      "A28K",
+      "Q40H",
+      "G53D",
+      "E64N"
+    ],
+    "reward_24": 11.42,
+    "sequence": "MQIFVKTLTGKTITLEVEPSDTIENVKKKIQDKEGIPPDHQRLIFAGKQLEDDRTLSDYNIQKNSTLHLVLRLRGG"
+  },
+  {
+    "seq_id": "1UBQ_A__M5_TEH2_Full_ModeB",
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "group": "M5_TEH2_Full_ModeB",
+    "method": "M5_TEH2_Full",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "A28K",
+      "D39E",
+      "G53D",
+      "E64D"
+    ],
+    "reward_24": 14.75,
+    "sequence": "MQIFVKTLTGKTITLEVEPSDTIENVKKKIQDKEGIPPEQQRLIFAGKQLEDDRTLSDYNIQKDSTLHLVLRLRGG"
+  },
+  {
+    "seq_id": "1UBQ_A__M1_TopK_Stacking_ModeB",
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "group": "M1_TopK_Stacking_ModeB",
+    "method": "M1_TopK_Stacking",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "mutations": [
+      "Q2V",
+      "E24A",
+      "A28R",
+      "Q40W"
+    ],
+    "reward_24": -2.608,
+    "sequence": "MVIFVKTLTGKTITLEVEPSDTIANVKRKIQDKEGIPPDWQRLIFAGKQLEDGRTLSDYNIQKESTLHLVLRLRGG"
+  },
+  {
+    "seq_id": "1UBQ_A__M3_Evo_GA_ModeB",
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "group": "M3_Evo_GA_ModeB",
+    "method": "M3_Evo_GA",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "N25K",
+      "A28R",
+      "K63E",
+      "E64N"
+    ],
+    "reward_24": 11.829,
+    "sequence": "MQIFVKTLTGKTITLEVEPSDTIEKVKRKIQDKEGIPPDQQRLIFAGKQLEDGRTLSDYNIQENSTLHLVLRLRGG"
+  },
+  {
+    "seq_id": "2AFG_A__WT",
+    "pdb": "2AFG_A",
+    "name": "Acidic_FGF1",
+    "group": "WT",
+    "method": "WT",
+    "mode": "WT",
+    "mutations": [],
+    "reward_24": 0.0,
+    "sequence": "KPKLLYCSNGGHFLRILPDGTVDGTRDRSDQHIQLQLSAESVGEVYIKSTETGQYLAMDTDGLLYGSQTPNEECLFLERLEENHYNTYISKKHAEKNWFVGLKKNGSCKRGPRTHYGQKAILFLPLPVS"
+  },
+  {
+    "seq_id": "2AFG_A__M5_TEH2_Full_ModeA",
+    "pdb": "2AFG_A",
+    "name": "Acidic_FGF1",
+    "group": "M5_TEH2_Full_ModeA",
+    "method": "M5_TEH2_Full",
+    "mode": "max_stability",
+    "seed": 43,
+    "mutations": [
+      "S17K",
+      "H93N",
+      "P121D",
+      "R122D"
+    ],
+    "reward_24": 12.86,
+    "sequence": "KPKLLYCKNGGHFLRILPDGTVDGTRDRSDQHIQLQLSAESVGEVYIKSTETGQYLAMDTDGLLYGSQTPNEECLFLERLEENNYNTYISKKHAEKNWFVGLKKNGSCKRGDDTHYGQKAILFLPLPVS"
+  },
+  {
+    "seq_id": "2AFG_A__M5_TEH2_Full_ModeB",
+    "pdb": "2AFG_A",
+    "name": "Acidic_FGF1",
+    "group": "M5_TEH2_Full_ModeB",
+    "method": "M5_TEH2_Full",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "Q40R",
+      "V51D",
+      "P121N",
+      "P134E"
+    ],
+    "reward_24": 10.86,
+    "sequence": "KPKLLYCSNGGHFLRILPDGTVDGTRDRSDRHIQLQLSAESDGEVYIKSTETGQYLAMDTDGLLYGSQTPNEECLFLERLEENHYNTYISKKHAEKNWFVGLKKNGSCKRGNRTHYGQKAILFLELPVS"
+  },
+  {
+    "seq_id": "2AFG_A__M1_TopK_Stacking_ModeB",
+    "pdb": "2AFG_A",
+    "name": "Acidic_FGF1",
+    "group": "M1_TopK_Stacking_ModeB",
+    "method": "M1_TopK_Stacking",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "S47I",
+      "Q63L",
+      "N95W",
+      "R122E"
+    ],
+    "reward_24": 7.39,
+    "sequence": "KPKLLYCSNGGHFLRILPDGTVDGTRDRSDQHIQLQLIAESVGEVYIKSTETGLYLAMDTDGLLYGSQTPNEECLFLERLEENHYWTYISKKHAEKNWFVGLKKNGSCKRGPETHYGQKAILFLPLPVS"
+  },
+  {
+    "seq_id": "2AFG_A__M3_Evo_GA_ModeB",
+    "pdb": "2AFG_A",
+    "name": "Acidic_FGF1",
+    "group": "M3_Evo_GA_ModeB",
+    "method": "M3_Evo_GA",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "mutations": [
+      "V51Q",
+      "T69E",
+      "P121D",
+      "R122D"
+    ],
+    "reward_24": 14.398,
+    "sequence": "KPKLLYCSNGGHFLRILPDGTVDGTRDRSDQHIQLQLSAESQGEVYIKSTETGQYLAMDEDGLLYGSQTPNEECLFLERLEENHYNTYISKKHAEKNWFVGLKKNGSCKRGDDTHYGQKAILFLPLPVS"
+  },
+  {
+    "seq_id": "1CEY_A__WT",
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "group": "WT",
+    "method": "WT",
+    "mode": "WT",
+    "mutations": [],
+    "reward_24": 0.0,
+    "sequence": "ADKELKFLVVDDFSTMRRIVRNLLKELGFNNVEEAEDGVDALNKLQAGGYGFVISDWNMPNMDGLELLKTIRADGAMSALPVLMVTAEAKKENIIAAAQAGASGYVVKPFTAATLEEKLNKIFEKLGM"
+  },
+  {
+    "seq_id": "1CEY_A__M5_TEH2_Full_ModeA",
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "group": "M5_TEH2_Full_ModeA",
+    "method": "M5_TEH2_Full",
+    "mode": "max_stability",
+    "seed": 7,
+    "mutations": [
+      "V33W",
+      "G39A",
+      "M63G",
+      "G65A"
+    ],
+    "reward_24": 23.8,
+    "sequence": "ADKELKFLVVDDFSTMRRIVRNLLKELGFNNWEEAEDAVDALNKLQAGGYGFVISDWNMPNGDALELLKTIRADGAMSALPVLMVTAEAKKENIIAAAQAGASGYVVKPFTAATLEEKLNKIFEKLGM"
+  },
+  {
+    "seq_id": "1CEY_A__M5_TEH2_Full_ModeB",
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "group": "M5_TEH2_Full_ModeB",
+    "method": "M5_TEH2_Full",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "mutations": [
+      "G39P",
+      "M78R",
+      "I96E",
+      "T115E"
+    ],
+    "reward_24": 32.49,
+    "sequence": "ADKELKFLVVDDFSTMRRIVRNLLKELGFNNVEEAEDPVDALNKLQAGGYGFVISDWNMPNMDGLELLKTIRADGARSALPVLMVTAEAKKENIEAAAQAGASGYVVKPFTAAELEEKLNKIFEKLGM"
+  },
+  {
+    "seq_id": "1CEY_A__M1_TopK_Stacking_ModeB",
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "group": "M1_TopK_Stacking_ModeB",
+    "method": "M1_TopK_Stacking",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "mutations": [
+      "V21I",
+      "N44R",
+      "T115Q",
+      "E117L"
+    ],
+    "reward_24": 2.766,
+    "sequence": "ADKELKFLVVDDFSTMRRIIRNLLKELGFNNVEEAEDGVDALRKLQAGGYGFVISDWNMPNMDGLELLKTIRADGAMSALPVLMVTAEAKKENIIAAAQAGASGYVVKPFTAAQLLEKLNKIFEKLGM"
+  },
+  {
+    "seq_id": "1CEY_A__M3_Evo_GA_ModeB",
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "group": "M3_Evo_GA_ModeB",
+    "method": "M3_Evo_GA",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "V21I",
+      "V40R",
+      "N44K",
+      "M63K"
+    ],
+    "reward_24": 30.223,
+    "sequence": "ADKELKFLVVDDFSTMRRIIRNLLKELGFNNVEEAEDGRDALKKLQAGGYGFVISDWNMPNKDGLELLKTIRADGAMSALPVLMVTAEAKKENIIAAAQAGASGYVVKPFTAATLEEKLNKIFEKLGM"
+  },
+  {
+    "seq_id": "2IFB_A__WT",
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "group": "WT",
+    "method": "WT",
+    "mode": "WT",
+    "mutations": [],
+    "reward_24": 0.0,
+    "sequence": "AFDGTWKVDRNENYEKFMEKMGINVVKRKLGAHDNLKLTITQEGNKFTVKESSNFRNIDVVFELGVDFAYSLADGTELTGTWTMEGNKLVGKFKRVDNGKELIAVREISGNELIQTYTYEGVEAKRIFKKE"
+  },
+  {
+    "seq_id": "2IFB_A__M5_TEH2_Full_ModeA",
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "group": "M5_TEH2_Full_ModeA",
+    "method": "M5_TEH2_Full",
+    "mode": "max_stability",
+    "seed": 43,
+    "mutations": [
+      "A1M",
+      "K7V",
+      "N24D",
+      "A104I"
+    ],
+    "reward_24": 9.68,
+    "sequence": "MFDGTWVVDRNENYEKFMEKMGIDVVKRKLGAHDNLKLTITQEGNKFTVKESSNFRNIDVVFELGVDFAYSLADGTELTGTWTMEGNKLVGKFKRVDNGKELIIVREISGNELIQTYTYEGVEAKRIFKKE"
+  },
+  {
+    "seq_id": "2IFB_A__M5_TEH2_Full_ModeB",
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "group": "M5_TEH2_Full_ModeB",
+    "method": "M5_TEH2_Full",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "V26E",
+      "N54K",
+      "A69K",
+      "S109E"
+    ],
+    "reward_24": 7.23,
+    "sequence": "AFDGTWKVDRNENYEKFMEKMGINVEKRKLGAHDNLKLTITQEGNKFTVKESSKFRNIDVVFELGVDFKYSLADGTELTGTWTMEGNKLVGKFKRVDNGKELIAVREIEGNELIQTYTYEGVEAKRIFKKE"
+  },
+  {
+    "seq_id": "2IFB_A__M1_TopK_Stacking_ModeB",
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "group": "M1_TopK_Stacking_ModeB",
+    "method": "M1_TopK_Stacking",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "mutations": [
+      "A1W",
+      "A69R",
+      "S71V",
+      "A104V"
+    ],
+    "reward_24": 0.144,
+    "sequence": "WFDGTWKVDRNENYEKFMEKMGINVVKRKLGAHDNLKLTITQEGNKFTVKESSNFRNIDVVFELGVDFRYVLADGTELTGTWTMEGNKLVGKFKRVDNGKELIVVREISGNELIQTYTYEGVEAKRIFKKE"
+  },
+  {
+    "seq_id": "2IFB_A__M3_Evo_GA_ModeB",
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "group": "M3_Evo_GA_ModeB",
+    "method": "M3_Evo_GA",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "mutations": [
+      "V25Q",
+      "V66K",
+      "D67E",
+      "A104E"
+    ],
+    "reward_24": 9.76,
+    "sequence": "AFDGTWKVDRNENYEKFMEKMGINQVKRKLGAHDNLKLTITQEGNKFTVKESSNFRNIDVVFELGKEFAYSLADGTELTGTWTMEGNKLVGKFKRVDNGKELIEVREISGNELIQTYTYEGVEAKRIFKKE"
+  },
+  {
+    "seq_id": "1TEN_A__WT",
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "group": "WT",
+    "method": "WT",
+    "mode": "WT",
+    "mutations": [],
+    "reward_24": 0.0,
+    "sequence": "LDAPSQIEVKDVTDTTALITWFKPLAEIDGIELTYGIKDVPGDRTTIDLTEDENQYSIGNLKPDTEYEVSLISRRGDMSSNPAKETFTT"
+  },
+  {
+    "seq_id": "1TEN_A__M5_TEH2_Full_ModeA",
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "group": "M5_TEH2_Full_ModeA",
+    "method": "M5_TEH2_Full",
+    "mode": "max_stability",
+    "seed": 43,
+    "mutations": [
+      "A805P",
+      "F824K",
+      "A828D",
+      "D866N"
+    ],
+    "reward_24": 11.14,
+    "sequence": "LDPPSQIEVKDVTDTTALITWKKPLDEIDGIELTYGIKDVPGDRTTIDLTEDENQYSIGNLKPNTEYEVSLISRRGDMSSNPAKETFTT"
+  },
+  {
+    "seq_id": "1TEN_A__M5_TEH2_Full_ModeB",
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "group": "M5_TEH2_Full_ModeB",
+    "method": "M5_TEH2_Full",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "A805P",
+      "Q808N",
+      "A828D",
+      "D866N"
+    ],
+    "reward_24": 11.81,
+    "sequence": "LDPPSNIEVKDVTDTTALITWFKPLDEIDGIELTYGIKDVPGDRTTIDLTEDENQYSIGNLKPNTEYEVSLISRRGDMSSNPAKETFTT"
+  },
+  {
+    "seq_id": "1TEN_A__M1_TopK_Stacking_ModeB",
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "group": "M1_TopK_Stacking_ModeB",
+    "method": "M1_TopK_Stacking",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "mutations": [
+      "V814I",
+      "G844W",
+      "G861T",
+      "S875A"
+    ],
+    "reward_24": 5.632,
+    "sequence": "LDAPSQIEVKDITDTTALITWFKPLAEIDGIELTYGIKDVPWDRTTIDLTEDENQYSITNLKPDTEYEVSLIARRGDMSSNPAKETFTT"
+  },
+  {
+    "seq_id": "1TEN_A__M3_Evo_GA_ModeB",
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "group": "M3_Evo_GA_ModeB",
+    "method": "M3_Evo_GA",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "mutations": [
+      "F824Q",
+      "L827T",
+      "T852N",
+      "S881K"
+    ],
+    "reward_24": 12.71,
+    "sequence": "LDAPSQIEVKDVTDTTALITWQKPTAEIDGIELTYGIKDVPGDRTTIDLNEDENQYSIGNLKPDTEYEVSLISRRGDMKSNPAKETFTT"
+  },
+  {
+    "seq_id": "1RTB_A__WT",
+    "pdb": "1RTB_A",
+    "name": "RNase_A",
+    "group": "WT",
+    "method": "WT",
+    "mode": "WT",
+    "mutations": [],
+    "reward_24": 0.0,
+    "sequence": "KETAAAKFERQHMDSSTSAASSSNYCNQMMKSRNLTKDRCKPVNTFVHESLADVQAVCSQKNVACKNGQTNCYQSYSTMSITDCRETGSSKYPNCAYKTTQANKHIIVACEGNPYVPVHFDASV"
+  },
+  {
+    "seq_id": "1RTB_A__M5_TEH2_Full_ModeA",
+    "pdb": "1RTB_A",
+    "name": "RNase_A",
+    "group": "M5_TEH2_Full_ModeA",
+    "method": "M5_TEH2_Full",
+    "mode": "max_stability",
+    "seed": 19,
+    "mutations": [
+      "Y76S",
+      "D83T",
+      "S89G",
+      "A96V"
+    ],
+    "reward_24": 13.14,
+    "sequence": "KETAAAKFERQHMDSSTSAASSSNYCNQMMKSRNLTKDRCKPVNTFVHESLADVQAVCSQKNVACKNGQTNCYQSSSTMSITTCRETGGSKYPNCVYKTTQANKHIIVACEGNPYVPVHFDASV"
+  },
+  {
+    "seq_id": "1RTB_A__M5_TEH2_Full_ModeB",
+    "pdb": "1RTB_A",
+    "name": "RNase_A",
+    "group": "M5_TEH2_Full_ModeB",
+    "method": "M5_TEH2_Full",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "A19G",
+      "A64K",
+      "A96T",
+      "A122S"
+    ],
+    "reward_24": 18.64,
+    "sequence": "KETAAAKFERQHMDSSTSGASSSNYCNQMMKSRNLTKDRCKPVNTFVHESLADVQAVCSQKNVKCKNGQTNCYQSYSTMSITDCRETGSSKYPNCTYKTTQANKHIIVACEGNPYVPVHFDSSV"
+  },
+  {
+    "seq_id": "1RTB_A__M1_TopK_Stacking_ModeB",
+    "pdb": "1RTB_A",
+    "name": "RNase_A",
+    "group": "M1_TopK_Stacking_ModeB",
+    "method": "M1_TopK_Stacking",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "C26A",
+      "N34G",
+      "D53K",
+      "S123W"
+    ],
+    "reward_24": 9.593,
+    "sequence": "KETAAAKFERQHMDSSTSAASSSNYANQMMKSRGLTKDRCKPVNTFVHESLAKVQAVCSQKNVACKNGQTNCYQSYSTMSITDCRETGSSKYPNCAYKTTQANKHIIVACEGNPYVPVHFDAWV"
+  },
+  {
+    "seq_id": "1RTB_A__M3_Evo_GA_ModeB",
+    "pdb": "1RTB_A",
+    "name": "RNase_A",
+    "group": "M3_Evo_GA_ModeB",
+    "method": "M3_Evo_GA",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "mutations": [
+      "A19G",
+      "A64K",
+      "S89G",
+      "A122S"
+    ],
+    "reward_24": 22.201,
+    "sequence": "KETAAAKFERQHMDSSTSGASSSNYCNQMMKSRNLTKDRCKPVNTFVHESLADVQAVCSQKNVKCKNGQTNCYQSYSTMSITDCRETGGSKYPNCAYKTTQANKHIIVACEGNPYVPVHFDSSV"
+  },
+  {
+    "seq_id": "1FKB_A__WT",
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "group": "WT",
+    "method": "WT",
+    "mode": "WT",
+    "mutations": [],
+    "reward_24": 0.0,
+    "sequence": "GVQVETISPGDGRTFPKRGQTCVVHYTGMLEDGKKFDSSRDRNKPFKFMLGKQEVIRGWEEGVAQMSVGQRAKLTISPDYAYGATGHPGIIPPHATLVFDVELLKLE"
+  },
+  {
+    "seq_id": "1FKB_A__M5_TEH2_Full_ModeA",
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "group": "M5_TEH2_Full_ModeA",
+    "method": "M5_TEH2_Full",
+    "mode": "max_stability",
+    "seed": 7,
+    "mutations": [
+      "S8R",
+      "M49V",
+      "H87L",
+      "H94N"
+    ],
+    "reward_24": 7.07,
+    "sequence": "GVQVETIRPGDGRTFPKRGQTCVVHYTGMLEDGKKFDSSRDRNKPFKFVLGKQEVIRGWEEGVAQMSVGQRAKLTISPDYAYGATGLPGIIPPNATLVFDVELLKLE"
+  },
+  {
+    "seq_id": "1FKB_A__M5_TEH2_Full_ModeB",
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "group": "M5_TEH2_Full_ModeB",
+    "method": "M5_TEH2_Full",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "mutations": [
+      "S8R",
+      "T14N",
+      "M29W",
+      "K73R"
+    ],
+    "reward_24": 10.69,
+    "sequence": "GVQVETIRPGDGRNFPKRGQTCVVHYTGWLEDGKKFDSSRDRNKPFKFMLGKQEVIRGWEEGVAQMSVGQRARLTISPDYAYGATGHPGIIPPHATLVFDVELLKLE"
+  },
+  {
+    "seq_id": "1FKB_A__M1_TopK_Stacking_ModeB",
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "group": "M1_TopK_Stacking_ModeB",
+    "method": "M1_TopK_Stacking",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "C22V",
+      "M29W",
+      "D32N",
+      "K105S"
+    ],
+    "reward_24": 2.953,
+    "sequence": "GVQVETISPGDGRTFPKRGQTVVVHYTGWLENGKKFDSSRDRNKPFKFMLGKQEVIRGWEEGVAQMSVGQRAKLTISPDYAYGATGHPGIIPPHATLVFDVELLSLE"
+  },
+  {
+    "seq_id": "1FKB_A__M3_Evo_GA_ModeB",
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "group": "M3_Evo_GA_ModeB",
+    "method": "M3_Evo_GA",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "C22V",
+      "D32N",
+      "Q70E",
+      "H87Q"
+    ],
+    "reward_24": 7.735,
+    "sequence": "GVQVETISPGDGRTFPKRGQTVVVHYTGMLENGKKFDSSRDRNKPFKFMLGKQEVIRGWEEGVAQMSVGERAKLTISPDYAYGATGQPGIIPPHATLVFDVELLKLE"
+  },
+  {
+    "seq_id": "2ABD_A__WT",
+    "pdb": "2ABD_A",
+    "name": "ACBP_4Helix",
+    "group": "WT",
+    "method": "WT",
+    "mode": "WT",
+    "mutations": [],
+    "reward_24": 0.0,
+    "sequence": "SQAEFDKAAEEVKHLKTKPADEEMLFIYSHYKQATVGDINTERPGMLDFKGKAKWDAWNELKGTSKEDAMKAYIDKVEELKKKYGI"
+  },
+  {
+    "seq_id": "2ABD_A__M5_TEH2_Full_ModeA",
+    "pdb": "2ABD_A",
+    "name": "ACBP_4Helix",
+    "group": "M5_TEH2_Full_ModeA",
+    "method": "M5_TEH2_Full",
+    "mode": "max_stability",
+    "seed": 19,
+    "mutations": [
+      "T17K",
+      "E42G",
+      "G51E",
+      "A72K"
+    ],
+    "reward_24": 25.19,
+    "sequence": "SQAEFDKAAEEVKHLKKKPADEEMLFIYSHYKQATVGDINTGRPGMLDFKEKAKWDAWNELKGTSKEDAMKKYIDKVEELKKKYGI"
+  },
+  {
+    "seq_id": "2ABD_A__M5_TEH2_Full_ModeB",
+    "pdb": "2ABD_A",
+    "name": "ACBP_4Helix",
+    "group": "M5_TEH2_Full_ModeB",
+    "method": "M5_TEH2_Full",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "mutations": [
+      "A3G",
+      "A20S",
+      "I39D",
+      "D75E"
+    ],
+    "reward_24": 22.89,
+    "sequence": "SQGEFDKAAEEVKHLKTKPSDEEMLFIYSHYKQATVGDDNTERPGMLDFKGKAKWDAWNELKGTSKEDAMKAYIEKVEELKKKYGI"
+  },
+  {
+    "seq_id": "2ABD_A__M1_TopK_Stacking_ModeB",
+    "pdb": "2ABD_A",
+    "name": "ACBP_4Helix",
+    "group": "M1_TopK_Stacking_ModeB",
+    "method": "M1_TopK_Stacking",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "mutations": [
+      "A9W",
+      "I39D",
+      "G51W",
+      "A72L"
+    ],
+    "reward_24": 19.584,
+    "sequence": "SQAEFDKAWEEVKHLKTKPADEEMLFIYSHYKQATVGDDNTERPGMLDFKWKAKWDAWNELKGTSKEDAMKLYIDKVEELKKKYGI"
+  },
+  {
+    "seq_id": "2ABD_A__M3_Evo_GA_ModeB",
+    "pdb": "2ABD_A",
+    "name": "ACBP_4Helix",
+    "group": "M3_Evo_GA_ModeB",
+    "method": "M3_Evo_GA",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "A20S",
+      "I39N",
+      "G51Q",
+      "D75E"
+    ],
+    "reward_24": 21.43,
+    "sequence": "SQAEFDKAAEEVKHLKTKPSDEEMLFIYSHYKQATVGDNNTERPGMLDFKQKAKWDAWNELKGTSKEDAMKAYIEKVEELKKKYGI"
+  },
+  {
+    "seq_id": "1XNB_A__WT",
+    "pdb": "1XNB_A",
+    "name": "Xylanase_GH11",
+    "group": "WT",
+    "method": "WT",
+    "mode": "WT",
+    "mutations": [],
+    "reward_24": 0.0,
+    "sequence": "ASTDYWQNWTDGGGIVNAVNGSGGNYSVNWSNTGNFVVGKGWTTGSPFRTINYNAGVWAPNGNGYLTLYGWTRSPLIEYYVVDSWGTYRPTGTYKGTVKSDGGTYDIYTTTRYNAPSIDGDRTTFTQYWSVRQSKRPTGSNATITFTNHVNAWKSHGMNLGSNWAYQVMATEGYQSSGSSNVTVW"
+  },
+  {
+    "seq_id": "1XNB_A__M5_TEH2_Full_ModeA",
+    "pdb": "1XNB_A",
+    "name": "Xylanase_GH11",
+    "group": "M5_TEH2_Full_ModeA",
+    "method": "M5_TEH2_Full",
+    "mode": "max_stability",
+    "seed": 43,
+    "mutations": [
+      "G56S",
+      "D121G",
+      "M158L",
+      "A165G"
+    ],
+    "reward_24": 12.47,
+    "sequence": "ASTDYWQNWTDGGGIVNAVNGSGGNYSVNWSNTGNFVVGKGWTTGSPFRTINYNASVWAPNGNGYLTLYGWTRSPLIEYYVVDSWGTYRPTGTYKGTVKSDGGTYDIYTTTRYNAPSIDGGRTTFTQYWSVRQSKRPTGSNATITFTNHVNAWKSHGLNLGSNWGYQVMATEGYQSSGSSNVTVW"
+  },
+  {
+    "seq_id": "1XNB_A__M5_TEH2_Full_ModeB",
+    "pdb": "1XNB_A",
+    "name": "Xylanase_GH11",
+    "group": "M5_TEH2_Full_ModeB",
+    "method": "M5_TEH2_Full",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "mutations": [
+      "G56S",
+      "S74N",
+      "A142N",
+      "M158L"
+    ],
+    "reward_24": 14.867,
+    "sequence": "ASTDYWQNWTDGGGIVNAVNGSGGNYSVNWSNTGNFVVGKGWTTGSPFRTINYNASVWAPNGNGYLTLYGWTRNPLIEYYVVDSWGTYRPTGTYKGTVKSDGGTYDIYTTTRYNAPSIDGDRTTFTQYWSVRQSKRPTGSNNTITFTNHVNAWKSHGLNLGSNWAYQVMATEGYQSSGSSNVTVW"
+  },
+  {
+    "seq_id": "1XNB_A__M1_TopK_Stacking_ModeB",
+    "pdb": "1XNB_A",
+    "name": "Xylanase_GH11",
+    "group": "M1_TopK_Stacking_ModeB",
+    "method": "M1_TopK_Stacking",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "mutations": [
+      "Q7L",
+      "G56T",
+      "N63W",
+      "H156F"
+    ],
+    "reward_24": -3.653,
+    "sequence": "ASTDYWLNWTDGGGIVNAVNGSGGNYSVNWSNTGNFVVGKGWTTGSPFRTINYNATVWAPNGWGYLTLYGWTRSPLIEYYVVDSWGTYRPTGTYKGTVKSDGGTYDIYTTTRYNAPSIDGDRTTFTQYWSVRQSKRPTGSNATITFTNHVNAWKSFGMNLGSNWAYQVMATEGYQSSGSSNVTVW"
+  },
+  {
+    "seq_id": "1XNB_A__M3_Evo_GA_ModeB",
+    "pdb": "1XNB_A",
+    "name": "Xylanase_GH11",
+    "group": "M3_Evo_GA_ModeB",
+    "method": "M3_Evo_GA",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "K99N",
+      "T110S",
+      "M158L",
+      "Q175N"
+    ],
+    "reward_24": 8.577,
+    "sequence": "ASTDYWQNWTDGGGIVNAVNGSGGNYSVNWSNTGNFVVGKGWTTGSPFRTINYNAGVWAPNGNGYLTLYGWTRSPLIEYYVVDSWGTYRPTGTYKGTVNSDGGTYDIYTSTRYNAPSIDGDRTTFTQYWSVRQSKRPTGSNATITFTNHVNAWKSHGLNLGSNWAYQVMATEGYNSSGSSNVTVW"
+  },
+  {
+    "seq_id": "1BTL_A__WT",
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "group": "WT",
+    "method": "WT",
+    "mode": "WT",
+    "mutations": [],
+    "reward_24": 0.0,
+    "sequence": "HPETLVKVKDAEDQLGARVGYIELDLNSGKILESFRPEERFPMMSTFKVLLCGAVLSRIDAGQEQLGRRIHYSQNDLVEYSPVTEKHLTDGMTVRELCSAAITMSDNTAANLLLTTIGGPKELTAFLHNMGDHVTRLDRWEPELNEAIPNDERDTTMPVAMATTLRKLLTGELLTLASRQQLIDWMEADKVAGPLLRSALPAGWFIADKSGAGERGSRGIIAALGPDGKPSRIVVIYTTGSQATMDERNRQIAEIGASLIKHW"
+  },
+  {
+    "seq_id": "1BTL_A__M5_TEH2_Full_ModeA",
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "group": "M5_TEH2_Full_ModeA",
+    "method": "M5_TEH2_Full",
+    "mode": "max_stability",
+    "seed": 43,
+    "mutations": [
+      "G78A",
+      "T140R",
+      "L201P",
+      "S258E"
+    ],
+    "reward_24": 16.54,
+    "sequence": "HPETLVKVKDAEDQLGARVGYIELDLNSGKILESFRPEERFPMMSTFKVLLCAAVLSRIDAGQEQLGRRIHYSQNDLVEYSPVTEKHLTDGMTVRELCSAAITMSDNTAANLLLRTIGGPKELTAFLHNMGDHVTRLDRWEPELNEAIPNDERDTTMPVAMATTLRKLLTGELLTPASRQQLIDWMEADKVAGPLLRSALPAGWFIADKSGAGERGSRGIIAALGPDGKPERIVVIYTTGSQATMDERNRQIAEIGASLIKHW"
+  },
+  {
+    "seq_id": "1BTL_A__M5_TEH2_Full_ModeB",
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "group": "M5_TEH2_Full_ModeB",
+    "method": "M5_TEH2_Full",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "mutations": [
+      "D35Q",
+      "G78A",
+      "T140R",
+      "S258E"
+    ],
+    "reward_24": 15.405,
+    "sequence": "HPETLVKVKQAEDQLGARVGYIELDLNSGKILESFRPEERFPMMSTFKVLLCAAVLSRIDAGQEQLGRRIHYSQNDLVEYSPVTEKHLTDGMTVRELCSAAITMSDNTAANLLLRTIGGPKELTAFLHNMGDHVTRLDRWEPELNEAIPNDERDTTMPVAMATTLRKLLTGELLTLASRQQLIDWMEADKVAGPLLRSALPAGWFIADKSGAGERGSRGIIAALGPDGKPERIVVIYTTGSQATMDERNRQIAEIGASLIKHW"
+  },
+  {
+    "seq_id": "1BTL_A__M1_TopK_Stacking_ModeB",
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "group": "M1_TopK_Stacking_ModeB",
+    "method": "M1_TopK_Stacking",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "mutations": [
+      "E48I",
+      "C77V",
+      "C123L",
+      "T140R"
+    ],
+    "reward_24": -32.006,
+    "sequence": "HPETLVKVKDAEDQLGARVGYIILDLNSGKILESFRPEERFPMMSTFKVLLVGAVLSRIDAGQEQLGRRIHYSQNDLVEYSPVTEKHLTDGMTVRELLSAAITMSDNTAANLLLRTIGGPKELTAFLHNMGDHVTRLDRWEPELNEAIPNDERDTTMPVAMATTLRKLLTGELLTLASRQQLIDWMEADKVAGPLLRSALPAGWFIADKSGAGERGSRGIIAALGPDGKPSRIVVIYTTGSQATMDERNRQIAEIGASLIKHW"
+  },
+  {
+    "seq_id": "1BTL_A__M3_Evo_GA_ModeB",
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "group": "M3_Evo_GA_ModeB",
+    "method": "M3_Evo_GA",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "mutations": [
+      "N52K",
+      "G78A",
+      "L201E",
+      "A270K"
+    ],
+    "reward_24": 10.35,
+    "sequence": "HPETLVKVKDAEDQLGARVGYIELDLKSGKILESFRPEERFPMMSTFKVLLCAAVLSRIDAGQEQLGRRIHYSQNDLVEYSPVTEKHLTDGMTVRELCSAAITMSDNTAANLLLTTIGGPKELTAFLHNMGDHVTRLDRWEPELNEAIPNDERDTTMPVAMATTLRKLLTGELLTEASRQQLIDWMEADKVAGPLLRSALPAGWFIADKSGAGERGSRGIIAALGPDGKPSRIVVIYTTGSQKTMDERNRQIAEIGASLIKHW"
+  },
+  {
+    "seq_id": "1CA2_A__WT",
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "group": "WT",
+    "method": "WT",
+    "mode": "WT",
+    "mutations": [],
+    "reward_24": 0.0,
+    "sequence": "HWGYGKHNGPEHWHKDFPIAKGERQSPVDIDTHTAKYDPSLKPLSVSYDQATSLRILNNGHAFNVEFDDSQDKAVLKGGPLDGTYRLIQFHFHWGSLDGQGSEHTVDKKKYAAELHLVHWNTKYGDFGKAVQQPDGLAVLGIFLKVGSAKPGLQKVVDVLDSIKTKGKSADFTNFDPRGLLPESLDYWTYPGSLTTPPLLECVTWIVLKEPISVSSEQVLKFRKLNFNGEGEPEELMVDNWRPAQPLKNRQIKASF"
+  },
+  {
+    "seq_id": "1CA2_A__M5_TEH2_Full_ModeA",
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "group": "M5_TEH2_Full_ModeA",
+    "method": "M5_TEH2_Full",
+    "mode": "max_stability",
+    "seed": 19,
+    "mutations": [
+      "V49I",
+      "T55Q",
+      "L100N",
+      "K111G"
+    ],
+    "reward_24": 12.67,
+    "sequence": "HWGYGKHNGPEHWHKDFPIAKGERQSPVDIDTHTAKYDPSLKPLSISYDQAQSLRILNNGHAFNVEFDDSQDKAVLKGGPLDGTYRLIQFHFHWGSNDGQGSEHTVDGKKYAAELHLVHWNTKYGDFGKAVQQPDGLAVLGIFLKVGSAKPGLQKVVDVLDSIKTKGKSADFTNFDPRGLLPESLDYWTYPGSLTTPPLLECVTWIVLKEPISVSSEQVLKFRKLNFNGEGEPEELMVDNWRPAQPLKNRQIKASF"
+  },
+  {
+    "seq_id": "1CA2_A__M5_TEH2_Full_ModeB",
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "group": "M5_TEH2_Full_ModeB",
+    "method": "M5_TEH2_Full",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "S48E",
+      "L100N",
+      "S166K",
+      "L224A"
+    ],
+    "reward_24": 12.93,
+    "sequence": "HWGYGKHNGPEHWHKDFPIAKGERQSPVDIDTHTAKYDPSLKPLEVSYDQATSLRILNNGHAFNVEFDDSQDKAVLKGGPLDGTYRLIQFHFHWGSNDGQGSEHTVDKKKYAAELHLVHWNTKYGDFGKAVQQPDGLAVLGIFLKVGSAKPGLQKVVDVLDKIKTKGKSADFTNFDPRGLLPESLDYWTYPGSLTTPPLLECVTWIVLKEPISVSSEQVAKFRKLNFNGEGEPEELMVDNWRPAQPLKNRQIKASF"
+  },
+  {
+    "seq_id": "1CA2_A__M1_TopK_Stacking_ModeB",
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "group": "M1_TopK_Stacking_ModeB",
+    "method": "M1_TopK_Stacking",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "mutations": [
+      "V49I",
+      "K154N",
+      "S166R",
+      "V223L"
+    ],
+    "reward_24": 5.648,
+    "sequence": "HWGYGKHNGPEHWHKDFPIAKGERQSPVDIDTHTAKYDPSLKPLSISYDQATSLRILNNGHAFNVEFDDSQDKAVLKGGPLDGTYRLIQFHFHWGSLDGQGSEHTVDKKKYAAELHLVHWNTKYGDFGKAVQQPDGLAVLGIFLKVGSANPGLQKVVDVLDRIKTKGKSADFTNFDPRGLLPESLDYWTYPGSLTTPPLLECVTWIVLKEPISVSSEQLLKFRKLNFNGEGEPEELMVDNWRPAQPLKNRQIKASF"
+  },
+  {
+    "seq_id": "1CA2_A__M3_Evo_GA_ModeB",
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "group": "M3_Evo_GA_ModeB",
+    "method": "M3_Evo_GA",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "mutations": [
+      "T55E",
+      "L100S",
+      "T169N",
+      "V223I"
+    ],
+    "reward_24": 12.184,
+    "sequence": "HWGYGKHNGPEHWHKDFPIAKGERQSPVDIDTHTAKYDPSLKPLSVSYDQAESLRILNNGHAFNVEFDDSQDKAVLKGGPLDGTYRLIQFHFHWGSSDGQGSEHTVDKKKYAAELHLVHWNTKYGDFGKAVQQPDGLAVLGIFLKVGSAKPGLQKVVDVLDSIKNKGKSADFTNFDPRGLLPESLDYWTYPGSLTTPPLLECVTWIVLKEPISVSSEQILKFRKLNFNGEGEPEELMVDNWRPAQPLKNRQIKASF"
+  },
+  {
+    "seq_id": "1PIN_A__WT",
+    "pdb": "1PIN_A",
+    "name": "Pin1_PPIase",
+    "group": "WT",
+    "method": "WT",
+    "mode": "WT",
+    "mutations": [],
+    "reward_24": 0.0,
+    "sequence": "KLPPGWEKRMSRSSGRVYYFNHITNASQWERPSGGKNGQGEPARVRCSHLLVKHSQSRRPSSWRQEKITRTKEEALELINGYIQKIKSGEEDFESLASQFSDCSSAKARGDLGAFSRGQMQKPFEDASFALRTGEMSGPVFTDSGIHIILRTE"
+  },
+  {
+    "seq_id": "1PIN_A__M5_TEH2_Full_ModeA",
+    "pdb": "1PIN_A",
+    "name": "Pin1_PPIase",
+    "group": "M5_TEH2_Full_ModeA",
+    "method": "M5_TEH2_Full",
+    "mode": "max_stability",
+    "seed": 7,
+    "mutations": [
+      "S18G",
+      "G20N",
+      "G39P",
+      "G91E"
+    ],
+    "reward_24": 6.45,
+    "sequence": "KLPPGWEKRMSRGSNRVYYFNHITNASQWERPSPGKNGQGEPARVRCSHLLVKHSQSRRPSSWRQEKITRTKEEALELINEYIQKIKSGEEDFESLASQFSDCSSAKARGDLGAFSRGQMQKPFEDASFALRTGEMSGPVFTDSGIHIILRTE"
+  },
+  {
+    "seq_id": "1PIN_A__M5_TEH2_Full_ModeB",
+    "pdb": "1PIN_A",
+    "name": "Pin1_PPIase",
+    "group": "M5_TEH2_Full_ModeB",
+    "method": "M5_TEH2_Full",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "mutations": [
+      "S18N",
+      "Q66E",
+      "G91K",
+      "A118N"
+    ],
+    "reward_24": 9.17,
+    "sequence": "KLPPGWEKRMSRNSGRVYYFNHITNASQWERPSGGKNGQGEPARVRCSHLLVKHSESRRPSSWRQEKITRTKEEALELINKYIQKIKSGEEDFESLASQFSDCSSAKNRGDLGAFSRGQMQKPFEDASFALRTGEMSGPVFTDSGIHIILRTE"
+  },
+  {
+    "seq_id": "1PIN_A__M1_TopK_Stacking_ModeB",
+    "pdb": "1PIN_A",
+    "name": "Pin1_PPIase",
+    "group": "M1_TopK_Stacking_ModeB",
+    "method": "M1_TopK_Stacking",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "mutations": [
+      "S18G",
+      "C57V",
+      "G91M",
+      "S108A"
+    ],
+    "reward_24": 6.449,
+    "sequence": "KLPPGWEKRMSRGSGRVYYFNHITNASQWERPSGGKNGQGEPARVRVSHLLVKHSQSRRPSSWRQEKITRTKEEALELINMYIQKIKSGEEDFESLAAQFSDCSSAKARGDLGAFSRGQMQKPFEDASFALRTGEMSGPVFTDSGIHIILRTE"
+  },
+  {
+    "seq_id": "1PIN_A__M3_Evo_GA_ModeB",
+    "pdb": "1PIN_A",
+    "name": "Pin1_PPIase",
+    "group": "M3_Evo_GA_ModeB",
+    "method": "M3_Evo_GA",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "mutations": [
+      "G20K",
+      "G45S",
+      "S108K",
+      "T143R"
+    ],
+    "reward_24": 9.36,
+    "sequence": "KLPPGWEKRMSRSSKRVYYFNHITNASQWERPSGSKNGQGEPARVRCSHLLVKHSQSRRPSSWRQEKITRTKEEALELINGYIQKIKSGEEDFESLAKQFSDCSSAKARGDLGAFSRGQMQKPFEDASFALRRGEMSGPVFTDSGIHIILRTE"
+  }
+]

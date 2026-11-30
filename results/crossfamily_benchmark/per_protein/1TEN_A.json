@@ -1,0 +1,1556 @@
+[
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M0_Random",
+    "best_at_8": -2.319999999999993,
+    "best_at_16": 7.349999999999966,
+    "best_at_24": 7.349999999999966,
+    "best_muts": [
+      "R802Y",
+      "L827N",
+      "D866W",
+      "M880Q"
+    ],
+    "best_metrics": {
+      "reward": 7.349999999999966,
+      "evoef2_stab": 7.349999999999966,
+      "mpnn_llr": -0.3466014266014099,
+      "hydro_surf": 2.5848877471537333,
+      "vdw_clash": -1.8100000000000023,
+      "min_ca_dist": 14.592486091369276
+    },
+    "best_evo": {
+      "ddg": -7.349999999999966,
+      "vdw_clash_ddg": -1.8100000000000023,
+      "vdw_pack_ddg": -0.4900000000000091,
+      "hbond_ddg": -3.450000000000017,
+      "electr_ddg": -1.75,
+      "desolv_polar_ddg": 0.13999999999998636,
+      "desolv_hydro_ddg": 2.980000000000018,
+      "rotamer_ddg": -0.020000000000010232,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.6842
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -1.345000000000013,
+    "best_at_16": 3.089999999999975,
+    "best_at_24": 3.089999999999975,
+    "best_muts": [
+      "E853A",
+      "G861T",
+      "S875A",
+      "S881R"
+    ],
+    "best_metrics": {
+      "reward": 3.089999999999975,
+      "evoef2_stab": 3.089999999999975,
+      "mpnn_llr": 1.3448914587497711,
+      "hydro_surf": 1.3666156379141292,
+      "vdw_clash": -2.8100000000000023,
+      "min_ca_dist": 5.476875405042797
+    },
+    "best_evo": {
+      "ddg": -3.089999999999975,
+      "vdw_clash_ddg": -2.8100000000000023,
+      "vdw_pack_ddg": 5.019999999999982,
+      "hbond_ddg": 1.0900000000000034,
+      "electr_ddg": -0.8900000000000006,
+      "desolv_polar_ddg": -5.1200000000000045,
+      "desolv_hydro_ddg": -4.059999999999974,
+      "rotamer_ddg": -0.5500000000000114,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.8919
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 1.2799999999999727,
+    "best_at_16": 12.319999999999993,
+    "best_at_24": 13.370000000000005,
+    "best_muts": [
+      "F824K",
+      "L827A",
+      "T852S",
+      "S881K"
+    ],
+    "best_metrics": {
+      "reward": 13.370000000000005,
+      "evoef2_stab": 13.370000000000005,
+      "mpnn_llr": 1.3411534428596497,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.980000000000004,
+      "min_ca_dist": 8.867078720870877
+    },
+    "best_evo": {
+      "ddg": -13.370000000000005,
+      "vdw_clash_ddg": -0.980000000000004,
+      "vdw_pack_ddg": 2.269999999999982,
+      "hbond_ddg": -3.920000000000016,
+      "electr_ddg": -5.300000000000001,
+      "desolv_polar_ddg": 0.47999999999996135,
+      "desolv_hydro_ddg": -0.9899999999999807,
+      "rotamer_ddg": -0.6300000000000239,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.2281
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 4.349999999999966,
+    "best_at_16": 6.1200000000000045,
+    "best_at_24": 8.439999999999998,
+    "best_muts": [
+      "A805P",
+      "L827E",
+      "G861S",
+      "D866G"
+    ],
+    "best_metrics": {
+      "reward": 8.439999999999998,
+      "evoef2_stab": 8.439999999999998,
+      "mpnn_llr": 1.1586711406707764,
+      "hydro_surf": 2.042286422024196,
+      "vdw_clash": -0.47999999999998977,
+      "min_ca_dist": 8.532109379858271
+    },
+    "best_evo": {
+      "ddg": -8.439999999999998,
+      "vdw_clash_ddg": -0.47999999999998977,
+      "vdw_pack_ddg": -0.8100000000000591,
+      "hbond_ddg": -0.8500000000000227,
+      "electr_ddg": -1.7799999999999976,
+      "desolv_polar_ddg": -0.8700000000000045,
+      "desolv_hydro_ddg": 1.6800000000000068,
+      "rotamer_ddg": -0.28999999999999204,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.159
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": 8.319999999999993,
+    "best_at_16": 11.349999999999966,
+    "best_at_24": 11.349999999999966,
+    "best_muts": [
+      "F824R",
+      "A828D",
+      "D866N",
+      "S875A"
+    ],
+    "best_metrics": {
+      "reward": 11.349999999999966,
+      "evoef2_stab": 11.349999999999966,
+      "mpnn_llr": 1.4128820598125458,
+      "hydro_surf": 0.0,
+      "vdw_clash": -1.9499999999999886,
+      "min_ca_dist": 9.075071222481174
+    },
+    "best_evo": {
+      "ddg": -11.349999999999966,
+      "vdw_clash_ddg": -1.9499999999999886,
+      "vdw_pack_ddg": 1.1499999999999773,
+      "hbond_ddg": -3.549999999999983,
+      "electr_ddg": -3.6899999999999977,
+      "desolv_polar_ddg": -0.9300000000000068,
+      "desolv_hydro_ddg": -0.7699999999999818,
+      "rotamer_ddg": 0.5099999999999909,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.5311
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 6.560000000000002,
+    "best_at_16": 7.930000000000007,
+    "best_at_24": 7.930000000000007,
+    "best_muts": [
+      "F824E",
+      "A828D",
+      "G861T",
+      "I874V"
+    ],
+    "best_metrics": {
+      "reward": 7.930000000000007,
+      "evoef2_stab": 7.930000000000007,
+      "mpnn_llr": 2.2130805253982544,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.04999999999999716,
+      "min_ca_dist": 11.715247986764494
+    },
+    "best_evo": {
+      "ddg": -7.930000000000007,
+      "vdw_clash_ddg": -0.04999999999999716,
+      "vdw_pack_ddg": -2.8700000000000045,
+      "hbond_ddg": -5.25,
+      "electr_ddg": -2.2699999999999996,
+      "desolv_polar_ddg": 3.5299999999999727,
+      "desolv_hydro_ddg": 0.5600000000000023,
+      "rotamer_ddg": 0.18000000000000682,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.1149
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 6.839999999999975,
+    "best_at_16": 7.949999999999989,
+    "best_at_24": 7.949999999999989,
+    "best_muts": [
+      "Q808N",
+      "E855Q",
+      "G861T",
+      "R876K"
+    ],
+    "best_metrics": {
+      "reward": 7.949999999999989,
+      "evoef2_stab": 7.949999999999989,
+      "mpnn_llr": 1.579991728067398,
+      "hydro_surf": 0.18801812885737493,
+      "vdw_clash": -0.5300000000000011,
+      "min_ca_dist": 13.186569532093687
+    },
+    "best_evo": {
+      "ddg": -7.949999999999989,
+      "vdw_clash_ddg": -0.5300000000000011,
+      "vdw_pack_ddg": 2.019999999999982,
+      "hbond_ddg": -2.4600000000000364,
+      "electr_ddg": -3.5500000000000007,
+      "desolv_polar_ddg": -1.6000000000000227,
+      "desolv_hydro_ddg": -0.5699999999999932,
+      "rotamer_ddg": -0.8700000000000045,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.3482
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M0_Random",
+    "best_at_8": -1.2165227353572732,
+    "best_at_16": 1.834104536175687,
+    "best_at_24": 1.834104536175687,
+    "best_muts": [
+      "I809L",
+      "D866S",
+      "M880F",
+      "T890R"
+    ],
+    "best_metrics": {
+      "reward": 1.834104536175687,
+      "evoef2_stab": 2.859999999999957,
+      "mpnn_llr": -1.0572636425495148,
+      "hydro_surf": 2.099477323412379,
+      "vdw_clash": 3.8799999999999955,
+      "min_ca_dist": 6.379379067556718
+    },
+    "best_evo": {
+      "ddg": -2.859999999999957,
+      "vdw_clash_ddg": 3.8799999999999955,
+      "vdw_pack_ddg": -3.340000000000032,
+      "hbond_ddg": -2.180000000000007,
+      "electr_ddg": -1.9199999999999982,
+      "desolv_polar_ddg": 0.3299999999999841,
+      "desolv_hydro_ddg": 1.6100000000000136,
+      "rotamer_ddg": 0.9399999999999693,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.275
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -1.345000000000013,
+    "best_at_16": 3.089999999999975,
+    "best_at_24": 3.089999999999975,
+    "best_muts": [
+      "E853A",
+      "G861T",
+      "S875A",
+      "S881R"
+    ],
+    "best_metrics": {
+      "reward": 3.089999999999975,
+      "evoef2_stab": 3.089999999999975,
+      "mpnn_llr": 1.3448914587497711,
+      "hydro_surf": 1.3666156379141292,
+      "vdw_clash": -2.8100000000000023,
+      "min_ca_dist": 5.476875405042797
+    },
+    "best_evo": {
+      "ddg": -3.089999999999975,
+      "vdw_clash_ddg": -2.8100000000000023,
+      "vdw_pack_ddg": 5.019999999999982,
+      "hbond_ddg": 1.0900000000000034,
+      "electr_ddg": -0.8900000000000006,
+      "desolv_polar_ddg": -5.1200000000000045,
+      "desolv_hydro_ddg": -4.059999999999974,
+      "rotamer_ddg": -0.5500000000000114,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.8919
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 3.769999999999982,
+    "best_at_16": 10.819999999999993,
+    "best_at_24": 12.990000000000009,
+    "best_muts": [
+      "F824R",
+      "L827E",
+      "G861T",
+      "S875A"
+    ],
+    "best_metrics": {
+      "reward": 12.990000000000009,
+      "evoef2_stab": 12.990000000000009,
+      "mpnn_llr": 1.4575113952159882,
+      "hydro_surf": 0.0,
+      "vdw_clash": -1.6299999999999955,
+      "min_ca_dist": 8.867078720870877
+    },
+    "best_evo": {
+      "ddg": -12.990000000000009,
+      "vdw_clash_ddg": -1.6299999999999955,
+      "vdw_pack_ddg": 3.1399999999999864,
+      "hbond_ddg": -4.420000000000016,
+      "electr_ddg": -4.460000000000001,
+      "desolv_polar_ddg": -1.1800000000000068,
+      "desolv_hydro_ddg": -2.1500000000000057,
+      "rotamer_ddg": -0.22000000000002728,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.5892
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 8.029999999999973,
+    "best_at_16": 8.029999999999973,
+    "best_at_24": 8.029999999999973,
+    "best_muts": [
+      "F824N",
+      "L827A",
+      "R876K",
+      "N883S"
+    ],
+    "best_metrics": {
+      "reward": 8.029999999999973,
+      "evoef2_stab": 8.029999999999973,
+      "mpnn_llr": 1.1825986504554749,
+      "hydro_surf": 1.9887662588627735,
+      "vdw_clash": -1.0200000000000102,
+      "min_ca_dist": 8.867078720870877
+    },
+    "best_evo": {
+      "ddg": -8.029999999999973,
+      "vdw_clash_ddg": -1.0200000000000102,
+      "vdw_pack_ddg": 5.829999999999984,
+      "hbond_ddg": -3.6200000000000045,
+      "electr_ddg": -1.4800000000000004,
+      "desolv_polar_ddg": -2.930000000000007,
+      "desolv_hydro_ddg": 1.420000000000016,
+      "rotamer_ddg": -1.759999999999991,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.9852
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": 9.159999999999968,
+    "best_at_16": 9.159999999999968,
+    "best_at_24": 9.649999999999977,
+    "best_muts": [
+      "F824N",
+      "L827A",
+      "S875A",
+      "R876K"
+    ],
+    "best_metrics": {
+      "reward": 9.649999999999977,
+      "evoef2_stab": 9.649999999999977,
+      "mpnn_llr": 1.1318075954914093,
+      "hydro_surf": 0.18801812885737493,
+      "vdw_clash": -2.480000000000004,
+      "min_ca_dist": 3.8128255255908234
+    },
+    "best_evo": {
+      "ddg": -9.649999999999977,
+      "vdw_clash_ddg": -2.480000000000004,
+      "vdw_pack_ddg": 7.399999999999977,
+      "hbond_ddg": -1.9700000000000273,
+      "electr_ddg": -2.1799999999999997,
+      "desolv_polar_ddg": -5.28000000000003,
+      "desolv_hydro_ddg": -0.6999999999999886,
+      "rotamer_ddg": -1.6500000000000057,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.49
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 7.829999999999984,
+    "best_at_16": 7.829999999999984,
+    "best_at_24": 7.930000000000007,
+    "best_muts": [
+      "F824E",
+      "A828D",
+      "G861T",
+      "I874V"
+    ],
+    "best_metrics": {
+      "reward": 7.930000000000007,
+      "evoef2_stab": 7.930000000000007,
+      "mpnn_llr": 2.2130805253982544,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.04999999999999716,
+      "min_ca_dist": 11.715247986764494
+    },
+    "best_evo": {
+      "ddg": -7.930000000000007,
+      "vdw_clash_ddg": -0.04999999999999716,
+      "vdw_pack_ddg": -2.8700000000000045,
+      "hbond_ddg": -5.25,
+      "electr_ddg": -2.2699999999999996,
+      "desolv_polar_ddg": 3.5299999999999727,
+      "desolv_hydro_ddg": 0.5600000000000023,
+      "rotamer_ddg": 0.18000000000000682,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.1149
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 5.930000000000007,
+    "best_at_16": 8.159999999999968,
+    "best_at_24": 8.159999999999968,
+    "best_muts": [
+      "Q808N",
+      "V814I",
+      "A828D",
+      "G861T"
+    ],
+    "best_metrics": {
+      "reward": 8.159999999999968,
+      "evoef2_stab": 8.159999999999968,
+      "mpnn_llr": 2.025721952319145,
+      "hydro_surf": 0.1053146788815726,
+      "vdw_clash": 0.23000000000000398,
+      "min_ca_dist": 9.867366778218779
+    },
+    "best_evo": {
+      "ddg": -8.159999999999968,
+      "vdw_clash_ddg": 0.23000000000000398,
+      "vdw_pack_ddg": -8.300000000000068,
+      "hbond_ddg": -3.5700000000000216,
+      "electr_ddg": -1.4800000000000004,
+      "desolv_polar_ddg": 4.829999999999984,
+      "desolv_hydro_ddg": -0.6800000000000068,
+      "rotamer_ddg": 0.2699999999999818,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.7209
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M0_Random",
+    "best_at_8": -0.30547890663147825,
+    "best_at_16": -0.30547890663147825,
+    "best_at_24": -0.30547890663147825,
+    "best_muts": [
+      "S807I",
+      "V842E",
+      "D845N",
+      "M880K"
+    ],
+    "best_metrics": {
+      "reward": -0.30547890663147825,
+      "evoef2_stab": 0.5699999999999932,
+      "mpnn_llr": -1.2203192710876465,
+      "hydro_surf": 2.3333545684092427,
+      "vdw_clash": 3.0900000000000034,
+      "min_ca_dist": 5.541629204961876
+    },
+    "best_evo": {
+      "ddg": -0.5699999999999932,
+      "vdw_clash_ddg": 3.0900000000000034,
+      "vdw_pack_ddg": -3.2100000000000364,
+      "hbond_ddg": -0.8199999999999932,
+      "electr_ddg": -1.0199999999999996,
+      "desolv_polar_ddg": 1.509999999999991,
+      "desolv_hydro_ddg": -0.11999999999997613,
+      "rotamer_ddg": 1.1799999999999784,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -1.3961
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -1.345000000000013,
+    "best_at_16": 3.089999999999975,
+    "best_at_24": 4.829999999999984,
+    "best_muts": [
+      "N856T",
+      "G861T",
+      "D866N",
+      "S875A"
+    ],
+    "best_metrics": {
+      "reward": 4.829999999999984,
+      "evoef2_stab": 4.829999999999984,
+      "mpnn_llr": 1.2640410959720612,
+      "hydro_surf": 1.246617269048704,
+      "vdw_clash": -1.1200000000000045,
+      "min_ca_dist": 11.79914399354758
+    },
+    "best_evo": {
+      "ddg": -4.829999999999984,
+      "vdw_clash_ddg": -1.1200000000000045,
+      "vdw_pack_ddg": 0.5499999999999545,
+      "hbond_ddg": 0.8000000000000114,
+      "electr_ddg": -2.129999999999999,
+      "desolv_polar_ddg": -0.5,
+      "desolv_hydro_ddg": -4.599999999999966,
+      "rotamer_ddg": -0.3900000000000148,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.6562
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 0.30000000000001137,
+    "best_at_16": 8.579999999999984,
+    "best_at_24": 8.579999999999984,
+    "best_muts": [
+      "Q808N",
+      "F824K",
+      "D866N",
+      "S881K"
+    ],
+    "best_metrics": {
+      "reward": 8.579999999999984,
+      "evoef2_stab": 8.579999999999984,
+      "mpnn_llr": 1.7808203399181366,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.9699999999999989,
+      "min_ca_dist": 5.858301968613897
+    },
+    "best_evo": {
+      "ddg": -8.579999999999984,
+      "vdw_clash_ddg": 0.9699999999999989,
+      "vdw_pack_ddg": -4.690000000000055,
+      "hbond_ddg": -2.390000000000015,
+      "electr_ddg": -2.6099999999999994,
+      "desolv_polar_ddg": 5.180000000000007,
+      "desolv_hydro_ddg": -2.6799999999999784,
+      "rotamer_ddg": 0.8599999999999852,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.0486
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 9.279999999999973,
+    "best_at_16": 9.279999999999973,
+    "best_at_24": 10.370000000000005,
+    "best_muts": [
+      "A805P",
+      "T818S",
+      "F824R",
+      "G844N"
+    ],
+    "best_metrics": {
+      "reward": 10.370000000000005,
+      "evoef2_stab": 10.370000000000005,
+      "mpnn_llr": 1.266297072172165,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.09000000000000341,
+      "min_ca_dist": 9.456495905991844
+    },
+    "best_evo": {
+      "ddg": -10.370000000000005,
+      "vdw_clash_ddg": 0.09000000000000341,
+      "vdw_pack_ddg": 0.17999999999994998,
+      "hbond_ddg": -3.4300000000000352,
+      "electr_ddg": -2.75,
+      "desolv_polar_ddg": -1.3799999999999955,
+      "desolv_hydro_ddg": 1.2800000000000011,
+      "rotamer_ddg": 0.28999999999999204,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.192
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": 2.7099999999999795,
+    "best_at_16": 2.7099999999999795,
+    "best_at_24": 2.7099999999999795,
+    "best_muts": [
+      "F824T",
+      "G861T",
+      "S875A",
+      "N883E"
+    ],
+    "best_metrics": {
+      "reward": 2.7099999999999795,
+      "evoef2_stab": 2.7099999999999795,
+      "mpnn_llr": 1.6276439130306244,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.8700000000000045,
+      "min_ca_dist": 7.937764073525083
+    },
+    "best_evo": {
+      "ddg": -2.7099999999999795,
+      "vdw_clash_ddg": -0.8700000000000045,
+      "vdw_pack_ddg": 2.4599999999999795,
+      "hbond_ddg": -0.30999999999997385,
+      "electr_ddg": -1.110000000000003,
+      "desolv_polar_ddg": -0.410000000000025,
+      "desolv_hydro_ddg": -3.9399999999999693,
+      "rotamer_ddg": -0.8500000000000227,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.0348
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 2.135000000000012,
+    "best_at_16": 5.069999999999993,
+    "best_at_24": 8.159999999999968,
+    "best_muts": [
+      "Q808N",
+      "V814I",
+      "A828D",
+      "G861T"
+    ],
+    "best_metrics": {
+      "reward": 8.159999999999968,
+      "evoef2_stab": 8.159999999999968,
+      "mpnn_llr": 2.025721952319145,
+      "hydro_surf": 0.1053146788815726,
+      "vdw_clash": 0.23000000000000398,
+      "min_ca_dist": 9.867366778218779
+    },
+    "best_evo": {
+      "ddg": -8.159999999999968,
+      "vdw_clash_ddg": 0.23000000000000398,
+      "vdw_pack_ddg": -8.300000000000068,
+      "hbond_ddg": -3.5700000000000216,
+      "electr_ddg": -1.4800000000000004,
+      "desolv_polar_ddg": 4.829999999999984,
+      "desolv_hydro_ddg": -0.6800000000000068,
+      "rotamer_ddg": 0.2699999999999818,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.7209
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 8.149999999999977,
+    "best_at_16": 8.859999999999957,
+    "best_at_24": 11.139999999999986,
+    "best_muts": [
+      "A805P",
+      "F824K",
+      "A828D",
+      "D866N"
+    ],
+    "best_metrics": {
+      "reward": 11.139999999999986,
+      "evoef2_stab": 11.139999999999986,
+      "mpnn_llr": 2.0503910779953003,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.21000000000000796,
+      "min_ca_dist": 9.179042001133826
+    },
+    "best_evo": {
+      "ddg": -11.139999999999986,
+      "vdw_clash_ddg": -0.21000000000000796,
+      "vdw_pack_ddg": -3.2000000000000455,
+      "hbond_ddg": -2.319999999999993,
+      "electr_ddg": -2.0799999999999983,
+      "desolv_polar_ddg": -0.12999999999999545,
+      "desolv_hydro_ddg": 1.7300000000000182,
+      "rotamer_ddg": -0.040000000000020464,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.2978
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M0_Random",
+    "best_at_8": -2.2334318193146476,
+    "best_at_16": 0.2784223777055672,
+    "best_at_24": 0.2784223777055672,
+    "best_muts": [
+      "A805W",
+      "L827D",
+      "G844R",
+      "E855Q"
+    ],
+    "best_metrics": {
+      "reward": 0.2784223777055672,
+      "evoef2_stab": 1.3199999999999932,
+      "mpnn_llr": -1.1943850815296173,
+      "hydro_surf": 0.0,
+      "vdw_clash": -1.8000000000000114,
+      "min_ca_dist": 8.532109379858271
+    },
+    "best_evo": {
+      "ddg": -1.3199999999999932,
+      "vdw_clash_ddg": -1.8000000000000114,
+      "vdw_pack_ddg": 0.2599999999999909,
+      "hbond_ddg": 0.13999999999998636,
+      "electr_ddg": -0.9800000000000004,
+      "desolv_polar_ddg": -2.319999999999993,
+      "desolv_hydro_ddg": 2.039999999999992,
+      "rotamer_ddg": 1.0300000000000011,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -1.4878
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -3.5716918984425736,
+    "best_at_16": 1.040076543128781,
+    "best_at_24": 5.632027981677605,
+    "best_muts": [
+      "V814I",
+      "G844W",
+      "G861T",
+      "S875A"
+    ],
+    "best_metrics": {
+      "reward": 5.632027981677605,
+      "evoef2_stab": 5.789999999999964,
+      "mpnn_llr": 0.2866085320711136,
+      "hydro_surf": 0.1053146788815726,
+      "vdw_clash": -0.5300000000000011,
+      "min_ca_dist": 9.867366778218779
+    },
+    "best_evo": {
+      "ddg": -5.789999999999964,
+      "vdw_clash_ddg": -0.5300000000000011,
+      "vdw_pack_ddg": -8.090000000000032,
+      "hbond_ddg": 0.799999999999983,
+      "electr_ddg": -1.259999999999998,
+      "desolv_polar_ddg": 1.6999999999999886,
+      "desolv_hydro_ddg": -6.309999999999974,
+      "rotamer_ddg": 0.799999999999983,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.5946
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 10.95999999999998,
+    "best_at_16": 10.95999999999998,
+    "best_at_24": 14.289999999999964,
+    "best_muts": [
+      "A805P",
+      "F824E",
+      "L827K",
+      "M880K"
+    ],
+    "best_metrics": {
+      "reward": 14.289999999999964,
+      "evoef2_stab": 14.289999999999964,
+      "mpnn_llr": 1.7306444644927979,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.09999999999999432,
+      "min_ca_dist": 8.532109379858271
+    },
+    "best_evo": {
+      "ddg": -14.289999999999964,
+      "vdw_clash_ddg": -0.09999999999999432,
+      "vdw_pack_ddg": 0.7000000000000455,
+      "hbond_ddg": -4.930000000000007,
+      "electr_ddg": -3.6400000000000006,
+      "desolv_polar_ddg": -1.6899999999999977,
+      "desolv_hydro_ddg": 3.7299999999999898,
+      "rotamer_ddg": -0.75,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -1.0993
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 9.859999999999957,
+    "best_at_16": 12.70999999999998,
+    "best_at_24": 12.70999999999998,
+    "best_muts": [
+      "F824Q",
+      "L827T",
+      "T852N",
+      "S881K"
+    ],
+    "best_metrics": {
+      "reward": 12.70999999999998,
+      "evoef2_stab": 12.70999999999998,
+      "mpnn_llr": 0.9519886076450348,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.25,
+      "min_ca_dist": 8.867078720870877
+    },
+    "best_evo": {
+      "ddg": -12.70999999999998,
+      "vdw_clash_ddg": -0.25,
+      "vdw_pack_ddg": -1.8500000000000227,
+      "hbond_ddg": -4.650000000000034,
+      "electr_ddg": -5.649999999999999,
+      "desolv_polar_ddg": 3.2299999999999613,
+      "desolv_hydro_ddg": -0.37000000000000455,
+      "rotamer_ddg": 1.1999999999999886,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.4744
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": 10.279999999999973,
+    "best_at_16": 10.279999999999973,
+    "best_at_24": 10.279999999999973,
+    "best_muts": [
+      "F824K",
+      "L827E",
+      "G861S",
+      "S875A"
+    ],
+    "best_metrics": {
+      "reward": 10.279999999999973,
+      "evoef2_stab": 10.279999999999973,
+      "mpnn_llr": 1.6425130665302277,
+      "hydro_surf": 0.0,
+      "vdw_clash": -2.010000000000005,
+      "min_ca_dist": 8.867078720870877
+    },
+    "best_evo": {
+      "ddg": -10.279999999999973,
+      "vdw_clash_ddg": -2.010000000000005,
+      "vdw_pack_ddg": 4.029999999999973,
+      "hbond_ddg": -1.589999999999975,
+      "electr_ddg": -3.330000000000002,
+      "desolv_polar_ddg": -2.490000000000009,
+      "desolv_hydro_ddg": -1.9299999999999784,
+      "rotamer_ddg": 0.18999999999999773,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.5226
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 7.109999999999957,
+    "best_at_16": 9.189999999999998,
+    "best_at_24": 10.217972806713938,
+    "best_muts": [
+      "A805P",
+      "F824E",
+      "A828D",
+      "R876K"
+    ],
+    "best_metrics": {
+      "reward": 10.217972806713938,
+      "evoef2_stab": 10.5,
+      "mpnn_llr": 1.8985455632209778,
+      "hydro_surf": 0.18801812885737493,
+      "vdw_clash": -0.020000000000010232,
+      "min_ca_dist": 9.034495962134985
+    },
+    "best_evo": {
+      "ddg": -10.5,
+      "vdw_clash_ddg": -0.020000000000010232,
+      "vdw_pack_ddg": -3.009999999999991,
+      "hbond_ddg": -3.6599999999999966,
+      "electr_ddg": -1.9400000000000013,
+      "desolv_polar_ddg": -0.5099999999999909,
+      "desolv_hydro_ddg": 2.25,
+      "rotamer_ddg": -0.7199999999999989,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.1737
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 10.419999999999959,
+    "best_at_16": 10.419999999999959,
+    "best_at_24": 11.139999999999986,
+    "best_muts": [
+      "A805P",
+      "F824K",
+      "A828D",
+      "D866N"
+    ],
+    "best_metrics": {
+      "reward": 11.139999999999986,
+      "evoef2_stab": 11.139999999999986,
+      "mpnn_llr": 2.0503910779953003,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.21000000000000796,
+      "min_ca_dist": 9.179042001133826
+    },
+    "best_evo": {
+      "ddg": -11.139999999999986,
+      "vdw_clash_ddg": -0.21000000000000796,
+      "vdw_pack_ddg": -3.2000000000000455,
+      "hbond_ddg": -2.319999999999993,
+      "electr_ddg": -2.0799999999999983,
+      "desolv_polar_ddg": -0.12999999999999545,
+      "desolv_hydro_ddg": 1.7300000000000182,
+      "rotamer_ddg": -0.040000000000020464,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.2978
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M0_Random",
+    "best_at_8": -16.360934429855526,
+    "best_at_16": -14.08616181764736,
+    "best_at_24": 1.0744455826282149,
+    "best_muts": [
+      "A805R",
+      "T818R",
+      "G861W",
+      "T890K"
+    ],
+    "best_metrics": {
+      "reward": 1.0744455826282149,
+      "evoef2_stab": 3.5399999999999636,
+      "mpnn_llr": -1.7470362782478333,
+      "hydro_surf": 0.0,
+      "vdw_clash": 3.1899999999999977,
+      "min_ca_dist": 4.3605089651536675
+    },
+    "best_evo": {
+      "ddg": -3.5399999999999636,
+      "vdw_clash_ddg": 3.1899999999999977,
+      "vdw_pack_ddg": -17.899999999999977,
+      "hbond_ddg": -2.210000000000008,
+      "electr_ddg": -1.490000000000002,
+      "desolv_polar_ddg": 9.579999999999984,
+      "desolv_hydro_ddg": -1.2199999999999989,
+      "rotamer_ddg": 4.319999999999993,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -1.2593
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -3.5716918984425736,
+    "best_at_16": 2.2600740964269392,
+    "best_at_24": 2.2600740964269392,
+    "best_muts": [
+      "N856T",
+      "G861T",
+      "S875A",
+      "S881R"
+    ],
+    "best_metrics": {
+      "reward": 2.2600740964269392,
+      "evoef2_stab": 4.1299999999999955,
+      "mpnn_llr": 0.9821011126041412,
+      "hydro_surf": 1.246617269048704,
+      "vdw_clash": -0.9500000000000028,
+      "min_ca_dist": 5.476875405042797
+    },
+    "best_evo": {
+      "ddg": -4.1299999999999955,
+      "vdw_clash_ddg": -0.9500000000000028,
+      "vdw_pack_ddg": -1.0600000000000591,
+      "hbond_ddg": 0.5699999999999648,
+      "electr_ddg": -2.2500000000000036,
+      "desolv_polar_ddg": -0.020000000000038654,
+      "desolv_hydro_ddg": -5.559999999999974,
+      "rotamer_ddg": 0.030000000000001137,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.7779
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 8.20999999999998,
+    "best_at_16": 9.46999999999997,
+    "best_at_24": 9.759999999999991,
+    "best_muts": [
+      "L827T",
+      "A828D",
+      "V842D",
+      "S875A"
+    ],
+    "best_metrics": {
+      "reward": 9.759999999999991,
+      "evoef2_stab": 9.759999999999991,
+      "mpnn_llr": 1.2820689678192139,
+      "hydro_surf": 0.0,
+      "vdw_clash": -2.9000000000000057,
+      "min_ca_dist": 3.7816424301061646
+    },
+    "best_evo": {
+      "ddg": -9.759999999999991,
+      "vdw_clash_ddg": -2.9000000000000057,
+      "vdw_pack_ddg": -4.230000000000018,
+      "hbond_ddg": -1.6900000000000261,
+      "electr_ddg": -1.879999999999999,
+      "desolv_polar_ddg": 1.3100000000000023,
+      "desolv_hydro_ddg": 2.700000000000017,
+      "rotamer_ddg": -0.04999999999998295,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.2149
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 7.269999999999982,
+    "best_at_16": 9.917972806713927,
+    "best_at_24": 9.917972806713927,
+    "best_muts": [
+      "A805P",
+      "D816E",
+      "F824A",
+      "R876K"
+    ],
+    "best_metrics": {
+      "reward": 9.917972806713927,
+      "evoef2_stab": 10.199999999999989,
+      "mpnn_llr": 0.8387435674667358,
+      "hydro_surf": 0.18801812885737493,
+      "vdw_clash": -0.39000000000000057,
+      "min_ca_dist": 9.034495962134985
+    },
+    "best_evo": {
+      "ddg": -10.199999999999989,
+      "vdw_clash_ddg": -0.39000000000000057,
+      "vdw_pack_ddg": -1.32000000000005,
+      "hbond_ddg": -2.3799999999999955,
+      "electr_ddg": -0.23000000000000043,
+      "desolv_polar_ddg": -2.430000000000007,
+      "desolv_hydro_ddg": 0.28000000000000114,
+      "rotamer_ddg": -1.3700000000000045,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.589
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": 12.060000000000002,
+    "best_at_16": 12.060000000000002,
+    "best_at_24": 12.060000000000002,
+    "best_muts": [
+      "L827Q",
+      "G861Q",
+      "S875A",
+      "S881K"
+    ],
+    "best_metrics": {
+      "reward": 12.060000000000002,
+      "evoef2_stab": 12.060000000000002,
+      "mpnn_llr": 0.06059587001800537,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.9500000000000028,
+      "min_ca_dist": 5.476875405042797
+    },
+    "best_evo": {
+      "ddg": -12.060000000000002,
+      "vdw_clash_ddg": -0.9500000000000028,
+      "vdw_pack_ddg": -4.6299999999999955,
+      "hbond_ddg": -1.0400000000000489,
+      "electr_ddg": -5.539999999999999,
+      "desolv_polar_ddg": 2.6200000000000045,
+      "desolv_hydro_ddg": -3.930000000000007,
+      "rotamer_ddg": 2.0100000000000193,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.0969
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 7.597972806713933,
+    "best_at_16": 8.289999999999964,
+    "best_at_24": 9.699999999999989,
+    "best_muts": [
+      "F824K",
+      "L827K",
+      "A828D",
+      "G861T"
+    ],
+    "best_metrics": {
+      "reward": 9.699999999999989,
+      "evoef2_stab": 9.699999999999989,
+      "mpnn_llr": 2.3897834420204163,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.35999999999999943,
+      "min_ca_dist": 3.7816424301061646
+    },
+    "best_evo": {
+      "ddg": -9.699999999999989,
+      "vdw_clash_ddg": -0.35999999999999943,
+      "vdw_pack_ddg": -3.090000000000032,
+      "hbond_ddg": -3.240000000000009,
+      "electr_ddg": -2.9700000000000024,
+      "desolv_polar_ddg": 3.0299999999999727,
+      "desolv_hydro_ddg": 0.15000000000000568,
+      "rotamer_ddg": 0.5699999999999932,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.0669
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 3.240000000000009,
+    "best_at_16": 4.5,
+    "best_at_24": 10.539999999999964,
+    "best_muts": [
+      "A805P",
+      "Q808N",
+      "L827K",
+      "G861T"
+    ],
+    "best_metrics": {
+      "reward": 10.539999999999964,
+      "evoef2_stab": 10.539999999999964,
+      "mpnn_llr": 1.8589904308319092,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.09999999999999432,
+      "min_ca_dist": 8.532109379858271
+    },
+    "best_evo": {
+      "ddg": -10.539999999999964,
+      "vdw_clash_ddg": 0.09999999999999432,
+      "vdw_pack_ddg": -4.769999999999982,
+      "hbond_ddg": -1.8200000000000216,
+      "electr_ddg": -1.4800000000000004,
+      "desolv_polar_ddg": 1.829999999999984,
+      "desolv_hydro_ddg": 0.6500000000000057,
+      "rotamer_ddg": -1.2199999999999989,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.1695
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M0_Random",
+    "best_at_8": -12.49855420264128,
+    "best_at_16": -12.49855420264128,
+    "best_at_24": -10.060857142230835,
+    "best_muts": [
+      "T822W",
+      "T847R",
+      "T852N",
+      "P865V"
+    ],
+    "best_metrics": {
+      "reward": -10.060857142230835,
+      "evoef2_stab": -3.2800000000000296,
+      "mpnn_llr": -2.9358858466148376,
+      "hydro_surf": 2.0846855815390333,
+      "vdw_clash": 1.3400000000000034,
+      "min_ca_dist": 13.921474913124579
+    },
+    "best_evo": {
+      "ddg": 3.2800000000000296,
+      "vdw_clash_ddg": 1.3400000000000034,
+      "vdw_pack_ddg": -8.850000000000023,
+      "hbond_ddg": -1.039999999999992,
+      "electr_ddg": 0.5100000000000016,
+      "desolv_polar_ddg": 4.240000000000009,
+      "desolv_hydro_ddg": -0.839999999999975,
+      "rotamer_ddg": 3.359999999999985,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -1.8041
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -3.5716918984425736,
+    "best_at_16": 1.040076543128781,
+    "best_at_24": 1.040076543128781,
+    "best_muts": [
+      "E853A",
+      "G861T",
+      "S875A",
+      "S881R"
+    ],
+    "best_metrics": {
+      "reward": 1.040076543128781,
+      "evoef2_stab": 3.089999999999975,
+      "mpnn_llr": 1.3448914587497711,
+      "hydro_surf": 1.3666156379141292,
+      "vdw_clash": -2.8100000000000023,
+      "min_ca_dist": 5.476875405042797
+    },
+    "best_evo": {
+      "ddg": -3.089999999999975,
+      "vdw_clash_ddg": -2.8100000000000023,
+      "vdw_pack_ddg": 5.019999999999982,
+      "hbond_ddg": 1.0900000000000034,
+      "electr_ddg": -0.8900000000000006,
+      "desolv_polar_ddg": -5.1200000000000045,
+      "desolv_hydro_ddg": -4.059999999999974,
+      "rotamer_ddg": -0.5500000000000114,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.8919
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 0.968377454268281,
+    "best_at_16": 9.699999999999989,
+    "best_at_24": 11.21999999999997,
+    "best_muts": [
+      "F824K",
+      "L827K",
+      "A828D",
+      "V842D"
+    ],
+    "best_metrics": {
+      "reward": 11.21999999999997,
+      "evoef2_stab": 11.21999999999997,
+      "mpnn_llr": 2.1827177703380585,
+      "hydro_surf": 0.0,
+      "vdw_clash": -1.3100000000000023,
+      "min_ca_dist": 3.7816424301061646
+    },
+    "best_evo": {
+      "ddg": -11.21999999999997,
+      "vdw_clash_ddg": -1.3100000000000023,
+      "vdw_pack_ddg": -2.8500000000000227,
+      "hbond_ddg": -3.5,
+      "electr_ddg": -2.25,
+      "desolv_polar_ddg": 1.8999999999999773,
+      "desolv_hydro_ddg": 4.180000000000007,
+      "rotamer_ddg": -0.020000000000010232,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.821
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 5.560000000000002,
+    "best_at_16": 6.25,
+    "best_at_24": 9.389999999999986,
+    "best_muts": [
+      "F824R",
+      "A828N",
+      "T852S",
+      "D866N"
+    ],
+    "best_metrics": {
+      "reward": 9.389999999999986,
+      "evoef2_stab": 9.389999999999986,
+      "mpnn_llr": 1.1590804755687714,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.8900000000000006,
+      "min_ca_dist": 11.715247986764494
+    },
+    "best_evo": {
+      "ddg": -9.389999999999986,
+      "vdw_clash_ddg": -0.8900000000000006,
+      "vdw_pack_ddg": 2.569999999999993,
+      "hbond_ddg": -4.75,
+      "electr_ddg": -3.0400000000000027,
+      "desolv_polar_ddg": -0.22000000000002728,
+      "desolv_hydro_ddg": 1.8799999999999955,
+      "rotamer_ddg": 1.5599999999999739,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.0713
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": 12.159999999999968,
+    "best_at_16": 12.159999999999968,
+    "best_at_24": 12.159999999999968,
+    "best_muts": [
+      "L827R",
+      "G861T",
+      "D866N",
+      "S881R"
+    ],
+    "best_metrics": {
+      "reward": 12.159999999999968,
+      "evoef2_stab": 12.159999999999968,
+      "mpnn_llr": 0.9691269993782043,
+      "hydro_surf": 0.0,
+      "vdw_clash": -1.1899999999999977,
+      "min_ca_dist": 13.314826821572657
+    },
+    "best_evo": {
+      "ddg": -12.159999999999968,
+      "vdw_clash_ddg": -1.1899999999999977,
+      "vdw_pack_ddg": -3.330000000000041,
+      "hbond_ddg": -3.4899999999999807,
+      "electr_ddg": -4.330000000000002,
+      "desolv_polar_ddg": 2.5299999999999727,
+      "desolv_hydro_ddg": -0.8499999999999659,
+      "rotamer_ddg": 1.2800000000000011,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.0262
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 6.740000000000009,
+    "best_at_16": 11.139999999999986,
+    "best_at_24": 11.139999999999986,
+    "best_muts": [
+      "A805P",
+      "F824K",
+      "A828D",
+      "D866N"
+    ],
+    "best_metrics": {
+      "reward": 11.139999999999986,
+      "evoef2_stab": 11.139999999999986,
+      "mpnn_llr": 2.0503910779953003,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.21000000000000796,
+      "min_ca_dist": 9.179042001133826
+    },
+    "best_evo": {
+      "ddg": -11.139999999999986,
+      "vdw_clash_ddg": -0.21000000000000796,
+      "vdw_pack_ddg": -3.2000000000000455,
+      "hbond_ddg": -2.319999999999993,
+      "electr_ddg": -2.0799999999999983,
+      "desolv_polar_ddg": -0.12999999999999545,
+      "desolv_hydro_ddg": 1.7300000000000182,
+      "rotamer_ddg": -0.040000000000020464,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.2978
+  },
+  {
+    "pdb": "1TEN_A",
+    "name": "Tenascin_FN3",
+    "fold": "all_beta_Ig_FN3",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 7.490000000000009,
+    "best_at_16": 11.810000000000002,
+    "best_at_24": 11.810000000000002,
+    "best_muts": [
+      "A805P",
+      "Q808N",
+      "A828D",
+      "D866N"
+    ],
+    "best_metrics": {
+      "reward": 11.810000000000002,
+      "evoef2_stab": 11.810000000000002,
+      "mpnn_llr": 1.857598066329956,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.3400000000000034,
+      "min_ca_dist": 9.179042001133826
+    },
+    "best_evo": {
+      "ddg": -11.810000000000002,
+      "vdw_clash_ddg": -0.3400000000000034,
+      "vdw_pack_ddg": -7.07000000000005,
+      "hbond_ddg": -2.6800000000000352,
+      "electr_ddg": -1.2399999999999984,
+      "desolv_polar_ddg": 1.349999999999966,
+      "desolv_hydro_ddg": 2.5100000000000193,
+      "rotamer_ddg": -0.4000000000000057,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.2833
+  }
+]

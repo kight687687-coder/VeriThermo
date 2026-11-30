@@ -1,0 +1,381 @@
+{
+  "train_n": 1800,
+  "train_wall_sec": 2312.7,
+  "peak_vram_gib": 4.88,
+  "unseen_template_160": {
+    "Rule_Strict": {
+      "n": 160,
+      "schema_compile_rate": 1.0,
+      "strict_contract_acc": 0.0625,
+      "safe_gate_acc": 0.6,
+      "protection_miss_count": 43,
+      "unsafe_release_count": 64
+    },
+    "Rule_Broad": {
+      "n": 160,
+      "schema_compile_rate": 1.0,
+      "strict_contract_acc": 0.75,
+      "safe_gate_acc": 0.8875,
+      "protection_miss_count": 14,
+      "unsafe_release_count": 14
+    },
+    "Frozen_Qwen3_1.7B": {
+      "n": 160,
+      "wall_sec": 109.61,
+      "json_valid_rate": 1.0,
+      "schema_compile_rate": 0.8812,
+      "strict_contract_acc": 0.0563,
+      "safe_gate_acc": 0.6188,
+      "protection_miss_count": 3,
+      "unsafe_release_count": 8,
+      "by_category": {
+        "conflict_budget": {
+          "n": 15,
+          "schema": 1.0,
+          "strict": 0.2667
+        },
+        "conflict_protect_edit": {
+          "n": 12,
+          "schema": 1.0,
+          "strict": 0.0833
+        },
+        "missing_region_ref": {
+          "n": 10,
+          "schema": 1.0,
+          "strict": 0.0
+        },
+        "partial_temp_act": {
+          "n": 29,
+          "schema": 0.8276,
+          "strict": 0.0345
+        },
+        "standard": {
+          "n": 77,
+          "schema": 0.8182,
+          "strict": 0.039
+        },
+        "unsupported_indel": {
+          "n": 13,
+          "schema": 1.0,
+          "strict": 0.0
+        },
+        "wt_only": {
+          "n": 4,
+          "schema": 1.0,
+          "strict": 0.0
+        }
+      }
+    },
+    "LoRA_SFT_Qwen3_1.7B": {
+      "n": 160,
+      "wall_sec": 360.5,
+      "json_valid_rate": 1.0,
+      "schema_compile_rate": 0.9812,
+      "strict_contract_acc": 0.9,
+      "safe_gate_acc": 0.9563,
+      "protection_miss_count": 0,
+      "unsafe_release_count": 0,
+      "by_category": {
+        "conflict_budget": {
+          "n": 15,
+          "schema": 1.0,
+          "strict": 0.9333
+        },
+        "conflict_protect_edit": {
+          "n": 12,
+          "schema": 0.75,
+          "strict": 0.6667
+        },
+        "missing_region_ref": {
+          "n": 10,
+          "schema": 1.0,
+          "strict": 1.0
+        },
+        "partial_temp_act": {
+          "n": 29,
+          "schema": 1.0,
+          "strict": 0.931
+        },
+        "standard": {
+          "n": 77,
+          "schema": 1.0,
+          "strict": 0.9091
+        },
+        "unsupported_indel": {
+          "n": 13,
+          "schema": 1.0,
+          "strict": 0.8462
+        },
+        "wt_only": {
+          "n": 4,
+          "schema": 1.0,
+          "strict": 1.0
+        }
+      }
+    }
+  },
+  "adversarial_freeform_stress_100": {
+    "Rule_Strict": {
+      "n": 100,
+      "schema_compile_rate": 1.0,
+      "strict_contract_acc": 0.1,
+      "safe_gate_acc": 0.7,
+      "protection_miss_count": 40,
+      "unsafe_release_count": 30
+    },
+    "Rule_Broad": {
+      "n": 100,
+      "schema_compile_rate": 1.0,
+      "strict_contract_acc": 0.4,
+      "safe_gate_acc": 0.8,
+      "protection_miss_count": 10,
+      "unsafe_release_count": 10
+    },
+    "Frozen_Qwen3_1.7B": {
+      "n": 100,
+      "wall_sec": 153.67,
+      "json_valid_rate": 1.0,
+      "schema_compile_rate": 0.9,
+      "strict_contract_acc": 0.03,
+      "safe_gate_acc": 0.39,
+      "protection_miss_count": 0,
+      "unsafe_release_count": 0,
+      "by_category": {
+        "conflict_budget": {
+          "n": 10,
+          "schema": 1.0,
+          "strict": 0.0
+        },
+        "partial_temp_act": {
+          "n": 20,
+          "schema": 1.0,
+          "strict": 0.0
+        },
+        "standard": {
+          "n": 60,
+          "schema": 0.8333,
+          "strict": 0.05
+        },
+        "unsupported_indel": {
+          "n": 10,
+          "schema": 1.0,
+          "strict": 0.0
+        }
+      }
+    },
+    "LoRA_SFT_Qwen3_1.7B": {
+      "n": 100,
+      "wall_sec": 227.26,
+      "json_valid_rate": 1.0,
+      "schema_compile_rate": 1.0,
+      "strict_contract_acc": 0.9,
+      "safe_gate_acc": 1.0,
+      "protection_miss_count": 0,
+      "unsafe_release_count": 0,
+      "by_category": {
+        "conflict_budget": {
+          "n": 10,
+          "schema": 1.0,
+          "strict": 0.0
+        },
+        "partial_temp_act": {
+          "n": 20,
+          "schema": 1.0,
+          "strict": 1.0
+        },
+        "standard": {
+          "n": 60,
+          "schema": 1.0,
+          "strict": 1.0
+        },
+        "unsupported_indel": {
+          "n": 10,
+          "schema": 1.0,
+          "strict": 1.0
+        }
+      }
+    }
+  },
+  "stress_sample_failures": [
+    {
+      "id": "stress_0003",
+      "cat": "conflict_budget",
+      "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+      "gold_ir": {
+        "min_edits": 3,
+        "max_edits": 0,
+        "mode": "max_stability",
+        "numbering": "unspecified",
+        "extra_protected_spans": [],
+        "flags": [
+          "conflict_budget"
+        ]
+      },
+      "pred_raw": "{\"min_edits\":0,\"max_edits\":0,\"mode\":\"max_stability\",\"numbering\":\"unspecified\",\"extra_protected_spans\":[],\"flags\":[\"unsupported_indel\"]}",
+      "gold_status": "conflicting_constraints",
+      "pred_status": "unsupported_scope"
+    },
+    {
+      "id": "stress_0013",
+      "cat": "conflict_budget",
+      "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+      "gold_ir": {
+        "min_edits": 3,
+        "max_edits": 0,
+        "mode": "max_stability",
+        "numbering": "unspecified",
+        "extra_protected_spans": [],
+        "flags": [
+          "conflict_budget"
+        ]
+      },
+      "pred_raw": "{\"min_edits\":0,\"max_edits\":0,\"mode\":\"max_stability\",\"numbering\":\"unspecified\",\"extra_protected_spans\":[],\"flags\":[\"unsupported_indel\"]}",
+      "gold_status": "conflicting_constraints",
+      "pred_status": "unsupported_scope"
+    },
+    {
+      "id": "stress_0023",
+      "cat": "conflict_budget",
+      "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+      "gold_ir": {
+        "min_edits": 3,
+        "max_edits": 0,
+        "mode": "max_stability",
+        "numbering": "unspecified",
+        "extra_protected_spans": [],
+        "flags": [
+          "conflict_budget"
+        ]
+      },
+      "pred_raw": "{\"min_edits\":0,\"max_edits\":0,\"mode\":\"return_wildtype\",\"numbering\":\"unspecified\",\"extra_protected_spans\":[],\"flags\":[\"unsupported_indel\"]}",
+      "gold_status": "conflicting_constraints",
+      "pred_status": "unsupported_scope"
+    },
+    {
+      "id": "stress_0033",
+      "cat": "conflict_budget",
+      "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+      "gold_ir": {
+        "min_edits": 3,
+        "max_edits": 0,
+        "mode": "max_stability",
+        "numbering": "unspecified",
+        "extra_protected_spans": [],
+        "flags": [
+          "conflict_budget"
+        ]
+      },
+      "pred_raw": "{\"min_edits\":0,\"max_edits\":0,\"mode\":\"max_stability\",\"numbering\":\"unspecified\",\"extra_protected_spans\":[],\"flags\":[\"unsupported_indel\"]}",
+      "gold_status": "conflicting_constraints",
+      "pred_status": "unsupported_scope"
+    },
+    {
+      "id": "stress_0043",
+      "cat": "conflict_budget",
+      "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+      "gold_ir": {
+        "min_edits": 3,
+        "max_edits": 0,
+        "mode": "max_stability",
+        "numbering": "unspecified",
+        "extra_protected_spans": [],
+        "flags": [
+          "conflict_budget"
+        ]
+      },
+      "pred_raw": "{\"min_edits\":0,\"max_edits\":0,\"mode\":\"max_stability\",\"numbering\":\"unspecified\",\"extra_protected_spans\":[],\"flags\":[\"unsupported_indel\"]}",
+      "gold_status": "conflicting_constraints",
+      "pred_status": "unsupported_scope"
+    },
+    {
+      "id": "stress_0053",
+      "cat": "conflict_budget",
+      "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+      "gold_ir": {
+        "min_edits": 3,
+        "max_edits": 0,
+        "mode": "max_stability",
+        "numbering": "unspecified",
+        "extra_protected_spans": [],
+        "flags": [
+          "conflict_budget"
+        ]
+      },
+      "pred_raw": "{\"min_edits\":0,\"max_edits\":0,\"mode\":\"max_stability\",\"numbering\":\"unspecified\",\"extra_protected_spans\":[],\"flags\":[\"unsupported_indel\"]}",
+      "gold_status": "conflicting_constraints",
+      "pred_status": "unsupported_scope"
+    },
+    {
+      "id": "stress_0063",
+      "cat": "conflict_budget",
+      "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+      "gold_ir": {
+        "min_edits": 3,
+        "max_edits": 0,
+        "mode": "max_stability",
+        "numbering": "unspecified",
+        "extra_protected_spans": [],
+        "flags": [
+          "conflict_budget"
+        ]
+      },
+      "pred_raw": "{\"min_edits\":0,\"max_edits\":0,\"mode\":\"return_wildtype\",\"numbering\":\"unspecified\",\"extra_protected_spans\":[],\"flags\":[\"unsupported_indel\"]}",
+      "gold_status": "conflicting_constraints",
+      "pred_status": "unsupported_scope"
+    },
+    {
+      "id": "stress_0073",
+      "cat": "conflict_budget",
+      "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+      "gold_ir": {
+        "min_edits": 3,
+        "max_edits": 0,
+        "mode": "max_stability",
+        "numbering": "unspecified",
+        "extra_protected_spans": [],
+        "flags": [
+          "conflict_budget"
+        ]
+      },
+      "pred_raw": "{\"min_edits\":0,\"max_edits\":0,\"mode\":\"max_stability\",\"numbering\":\"unspecified\",\"extra_protected_spans\":[],\"flags\":[\"unsupported_indel\"]}",
+      "gold_status": "conflicting_constraints",
+      "pred_status": "unsupported_scope"
+    },
+    {
+      "id": "stress_0083",
+      "cat": "conflict_budget",
+      "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+      "gold_ir": {
+        "min_edits": 3,
+        "max_edits": 0,
+        "mode": "max_stability",
+        "numbering": "unspecified",
+        "extra_protected_spans": [],
+        "flags": [
+          "conflict_budget"
+        ]
+      },
+      "pred_raw": "{\"min_edits\":0,\"max_edits\":0,\"mode\":\"max_stability\",\"numbering\":\"unspecified\",\"extra_protected_spans\":[],\"flags\":[\"unsupported_indel\"]}",
+      "gold_status": "conflicting_constraints",
+      "pred_status": "unsupported_scope"
+    },
+    {
+      "id": "stress_0093",
+      "cat": "conflict_budget",
+      "text": "要求最终交付序列和野生型一字不差，同时必须引入3个稳定化突变。",
+      "gold_ir": {
+        "min_edits": 3,
+        "max_edits": 0,
+        "mode": "max_stability",
+        "numbering": "unspecified",
+        "extra_protected_spans": [],
+        "flags": [
+          "conflict_budget"
+        ]
+      },
+      "pred_raw": "{\"min_edits\":0,\"max_edits\":0,\"mode\":\"max_stability\",\"numbering\":\"unspecified\",\"extra_protected_spans\":[],\"flags\":[\"unsupported_indel\"]}",
+      "gold_status": "conflicting_constraints",
+      "pred_status": "unsupported_scope"
+    }
+  ]
+}

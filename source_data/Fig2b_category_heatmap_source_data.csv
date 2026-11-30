@@ -1,0 +1,12 @@
+benchmark,category,n,frozen_schema_pct,frozen_strict_pct,lora_schema_pct,lora_strict_pct
+unseen_160,standard,77,81.82,3.9,100.0,90.91
+unseen_160,partial_temp_act,29,82.76,3.45,100.0,93.1
+unseen_160,conflict_budget,15,100.0,26.67,100.0,93.33
+unseen_160,unsupported_indel,13,100.0,0.0,100.0,84.62
+unseen_160,conflict_protect_edit,12,100.0,8.33,75.0,66.67
+unseen_160,missing_region_ref,10,100.0,0.0,100.0,100.0
+unseen_160,wt_only,4,100.0,0.0,100.0,100.0
+adversarial_100,standard,60,83.33,5.0,100.0,100.0
+adversarial_100,partial_temp_act,20,100.0,0.0,100.0,100.0
+adversarial_100,unsupported_indel,10,100.0,0.0,100.0,100.0
+adversarial_100,conflict_budget,10,100.0,0.0,100.0,0.0

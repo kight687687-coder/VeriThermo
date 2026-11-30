@@ -1,0 +1,353 @@
+[
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": 0.5694921913832078,
+    "best_at_16": 0.8477169045006543,
+    "best_at_24": 2.4817752868825336,
+    "best_muts": [
+      "G5E",
+      "A19E",
+      "H24V",
+      "N132R"
+    ],
+    "best_metrics": {
+      "reward": 2.4817752868825336,
+      "evoef2_stab": 2.6499999999999773,
+      "mpnn_llr": 1.949270486831665,
+      "hydro_surf": 0.11214980874496236,
+      "vdw_clash": -0.5699999999999932,
+      "min_ca_dist": 9.293190444794288
+    },
+    "best_evo": {
+      "ddg": -2.6499999999999773,
+      "vdw_clash_ddg": -0.5699999999999932,
+      "vdw_pack_ddg": 1.4500000000000455,
+      "hbond_ddg": 1.4500000000000455,
+      "electr_ddg": -1.3499999999999943,
+      "desolv_polar_ddg": 0.2800000000000864,
+      "desolv_hydro_ddg": -5.829999999999984,
+      "rotamer_ddg": 0.0,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.3947,
+    "soluble_mpnn_wt_llr": 2.381,
+    "soluble_mpnn_joint_llr": 2.517
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": 1.8563581905210103,
+    "best_at_16": 6.66262076379011,
+    "best_at_24": 6.938559417425169,
+    "best_muts": [
+      "G5E",
+      "K87E",
+      "I107L",
+      "N132R"
+    ],
+    "best_metrics": {
+      "reward": 6.938559417425169,
+      "evoef2_stab": 7.529999999999973,
+      "mpnn_llr": 1.7529421746730804,
+      "hydro_surf": 0.21429372171653607,
+      "vdw_clash": 2.539999999999999,
+      "min_ca_dist": 11.719383178612265
+    },
+    "best_evo": {
+      "ddg": -7.529999999999973,
+      "vdw_clash_ddg": 2.539999999999999,
+      "vdw_pack_ddg": -6.5900000000001455,
+      "hbond_ddg": -3.3100000000000023,
+      "electr_ddg": -1.0800000000000125,
+      "desolv_polar_ddg": 2.840000000000032,
+      "desolv_hydro_ddg": -1.579999999999984,
+      "rotamer_ddg": -0.29000000000002046,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.9359,
+    "soluble_mpnn_wt_llr": 1.9837,
+    "soluble_mpnn_joint_llr": 2.4175
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 8.25750729431681,
+    "best_at_16": 8.25750729431681,
+    "best_at_24": 8.25750729431681,
+    "best_muts": [
+      "V13I",
+      "A19Q",
+      "H116K",
+      "N132R"
+    ],
+    "best_metrics": {
+      "reward": 8.25750729431681,
+      "evoef2_stab": 8.269999999999982,
+      "mpnn_llr": 1.7085072696208954,
+      "hydro_surf": 0.008328470455447694,
+      "vdw_clash": -0.2499999999999929,
+      "min_ca_dist": 9.767252181996076
+    },
+    "best_evo": {
+      "ddg": -8.269999999999982,
+      "vdw_clash_ddg": -0.2499999999999929,
+      "vdw_pack_ddg": -6.7000000000000455,
+      "hbond_ddg": -0.5400000000000205,
+      "electr_ddg": -1.990000000000009,
+      "desolv_polar_ddg": 4.6200000000000045,
+      "desolv_hydro_ddg": -1.9800000000000182,
+      "rotamer_ddg": 0.12000000000000455,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.8273,
+    "soluble_mpnn_wt_llr": 1.8692,
+    "soluble_mpnn_joint_llr": 2.2383
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": 0.5694921913832078,
+    "best_at_16": 0.5694921913832078,
+    "best_at_24": 2.0717752868824517,
+    "best_muts": [
+      "G5E",
+      "H24V",
+      "S117E",
+      "N132R"
+    ],
+    "best_metrics": {
+      "reward": 2.0717752868824517,
+      "evoef2_stab": 2.2399999999998954,
+      "mpnn_llr": 2.077181398868561,
+      "hydro_surf": 0.11214980874496236,
+      "vdw_clash": -0.5,
+      "min_ca_dist": 10.477514100324028
+    },
+    "best_evo": {
+      "ddg": -2.2399999999998954,
+      "vdw_clash_ddg": -0.5,
+      "vdw_pack_ddg": 2.2000000000000455,
+      "hbond_ddg": 1.7900000000000773,
+      "electr_ddg": -0.9099999999999966,
+      "desolv_polar_ddg": -1.0199999999999818,
+      "desolv_hydro_ddg": -6.659999999999968,
+      "rotamer_ddg": -0.3499999999999659,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.5125,
+    "soluble_mpnn_wt_llr": 2.4389,
+    "soluble_mpnn_joint_llr": 2.5378
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": 3.501568640681829,
+    "best_at_16": 8.338559417425165,
+    "best_at_24": 8.338559417425165,
+    "best_muts": [
+      "H81D",
+      "K87E",
+      "H113D",
+      "S117E"
+    ],
+    "best_metrics": {
+      "reward": 8.338559417425165,
+      "evoef2_stab": 8.659999999999968,
+      "mpnn_llr": 1.361111044883728,
+      "hydro_surf": 0.21429372171653607,
+      "vdw_clash": 0.6000000000000014,
+      "min_ca_dist": 6.205935913701681
+    },
+    "best_evo": {
+      "ddg": -8.659999999999968,
+      "vdw_clash_ddg": 0.6000000000000014,
+      "vdw_pack_ddg": -4.430000000000064,
+      "hbond_ddg": -4.240000000000009,
+      "electr_ddg": -1.6800000000000068,
+      "desolv_polar_ddg": 2.550000000000068,
+      "desolv_hydro_ddg": 0.13999999999998636,
+      "rotamer_ddg": -0.7900000000000205,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.0713,
+    "soluble_mpnn_wt_llr": 1.8662,
+    "soluble_mpnn_joint_llr": 1.7902
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 5.292507294316814,
+    "best_at_16": 5.292507294316814,
+    "best_at_24": 5.292507294316814,
+    "best_muts": [
+      "V13I",
+      "A19Q",
+      "A22E",
+      "N132R"
+    ],
+    "best_metrics": {
+      "reward": 5.292507294316814,
+      "evoef2_stab": 6.139999999999986,
+      "mpnn_llr": 1.2902846038341522,
+      "hydro_surf": 0.008328470455447694,
+      "vdw_clash": 3.6700000000000017,
+      "min_ca_dist": 9.101290473994926
+    },
+    "best_evo": {
+      "ddg": -6.139999999999986,
+      "vdw_clash_ddg": 3.6700000000000017,
+      "vdw_pack_ddg": -10.120000000000118,
+      "hbond_ddg": -1.3899999999999864,
+      "electr_ddg": -2.730000000000004,
+      "desolv_polar_ddg": 5.57000000000005,
+      "desolv_hydro_ddg": -0.9499999999999886,
+      "rotamer_ddg": 1.0500000000000114,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.3375,
+    "soluble_mpnn_wt_llr": 1.285,
+    "soluble_mpnn_joint_llr": 1.6151
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": 0.5694921913832078,
+    "best_at_16": 2.311775286882461,
+    "best_at_24": 2.4817752868825336,
+    "best_muts": [
+      "G5E",
+      "A19E",
+      "H24V",
+      "N132R"
+    ],
+    "best_metrics": {
+      "reward": 2.4817752868825336,
+      "evoef2_stab": 2.6499999999999773,
+      "mpnn_llr": 1.949270486831665,
+      "hydro_surf": 0.11214980874496236,
+      "vdw_clash": -0.5699999999999932,
+      "min_ca_dist": 9.293190444794288
+    },
+    "best_evo": {
+      "ddg": -2.6499999999999773,
+      "vdw_clash_ddg": -0.5699999999999932,
+      "vdw_pack_ddg": 1.4500000000000455,
+      "hbond_ddg": 1.4500000000000455,
+      "electr_ddg": -1.3499999999999943,
+      "desolv_polar_ddg": 0.2800000000000864,
+      "desolv_hydro_ddg": -5.829999999999984,
+      "rotamer_ddg": 0.0,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.3947,
+    "soluble_mpnn_wt_llr": 2.381,
+    "soluble_mpnn_joint_llr": 2.517
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": -10.525507808616847,
+    "best_at_16": 8.498559417425133,
+    "best_at_24": 8.498559417425133,
+    "best_muts": [
+      "G5E",
+      "K87E",
+      "H116K",
+      "S117E"
+    ],
+    "best_metrics": {
+      "reward": 8.498559417425133,
+      "evoef2_stab": 8.819999999999936,
+      "mpnn_llr": 1.9561756551265717,
+      "hydro_surf": 0.21429372171653607,
+      "vdw_clash": 0.8400000000000034,
+      "min_ca_dist": 3.871772438363184
+    },
+    "best_evo": {
+      "ddg": -8.819999999999936,
+      "vdw_clash_ddg": 0.8400000000000034,
+      "vdw_pack_ddg": -9.059999999999945,
+      "hbond_ddg": -3.230000000000018,
+      "electr_ddg": -0.15000000000000568,
+      "desolv_polar_ddg": 4.4500000000000455,
+      "desolv_hydro_ddg": -2.5500000000000114,
+      "rotamer_ddg": 1.1399999999999864,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.936,
+    "soluble_mpnn_wt_llr": 2.1934,
+    "soluble_mpnn_joint_llr": 2.1454
+  },
+  {
+    "pdb": "1BVC_A",
+    "name": "Myoglobin",
+    "fold": "all_alpha_globin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 5.229965702899207,
+    "best_at_16": 5.229965702899207,
+    "best_at_24": 7.227507294316724,
+    "best_muts": [
+      "G5E",
+      "V13I",
+      "A19Q",
+      "H116K"
+    ],
+    "best_metrics": {
+      "reward": 7.227507294316724,
+      "evoef2_stab": 7.239999999999895,
+      "mpnn_llr": 1.8411702811717987,
+      "hydro_surf": 0.008328470455447694,
+      "vdw_clash": 0.5300000000000011,
+      "min_ca_dist": 9.767252181996076
+    },
+    "best_evo": {
+      "ddg": -7.239999999999895,
+      "vdw_clash_ddg": 0.5300000000000011,
+      "vdw_pack_ddg": -8.069999999999936,
+      "hbond_ddg": -0.8299999999999272,
+      "electr_ddg": -0.710000000000008,
+      "desolv_polar_ddg": 5.290000000000077,
+      "desolv_hydro_ddg": -2.7099999999999795,
+      "rotamer_ddg": 1.0,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.4463,
+    "soluble_mpnn_wt_llr": 1.939,
+    "soluble_mpnn_joint_llr": 2.0885
+  }
+]

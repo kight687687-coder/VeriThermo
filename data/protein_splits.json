@@ -1,0 +1,559 @@
+{
+  "train": [
+    {
+      "pdb_id": "2LZM",
+      "chain": "A",
+      "split_pref": "train",
+      "name": "T4_Lysozyme",
+      "fold": "alpha+beta_lysozyme",
+      "core_sites": [
+        11,
+        20,
+        26
+      ],
+      "key": "2LZM_A",
+      "length": 164,
+      "res_min": 1,
+      "res_max": 164,
+      "seq": "MNIFEMLRIDEGLRLKIYKDTEGYYTIGIGHLLTKSPSLNAAKSELDKAIGRNCNGVITKDEAEKLFNQDVDAAVRGILRNAKLKPVYDSLDAVRRCALINMVFQMGETGVAGFTNSLRMLQQKRWDEAAVNLAKSRWYNQTPNRAKRVITTFRTGTWDAYKNL"
+    },
+    {
+      "pdb_id": "1BNI",
+      "chain": "A",
+      "split_pref": "train",
+      "name": "Barnase",
+      "fold": "alpha+beta_microbial_rnase",
+      "core_sites": [
+        59,
+        73,
+        87,
+        102
+      ],
+      "key": "1BNI_A",
+      "length": 108,
+      "res_min": 3,
+      "res_max": 110,
+      "seq": "VINTFDGVADYLQTYHKLPDNYITKSEAQALGWVASKGNLADVAPGKSIGGDIFSNREGKLPGKSGRTWREADINYTSGFRNSDRILYSSDWLIYKTTDHYQTFTKIR"
+    },
+    {
+      "pdb_id": "2RN2",
+      "chain": "A",
+      "split_pref": "train",
+      "name": "RNase_H",
+      "fold": "alpha/beta_rnaseH",
+      "core_sites": [
+        10,
+        48,
+        70,
+        134
+      ],
+      "key": "2RN2_A",
+      "length": 155,
+      "res_min": 1,
+      "res_max": 155,
+      "seq": "MLKQVEIFTDGSCLGNPGPGGYGAILRYRGREKTFSAGYTRTTNNRMELMAAIVALEALKEHCEVILSTDSQYVRQGITQWIHNWKKRGWKTADKKPVKNVDLWQRLDAALGQHQIKWEWVKGHAGHPENERCDELARAAAMNPTLEDTGYQVEV"
+    },
+    {
+      "pdb_id": "1CSP",
+      "chain": "A",
+      "split_pref": "train",
+      "name": "CspB",
+      "fold": "all_beta_OB_coldshock",
+      "core_sites": [
+        15,
+        17,
+        27,
+        30
+      ],
+      "key": "1CSP_A",
+      "length": 67,
+      "res_min": 1,
+      "res_max": 67,
+      "seq": "MLEGKVKWFNSEKGFGFIEVEGQDDVFVHFSAIQGEGFKTLEEGQAVSFEIVEGNRGPQAANVTKEA"
+    },
+    {
+      "pdb_id": "1PGA",
+      "chain": "A",
+      "split_pref": "train",
+      "name": "Protein_G_B1",
+      "fold": "alpha+beta_beta_grasp_IgB",
+      "core_sites": [
+        27,
+        31,
+        35,
+        43
+      ],
+      "key": "1PGA_A",
+      "length": 56,
+      "res_min": 1,
+      "res_max": 56,
+      "seq": "MTYKLILNGKTLKGETTTEAVDAATAEKVFKQYANDNGVDGEWTYDDATKTFTVTE"
+    },
+    {
+      "pdb_id": "1SHG",
+      "chain": "A",
+      "split_pref": "train",
+      "name": "Spectrin_SH3",
+      "fold": "all_beta_SH3",
+      "core_sites": [
+        13,
+        36,
+        52,
+        54
+      ],
+      "key": "1SHG_A",
+      "length": 57,
+      "res_min": 6,
+      "res_max": 62,
+      "seq": "KELVLALYDYQEKSPREVTMKKGDILTLLNSTNKDWWKVEVNDRQGFVPAAYVKKLD"
+    },
+    {
+      "pdb_id": "1VQB",
+      "chain": "A",
+      "split_pref": "train",
+      "name": "Gene_V_ssDNA",
+      "fold": "all_beta_OB_ssDNA",
+      "core_sites": [
+        26,
+        41,
+        46,
+        73
+      ],
+      "key": "1VQB_A",
+      "length": 86,
+      "res_min": 1,
+      "res_max": 86,
+      "seq": "MIKVEIKPSQAQFTTRSGVSRQGKPYSLNEQLCYVDLGNEYPVLVKITLDEGQPAYAPGLYTVHLSSFKVGQFGSLMIDRLRLVPA"
+    },
+    {
+      "pdb_id": "2CI2",
+      "chain": "I",
+      "split_pref": "train",
+      "name": "Chymotrypsin_Inhibitor_2",
+      "fold": "alpha+beta_CI2",
+      "core_sites": [
+        57,
+        58,
+        59,
+        60
+      ],
+      "key": "2CI2_I",
+      "length": 65,
+      "res_min": 19,
+      "res_max": 83,
+      "seq": "NLKTEWPELVGKSVEEAKKVILQDKPEAQIIVLPVGTIVTMEYRIDRVRLFVDKLDNIAEVPRVG"
+    }
+  ],
+  "test": [
+    {
+      "pdb_id": "4LYZ",
+      "chain": "A",
+      "split_pref": "test",
+      "name": "HEW_Lysozyme",
+      "fold": "alpha+beta_c_lysozyme",
+      "core_sites": [
+        35,
+        52,
+        62,
+        63,
+        101
+      ],
+      "key": "4LYZ_A",
+      "length": 129,
+      "res_min": 1,
+      "res_max": 129,
+      "seq": "KVFGRCELAAAMKRHGLDNYRGYSLGNWVCAAKFESNFNTQATNRNTDGSTDYGILQINSRWWCNDGRTPGSRNLCNIPCSALLSSDITASVNCAKKIVSDGNGMNAWVAWRNRCKGTDVQAWIRGCRL"
+    },
+    {
+      "pdb_id": "1BVC",
+      "chain": "A",
+      "split_pref": "test",
+      "name": "Myoglobin",
+      "fold": "all_alpha_globin",
+      "core_sites": [
+        43,
+        64,
+        68,
+        93
+      ],
+      "key": "1BVC_A",
+      "length": 153,
+      "res_min": 1,
+      "res_max": 153,
+      "seq": "VLSEGEWQLVLHVWAKVEADVAGHGQDILIRLFKSHPETLEKFDRFKHLKTEAEMKASEDLKKHGVTVLTALGAILKKKGHHEAELKPLAQSHATKHKIPIKYLEFISEAIIHVLHSRHPGDFGADAQGAMNKALELFRKDIAAKYKELGYQG"
+    },
+    {
+      "pdb_id": "1SNC",
+      "chain": "A",
+      "split_pref": "test",
+      "name": "Staph_Nuclease",
+      "fold": "alpha+beta_OB_nuclease",
+      "core_sites": [
+        21,
+        35,
+        40,
+        43,
+        87
+      ],
+      "key": "1SNC_A",
+      "length": 135,
+      "res_min": 7,
+      "res_max": 141,
+      "seq": "LHKEPATLIKAIDGDTVKLMYKGQPMTFRLLLVDTPETKHPKKGVEKYGPEASAFTKKMVENAKKIEVEFDKGQRTDKYGRGLAYIYADGKMVNEALVRQGLAKVAYVYKPNNTHEQHLRKSEAQAKKEKLNIWS"
+    },
+    {
+      "pdb_id": "1UBQ",
+      "chain": "A",
+      "split_pref": "test",
+      "name": "Ubiquitin",
+      "fold": "alpha+beta_ubiquitin",
+      "core_sites": [
+        8,
+        44,
+        48,
+        70
+      ],
+      "key": "1UBQ_A",
+      "length": 76,
+      "res_min": 1,
+      "res_max": 76,
+      "seq": "MQIFVKTLTGKTITLEVEPSDTIENVKAKIQDKEGIPPDQQRLIFAGKQLEDGRTLSDYNIQKESTLHLVLRLRGG"
+    },
+    {
+      "pdb_id": "2AFG",
+      "chain": "A",
+      "split_pref": "test",
+      "name": "Acidic_FGF1",
+      "fold": "all_beta_trefoil",
+      "core_sites": [
+        112,
+        113,
+        118,
+        128
+      ],
+      "key": "2AFG_A",
+      "length": 129,
+      "res_min": 10,
+      "res_max": 138,
+      "seq": "KPKLLYCSNGGHFLRILPDGTVDGTRDRSDQHIQLQLSAESVGEVYIKSTETGQYLAMDTDGLLYGSQTPNEECLFLERLEENHYNTYISKKHAEKNWFVGLKKNGSCKRGPRTHYGQKAILFLPLPVS"
+    },
+    {
+      "pdb_id": "1CEY",
+      "chain": "A",
+      "split_pref": "test",
+      "name": "CheY_Regulator",
+      "fold": "alpha/beta_flavodoxin",
+      "core_sites": [
+        12,
+        13,
+        57,
+        109
+      ],
+      "key": "1CEY_A",
+      "length": 128,
+      "res_min": 2,
+      "res_max": 129,
+      "seq": "ADKELKFLVVDDFSTMRRIVRNLLKELGFNNVEEAEDGVDALNKLQAGGYGFVISDWNMPNMDGLELLKTIRADGAMSALPVLMVTAEAKKENIIAAAQAGASGYVVKPFTAATLEEKLNKIFEKLGM"
+    },
+    {
+      "pdb_id": "2IFB",
+      "chain": "A",
+      "split_pref": "test",
+      "name": "Intestinal_FABP",
+      "fold": "all_beta_lipocalin",
+      "core_sites": [
+        38,
+        106,
+        115,
+        126
+      ],
+      "key": "2IFB_A",
+      "length": 131,
+      "res_min": 1,
+      "res_max": 131,
+      "seq": "AFDGTWKVDRNENYEKFMEKMGINVVKRKLGAHDNLKLTITQEGNKFTVKESSNFRNIDVVFELGVDFAYSLADGTELTGTWTMEGNKLVGKFKRVDNGKELIAVREISGNELIQTYTYEGVEAKRIFKKE"
+    },
+    {
+      "pdb_id": "1TEN",
+      "chain": "A",
+      "split_pref": "test",
+      "name": "Tenascin_FN3",
+      "fold": "all_beta_Ig_FN3",
+      "core_sites": [
+        820,
+        835,
+        850,
+        870
+      ],
+      "key": "1TEN_A",
+      "length": 89,
+      "res_min": 803,
+      "res_max": 891,
+      "seq": "LDAPSQIEVKDVTDTTALITWFKPLAEIDGIELTYGIKDVPGDRTTIDLTEDENQYSIGNLKPDTEYEVSLISRRGDMSSNPAKETFTT"
+    },
+    {
+      "pdb_id": "1RTB",
+      "chain": "A",
+      "split_pref": "test",
+      "name": "RNase_A",
+      "fold": "alpha+beta_pancreatic_rnase",
+      "core_sites": [
+        12,
+        41,
+        119
+      ],
+      "key": "1RTB_A",
+      "length": 124,
+      "res_min": 1,
+      "res_max": 124,
+      "seq": "KETAAAKFERQHMDSSTSAASSSNYCNQMMKSRNLTKDRCKPVNTFVHESLADVQAVCSQKNVACKNGQTNCYQSYSTMSITDCRETGSSKYPNCAYKTTQANKHIIVACEGNPYVPVHFDASV"
+    },
+    {
+      "pdb_id": "1FKB",
+      "chain": "A",
+      "split_pref": "test",
+      "name": "FKBP12",
+      "fold": "alpha+beta_FKBP",
+      "core_sites": [
+        26,
+        37,
+        46,
+        56,
+        82
+      ],
+      "key": "1FKB_A",
+      "length": 107,
+      "res_min": 1,
+      "res_max": 107,
+      "seq": "GVQVETISPGDGRTFPKRGQTCVVHYTGMLEDGKKFDSSRDRNKPFKFMLGKQEVIRGWEEGVAQMSVGQRAKLTISPDYAYGATGHPGIIPPHATLVFDVELLKLE"
+    },
+    {
+      "pdb_id": "2ABD",
+      "chain": "A",
+      "split_pref": "test",
+      "name": "ACBP_4Helix",
+      "fold": "all_alpha_4helix_bundle",
+      "core_sites": [
+        24,
+        28,
+        31,
+        32
+      ],
+      "key": "2ABD_A",
+      "length": 86,
+      "res_min": 1,
+      "res_max": 86,
+      "seq": "SQAEFDKAAEEVKHLKTKPADEEMLFIYSHYKQATVGDINTERPGMLDFKGKAKWDAWNELKGTSKEDAMKAYIDKVEELKKKYGI"
+    },
+    {
+      "pdb_id": "1XNB",
+      "chain": "A",
+      "split_pref": "test",
+      "name": "Xylanase_GH11",
+      "fold": "all_beta_jellyroll_GH11",
+      "core_sites": [
+        78,
+        172
+      ],
+      "key": "1XNB_A",
+      "length": 185,
+      "res_min": 1,
+      "res_max": 185,
+      "seq": "ASTDYWQNWTDGGGIVNAVNGSGGNYSVNWSNTGNFVVGKGWTTGSPFRTINYNAGVWAPNGNGYLTLYGWTRSPLIEYYVVDSWGTYRPTGTYKGTVKSDGGTYDIYTTTRYNAPSIDGDRTTFTQYWSVRQSKRPTGSNATITFTNHVNAWKSHGMNLGSNWAYQVMATEGYQSSGSSNVTVW"
+    },
+    {
+      "pdb_id": "1BTL",
+      "chain": "A",
+      "split_pref": "test",
+      "name": "TEM1_BetaLactamase",
+      "fold": "alpha/beta_lactamase",
+      "core_sites": [
+        70,
+        73,
+        130,
+        166,
+        234
+      ],
+      "key": "1BTL_A",
+      "length": 263,
+      "res_min": 26,
+      "res_max": 290,
+      "seq": "HPETLVKVKDAEDQLGARVGYIELDLNSGKILESFRPEERFPMMSTFKVLLCGAVLSRIDAGQEQLGRRIHYSQNDLVEYSPVTEKHLTDGMTVRELCSAAITMSDNTAANLLLTTIGGPKELTAFLHNMGDHVTRLDRWEPELNEAIPNDERDTTMPVAMATTLRKLLTGELLTLASRQQLIDWMEADKVAGPLLRSALPAGWFIADKSGAGERGSRGIIAALGPDGKPSRIVVIYTTGSQATMDERNRQIAEIGASLIKHW"
+    },
+    {
+      "pdb_id": "1CA2",
+      "chain": "A",
+      "split_pref": "test",
+      "name": "Carbonic_Anhydrase_II",
+      "fold": "alpha+beta_metalloenzyme",
+      "core_sites": [
+        94,
+        96,
+        119,
+        199
+      ],
+      "key": "1CA2_A",
+      "length": 256,
+      "res_min": 4,
+      "res_max": 260,
+      "seq": "HWGYGKHNGPEHWHKDFPIAKGERQSPVDIDTHTAKYDPSLKPLSVSYDQATSLRILNNGHAFNVEFDDSQDKAVLKGGPLDGTYRLIQFHFHWGSLDGQGSEHTVDKKKYAAELHLVHWNTKYGDFGKAVQQPDGLAVLGIFLKVGSAKPGLQKVVDVLDSIKTKGKSADFTNFDPRGLLPESLDYWTYPGSLTTPPLLECVTWIVLKEPISVSSEQVLKFRKLNFNGEGEPEELMVDNWRPAQPLKNRQIKASF"
+    },
+    {
+      "pdb_id": "1PIN",
+      "chain": "A",
+      "split_pref": "test",
+      "name": "Pin1_PPIase",
+      "fold": "alpha/beta_parvulin",
+      "core_sites": [
+        59,
+        68,
+        113,
+        154,
+        157
+      ],
+      "key": "1PIN_A",
+      "length": 153,
+      "res_min": 6,
+      "res_max": 163,
+      "seq": "KLPPGWEKRMSRSSGRVYYFNHITNASQWERPSGGKNGQGEPARVRCSHLLVKHSQSRRPSSWRQEKITRTKEEALELINGYIQKIKSGEEDFESLASQFSDCSSAKARGDLGAFSRGQMQKPFEDASFALRTGEMSGPVFTDSGIHIILRTE"
+    }
+  ],
+  "mmseqs_internal_hits_ge20": [
+    [
+      "1RGG_A",
+      "1BNI_A",
+      36.6,
+      59
+    ],
+    [
+      "1BNI_A",
+      "1RGG_A",
+      36.6,
+      59
+    ]
+  ],
+  "mmseqs_internal_conflicts_ge30": [
+    [
+      "1RGG_A",
+      "1BNI_A",
+      36.6,
+      59
+    ],
+    [
+      "1BNI_A",
+      "1RGG_A",
+      36.6,
+      59
+    ]
+  ],
+  "external_ref_hits_ge30": [
+    {
+      "query": "1SNC_A",
+      "target": "r0209",
+      "pident": 100.0,
+      "alnlen": 135
+    },
+    {
+      "query": "2IFB_A",
+      "target": "r0144",
+      "pident": 100.0,
+      "alnlen": 131
+    },
+    {
+      "query": "2IFB_A",
+      "target": "r0251",
+      "pident": 32.0,
+      "alnlen": 131
+    },
+    {
+      "query": "1CEY_A",
+      "target": "r0139",
+      "pident": 100.0,
+      "alnlen": 128
+    },
+    {
+      "query": "1CEY_A",
+      "target": "r0138",
+      "pident": 97.6,
+      "alnlen": 128
+    },
+    {
+      "query": "4LYZ_A",
+      "target": "r0229",
+      "pident": 100.0,
+      "alnlen": 129
+    },
+    {
+      "query": "4LYZ_A",
+      "target": "r0187",
+      "pident": 60.9,
+      "alnlen": 128
+    },
+    {
+      "query": "4LYZ_A",
+      "target": "r0107",
+      "pident": 53.0,
+      "alnlen": 129
+    },
+    {
+      "query": "1RTB_A",
+      "target": "r0147",
+      "pident": 100.0,
+      "alnlen": 124
+    },
+    {
+      "query": "1CA2_A",
+      "target": "r0234",
+      "pident": 100.0,
+      "alnlen": 256
+    },
+    {
+      "query": "1BVC_A",
+      "target": "r0255",
+      "pident": 100.0,
+      "alnlen": 153
+    },
+    {
+      "query": "2AFG_A",
+      "target": "r0141",
+      "pident": 100.0,
+      "alnlen": 129
+    },
+    {
+      "query": "1BTL_A",
+      "target": "r0235",
+      "pident": 99.2,
+      "alnlen": 263
+    },
+    {
+      "query": "1BTL_A",
+      "target": "r0197",
+      "pident": 39.5,
+      "alnlen": 250
+    },
+    {
+      "query": "1XNB_A",
+      "target": "r0172",
+      "pident": 100.0,
+      "alnlen": 185
+    },
+    {
+      "query": "2ABD_A",
+      "target": "r0240",
+      "pident": 100.0,
+      "alnlen": 86
+    },
+    {
+      "query": "1TEN_A",
+      "target": "r0175",
+      "pident": 100.0,
+      "alnlen": 89
+    },
+    {
+      "query": "1TEN_A",
+      "target": "r0206",
+      "pident": 35.9,
+      "alnlen": 89
+    }
+  ]
+}

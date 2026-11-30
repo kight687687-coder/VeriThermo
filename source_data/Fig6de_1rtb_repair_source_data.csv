@@ -1,0 +1,12 @@
+section,item,pre_or_old,post_or_new,value_1,value_2,notes
+energy_kcal_mol,vdW clash,before_S123Y,after_M79F,131.04,3.09,EvoEF2 mut-WT
+energy_kcal_mol,vdW packing,before_S123Y,after_M79F,-5.72,0.58,EvoEF2 mut-WT
+energy_kcal_mol,H-bond,before_S123Y,after_M79F,-3.32,-4.23,EvoEF2 mut-WT
+energy_kcal_mol,Electrostatics,before_S123Y,after_M79F,-0.14,1.04,EvoEF2 mut-WT
+energy_kcal_mol,Desolvation,before_S123Y,after_M79F,-6.24,0.84,EvoEF2 mut-WT
+energy_kcal_mol,Rotamer,before_S123Y,after_M79F,0.26,-1.00,EvoEF2 mut-WT
+energy_kcal_mol,Total ΔΔG,before_S123Y,after_M79F,110.10,-8.14,EvoEF2 mut-WT
+candidate_action,A,Y76K,A102S,-176.09,-110.67,old_dVol=-25.0;selected=False
+candidate_action,B,S123Y,M79F,7.21,8.14,old_dVol=104.6;selected=True
+candidate_action,C,D83T,M79F,-182.59,-117.06,old_dVol=5.0;selected=False
+candidate_action,D,A64K,A64I,-178.70,-111.61,old_dVol=80.0;selected=False

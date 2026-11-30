@@ -1,0 +1,16 @@
+Panel,PDB_Chain,Protein_Name,Structural_Fold,Length_aa,VeriThermo_ModeB_Mutations,CA_RMSD_vs_ESMFoldWT_A,ESMFold_pLDDT,Min_Pairwise_CA_Dist_A
+a,1BVC_A,Myoglobin,all-α globin,153,"V1S,V13I,H48N,H116K",0.082,93.59,10.10
+b,2ABD_A,ACBP 4-Helix,all-α 4-helix,86,"A3G,A20S,I39D,D75E",0.120,94.68,13.80
+c,1TEN_A,Tenascin FN3,all-β Ig/FN3,89,"A805P,Q808N,A828D,D866N",0.145,93.39,8.95
+d,2IFB_A,Intestinal FABP,all-β β-barrel,131,"V26E,N54K,A69K,S109E",0.154,91.71,14.24
+e,2AFG_A,Acidic FGF1,all-β trefoil,129,"Q40R,V51D,P121N,P134E",0.187,94.21,15.78
+f,1XNB_A,Xylanase GH11,all-β jelly-roll,185,"G56S,S74N,A142N,M158L",0.244,92.47,11.02
+g,1BTL_A,TEM-1 β-Lactamase,α/β lactamase,263,"D35Q,G78A,T140R,S258E",0.172,94.55,14.40
+h,1CEY_A,CheY Regulator,α/β flavodoxin,128,"G39P,M78R,I96E,T115E",0.444,87.79,15.06
+i,1PIN_A,Pin1 PPIase,α/β 2-domain,153,"S18N,Q66E,G91K,A118N",1.370,85.24,20.32
+j,1RTB_A,RNase A,α+β RNase,124,"A19G,A64K,A96T,A122S",0.096,91.96,11.17
+k,4LYZ_A,HEW Lysozyme,α+β lysozyme,129,"A10Q,N27D,V109P,A122Q",0.106,95.11,9.79
+l,1CA2_A,Carbonic Anh. II,α+β metallo,256,"S48E,L100N,S166K,L224A",0.187,94.23,8.05
+m,1FKB_A,FKBP12,α+β FKBP,107,"S8R,T14N,M29W,K73R",0.192,94.49,9.61
+n,1SNC_A,Staph. Nuclease,α+β OB-fold,135,"A17V,H46N,P56E,V66L",0.246,93.92,8.27
+o,1UBQ_A,Ubiquitin,α+β β-grasp,76,"A28K,D39E,G53D,E64D",0.294,90.42,9.91

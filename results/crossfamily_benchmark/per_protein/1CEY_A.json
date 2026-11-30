@@ -1,0 +1,1556 @@
+[
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M0_Random",
+    "best_at_8": 15.590000000000003,
+    "best_at_16": 21.48786973834038,
+    "best_at_24": 21.48786973834038,
+    "best_muts": [
+      "R18Q",
+      "D38K",
+      "L46D",
+      "E93Y"
+    ],
+    "best_metrics": {
+      "reward": 21.48786973834038,
+      "evoef2_stab": 24.53,
+      "mpnn_llr": -3.028086841106415,
+      "hydro_surf": 1.6846999511583345,
+      "vdw_clash": -17.909999999999997,
+      "min_ca_dist": 11.731751154102485
+    },
+    "best_evo": {
+      "ddg": -24.53,
+      "vdw_clash_ddg": -17.909999999999997,
+      "vdw_pack_ddg": -5.019999999999982,
+      "hbond_ddg": -3.6800000000000352,
+      "electr_ddg": -1.8599999999999994,
+      "desolv_polar_ddg": 5.089999999999975,
+      "desolv_hydro_ddg": 1.9399999999999977,
+      "rotamer_ddg": -2.2000000000000455,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -2.7637
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -29.400000000000006,
+    "best_at_16": 2.114999999999995,
+    "best_at_24": 8.669999999999987,
+    "best_muts": [
+      "V21I",
+      "N44R",
+      "A113V",
+      "T115Q"
+    ],
+    "best_metrics": {
+      "reward": 8.669999999999987,
+      "evoef2_stab": 8.669999999999987,
+      "mpnn_llr": 2.066262364387512,
+      "hydro_surf": 0.4061670667307791,
+      "vdw_clash": 1.3799999999999955,
+      "min_ca_dist": 5.413731092594651
+    },
+    "best_evo": {
+      "ddg": -8.669999999999987,
+      "vdw_clash_ddg": 1.3799999999999955,
+      "vdw_pack_ddg": -9.919999999999959,
+      "hbond_ddg": -2.05000000000004,
+      "electr_ddg": -1.5199999999999996,
+      "desolv_polar_ddg": 5.0400000000000205,
+      "desolv_hydro_ddg": -5.660000000000025,
+      "rotamer_ddg": 1.8899999999999864,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.0692
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -2.140000000000015,
+    "best_at_16": 6.0049999999999955,
+    "best_at_24": 8.14,
+    "best_muts": [
+      "G52Q",
+      "M63K",
+      "A113V",
+      "T115Q"
+    ],
+    "best_metrics": {
+      "reward": 8.14,
+      "evoef2_stab": 8.870000000000005,
+      "mpnn_llr": 2.293165922164917,
+      "hydro_surf": 0.40177317024699977,
+      "vdw_clash": 3.460000000000008,
+      "min_ca_dist": 5.413731092594651
+    },
+    "best_evo": {
+      "ddg": -8.870000000000005,
+      "vdw_clash_ddg": 3.460000000000008,
+      "vdw_pack_ddg": -9.1099999999999,
+      "hbond_ddg": -2.8499999999999943,
+      "electr_ddg": -1.7899999999999991,
+      "desolv_polar_ddg": 5.3799999999999955,
+      "desolv_hydro_ddg": -3.7000000000000455,
+      "rotamer_ddg": 1.1100000000000136,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.5352
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 26.94999999999999,
+    "best_at_16": 26.94999999999999,
+    "best_at_24": 33.81,
+    "best_muts": [
+      "V40E",
+      "M60R",
+      "L69I",
+      "M78A"
+    ],
+    "best_metrics": {
+      "reward": 33.81,
+      "evoef2_stab": 33.81,
+      "mpnn_llr": 1.6654505729675293,
+      "hydro_surf": 0.00887523369360412,
+      "vdw_clash": -21.03,
+      "min_ca_dist": 10.926531494879027
+    },
+    "best_evo": {
+      "ddg": -33.81,
+      "vdw_clash_ddg": -21.03,
+      "vdw_pack_ddg": -6.629999999999882,
+      "hbond_ddg": -1.4700000000000273,
+      "electr_ddg": -2.3200000000000003,
+      "desolv_polar_ddg": 1.8600000000000136,
+      "desolv_hydro_ddg": 3.7099999999999795,
+      "rotamer_ddg": -2.3000000000000114,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.2201
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": 18.409999999999997,
+    "best_at_16": 21.169999999999987,
+    "best_at_24": 24.019999999999982,
+    "best_muts": [
+      "M60S",
+      "N62G",
+      "M63K",
+      "K119I"
+    ],
+    "best_metrics": {
+      "reward": 24.019999999999982,
+      "evoef2_stab": 24.019999999999982,
+      "mpnn_llr": 1.7908306121826172,
+      "hydro_surf": 4.115870399573465,
+      "vdw_clash": -13.549999999999983,
+      "min_ca_dist": 3.823616834074589
+    },
+    "best_evo": {
+      "ddg": -24.019999999999982,
+      "vdw_clash_ddg": -13.549999999999983,
+      "vdw_pack_ddg": -3.769999999999982,
+      "hbond_ddg": 0.15999999999993975,
+      "electr_ddg": -1.490000000000002,
+      "desolv_polar_ddg": 0.38999999999998636,
+      "desolv_hydro_ddg": -0.9500000000000455,
+      "rotamer_ddg": -3.4400000000000546,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.534
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 5.780000000000001,
+    "best_at_16": 7.079999999999984,
+    "best_at_24": 22.340000000000003,
+    "best_muts": [
+      "G39A",
+      "G65A",
+      "N94E",
+      "K119I"
+    ],
+    "best_metrics": {
+      "reward": 22.340000000000003,
+      "evoef2_stab": 22.340000000000003,
+      "mpnn_llr": 1.741687923669815,
+      "hydro_surf": 2.9342455519177464,
+      "vdw_clash": -8.730000000000018,
+      "min_ca_dist": 6.44493344092959
+    },
+    "best_evo": {
+      "ddg": -22.340000000000003,
+      "vdw_clash_ddg": -8.730000000000018,
+      "vdw_pack_ddg": -9.759999999999991,
+      "hbond_ddg": -0.12000000000003297,
+      "electr_ddg": -1.4299999999999997,
+      "desolv_polar_ddg": 3.3000000000000114,
+      "desolv_hydro_ddg": -10.139999999999986,
+      "rotamer_ddg": -2.3700000000000045,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.0409
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 5.219999999999999,
+    "best_at_16": 23.799999999999983,
+    "best_at_24": 23.799999999999983,
+    "best_muts": [
+      "V33W",
+      "G39A",
+      "M63G",
+      "G65A"
+    ],
+    "best_metrics": {
+      "reward": 23.799999999999983,
+      "evoef2_stab": 23.799999999999983,
+      "mpnn_llr": 2.060427188873291,
+      "hydro_surf": 0.2950281744034843,
+      "vdw_clash": -12.879999999999995,
+      "min_ca_dist": 6.44493344092959
+    },
+    "best_evo": {
+      "ddg": -23.799999999999983,
+      "vdw_clash_ddg": -12.879999999999995,
+      "vdw_pack_ddg": -8.67999999999995,
+      "hbond_ddg": -0.5699999999999932,
+      "electr_ddg": -0.9500000000000028,
+      "desolv_polar_ddg": 3.509999999999991,
+      "desolv_hydro_ddg": -1.7699999999999818,
+      "rotamer_ddg": -2.32000000000005,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.892
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M0_Random",
+    "best_at_8": 14.400000000000006,
+    "best_at_16": 14.400000000000006,
+    "best_at_24": 14.400000000000006,
+    "best_muts": [
+      "N23T",
+      "D41G",
+      "L66I",
+      "M129T"
+    ],
+    "best_metrics": {
+      "reward": 14.400000000000006,
+      "evoef2_stab": 14.400000000000006,
+      "mpnn_llr": -0.7168090343475342,
+      "hydro_surf": 1.7108187946015692,
+      "vdw_clash": -17.319999999999993,
+      "min_ca_dist": 13.773235300986158
+    },
+    "best_evo": {
+      "ddg": -14.400000000000006,
+      "vdw_clash_ddg": -17.319999999999993,
+      "vdw_pack_ddg": 5.480000000000018,
+      "hbond_ddg": 0.2899999999999636,
+      "electr_ddg": -1.4499999999999993,
+      "desolv_polar_ddg": -1.579999999999984,
+      "desolv_hydro_ddg": 2.449999999999932,
+      "rotamer_ddg": -2.8700000000000045,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -1.1199
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -29.400000000000006,
+    "best_at_16": 0.3050000000000068,
+    "best_at_24": 0.3050000000000068,
+    "best_muts": [
+      "V21I",
+      "T115Q",
+      "E117L",
+      "K119W"
+    ],
+    "best_metrics": {
+      "reward": 0.3050000000000068,
+      "evoef2_stab": 0.37000000000000455,
+      "mpnn_llr": 0.6458070278167725,
+      "hydro_surf": 2.7986625542026,
+      "vdw_clash": 2.1299999999999955,
+      "min_ca_dist": 5.255937087573066
+    },
+    "best_evo": {
+      "ddg": -0.37000000000000455,
+      "vdw_clash_ddg": 2.1299999999999955,
+      "vdw_pack_ddg": -8.469999999999914,
+      "hbond_ddg": 0.8200000000000216,
+      "electr_ddg": 2.1199999999999974,
+      "desolv_polar_ddg": 0.8600000000000136,
+      "desolv_hydro_ddg": -2.590000000000032,
+      "rotamer_ddg": -0.49000000000006594,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.547
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 10.129999999999995,
+    "best_at_16": 26.359999999999985,
+    "best_at_24": 26.359999999999985,
+    "best_muts": [
+      "V21I",
+      "G52D",
+      "N62G",
+      "M63G"
+    ],
+    "best_metrics": {
+      "reward": 26.359999999999985,
+      "evoef2_stab": 26.359999999999985,
+      "mpnn_llr": 2.902132570743561,
+      "hydro_surf": 1.481046918542982,
+      "vdw_clash": -16.53,
+      "min_ca_dist": 3.823616834074589
+    },
+    "best_evo": {
+      "ddg": -26.359999999999985,
+      "vdw_clash_ddg": -16.53,
+      "vdw_pack_ddg": -1.7999999999999545,
+      "hbond_ddg": 0.7699999999999818,
+      "electr_ddg": -1.9499999999999993,
+      "desolv_polar_ddg": -0.9499999999999886,
+      "desolv_hydro_ddg": -0.8899999999999864,
+      "rotamer_ddg": -2.8100000000000023,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.3909
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 25.039999999999992,
+    "best_at_16": 27.909999999999997,
+    "best_at_24": 28.25,
+    "best_muts": [
+      "G39P",
+      "N44E",
+      "I96E",
+      "T115K"
+    ],
+    "best_metrics": {
+      "reward": 28.25,
+      "evoef2_stab": 28.25,
+      "mpnn_llr": 1.7772928476333618,
+      "hydro_surf": 0.0,
+      "vdw_clash": -13.469999999999999,
+      "min_ca_dist": 8.406761085612308
+    },
+    "best_evo": {
+      "ddg": -28.25,
+      "vdw_clash_ddg": -13.469999999999999,
+      "vdw_pack_ddg": -11.539999999999964,
+      "hbond_ddg": -2.8300000000000125,
+      "electr_ddg": -3.1400000000000006,
+      "desolv_polar_ddg": 3.1499999999999773,
+      "desolv_hydro_ddg": -0.7300000000000182,
+      "rotamer_ddg": 2.4799999999999613,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.7857
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": 12.48999999999998,
+    "best_at_16": 23.539999999999992,
+    "best_at_24": 24.210000000000008,
+    "best_muts": [
+      "V21I",
+      "D38S",
+      "I96A",
+      "T115Q"
+    ],
+    "best_metrics": {
+      "reward": 24.210000000000008,
+      "evoef2_stab": 24.210000000000008,
+      "mpnn_llr": 2.1220006346702576,
+      "hydro_surf": 0.3298533371407275,
+      "vdw_clash": -18.689999999999998,
+      "min_ca_dist": 12.274523765761423
+    },
+    "best_evo": {
+      "ddg": -24.210000000000008,
+      "vdw_clash_ddg": -18.689999999999998,
+      "vdw_pack_ddg": 6.220000000000027,
+      "hbond_ddg": -1.700000000000017,
+      "electr_ddg": -1.7299999999999969,
+      "desolv_polar_ddg": -3.7199999999999704,
+      "desolv_hydro_ddg": 1.1399999999999864,
+      "rotamer_ddg": -0.6200000000000614,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.6871
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 2.1200000000000045,
+    "best_at_16": 5.11999999999999,
+    "best_at_24": 5.11999999999999,
+    "best_muts": [
+      "V21L",
+      "M63G",
+      "S79R",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 5.11999999999999,
+      "evoef2_stab": 5.689999999999998,
+      "mpnn_llr": 2.5899317264556885,
+      "hydro_surf": 0.0,
+      "vdw_clash": 3.140000000000015,
+      "min_ca_dist": 12.274523765761423
+    },
+    "best_evo": {
+      "ddg": -5.689999999999998,
+      "vdw_clash_ddg": 3.140000000000015,
+      "vdw_pack_ddg": -2.2299999999999045,
+      "hbond_ddg": -0.5500000000000114,
+      "electr_ddg": -0.22000000000000242,
+      "desolv_polar_ddg": -1.4800000000000182,
+      "desolv_hydro_ddg": 0.07999999999998408,
+      "rotamer_ddg": -0.43000000000006366,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.3169
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 4.9199999999999875,
+    "best_at_16": 4.960000000000008,
+    "best_at_24": 8.319999999999993,
+    "best_muts": [
+      "M63G",
+      "N94Q",
+      "A113V",
+      "M129P"
+    ],
+    "best_metrics": {
+      "reward": 8.319999999999993,
+      "evoef2_stab": 8.319999999999993,
+      "mpnn_llr": 2.317562699317932,
+      "hydro_surf": 0.40177317024699977,
+      "vdw_clash": -1.6699999999999875,
+      "min_ca_dist": 14.021282493541605
+    },
+    "best_evo": {
+      "ddg": -8.319999999999993,
+      "vdw_clash_ddg": -1.6699999999999875,
+      "vdw_pack_ddg": -0.7599999999999909,
+      "hbond_ddg": 1.1100000000000136,
+      "electr_ddg": -0.030000000000001137,
+      "desolv_polar_ddg": -1.9399999999999977,
+      "desolv_hydro_ddg": -0.27000000000003865,
+      "rotamer_ddg": -2.560000000000059,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.9919
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M0_Random",
+    "best_at_8": 2.7613606774806954,
+    "best_at_16": 9.405545598268503,
+    "best_at_24": 15.620309422016135,
+    "best_muts": [
+      "K4Q",
+      "V21M",
+      "D38M",
+      "F124V"
+    ],
+    "best_metrics": {
+      "reward": 15.620309422016135,
+      "evoef2_stab": 17.00999999999999,
+      "mpnn_llr": -1.9264603853225708,
+      "hydro_surf": 1.057552984618207,
+      "vdw_clash": -16.379999999999995,
+      "min_ca_dist": 13.608403146459613
+    },
+    "best_evo": {
+      "ddg": -17.00999999999999,
+      "vdw_clash_ddg": -16.379999999999995,
+      "vdw_pack_ddg": 8.56000000000006,
+      "hbond_ddg": -0.28999999999999204,
+      "electr_ddg": -2.4700000000000024,
+      "desolv_polar_ddg": -3.0400000000000205,
+      "desolv_hydro_ddg": -4.830000000000041,
+      "rotamer_ddg": 0.4399999999999409,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -1.4962
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -29.400000000000006,
+    "best_at_16": 0.3050000000000068,
+    "best_at_24": 0.3050000000000068,
+    "best_muts": [
+      "V21I",
+      "T115Q",
+      "E117L",
+      "K119W"
+    ],
+    "best_metrics": {
+      "reward": 0.3050000000000068,
+      "evoef2_stab": 0.37000000000000455,
+      "mpnn_llr": 0.6458070278167725,
+      "hydro_surf": 2.7986625542026,
+      "vdw_clash": 2.1299999999999955,
+      "min_ca_dist": 5.255937087573066
+    },
+    "best_evo": {
+      "ddg": -0.37000000000000455,
+      "vdw_clash_ddg": 2.1299999999999955,
+      "vdw_pack_ddg": -8.469999999999914,
+      "hbond_ddg": 0.8200000000000216,
+      "electr_ddg": 2.1199999999999974,
+      "desolv_polar_ddg": 0.8600000000000136,
+      "desolv_hydro_ddg": -2.590000000000032,
+      "rotamer_ddg": -0.49000000000006594,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.547
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 11.169999999999987,
+    "best_at_16": 16.460000000000008,
+    "best_at_24": 16.460000000000008,
+    "best_muts": [
+      "V21I",
+      "L69I",
+      "Y106I",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 16.460000000000008,
+      "evoef2_stab": 16.460000000000008,
+      "mpnn_llr": 2.138888418674469,
+      "hydro_surf": 1.4833258616366818,
+      "vdw_clash": -12.02000000000001,
+      "min_ca_dist": 12.104747599797586
+    },
+    "best_evo": {
+      "ddg": -16.460000000000008,
+      "vdw_clash_ddg": -12.02000000000001,
+      "vdw_pack_ddg": -2.92999999999995,
+      "hbond_ddg": -0.5200000000000102,
+      "electr_ddg": -1.6999999999999993,
+      "desolv_polar_ddg": 1.5,
+      "desolv_hydro_ddg": -4.050000000000011,
+      "rotamer_ddg": 1.1399999999999295,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.6358
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 22.98999999999998,
+    "best_at_16": 28.120000000000005,
+    "best_at_24": 28.120000000000005,
+    "best_muts": [
+      "V40K",
+      "M63R",
+      "G65S",
+      "T115Q"
+    ],
+    "best_metrics": {
+      "reward": 28.120000000000005,
+      "evoef2_stab": 28.120000000000005,
+      "mpnn_llr": 1.7517690658569336,
+      "hydro_surf": 0.0,
+      "vdw_clash": -13.619999999999976,
+      "min_ca_dist": 7.16452099870871
+    },
+    "best_evo": {
+      "ddg": -28.120000000000005,
+      "vdw_clash_ddg": -13.619999999999976,
+      "vdw_pack_ddg": -8.42999999999995,
+      "hbond_ddg": -3.7200000000000273,
+      "electr_ddg": -3.030000000000001,
+      "desolv_polar_ddg": 5.689999999999998,
+      "desolv_hydro_ddg": 0.9300000000000068,
+      "rotamer_ddg": 1.2999999999999545,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.0621
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": -2.1200000000000045,
+    "best_at_16": 23.379999999999995,
+    "best_at_24": 23.379999999999995,
+    "best_muts": [
+      "G39A",
+      "G52D",
+      "M63G",
+      "G65A"
+    ],
+    "best_metrics": {
+      "reward": 23.379999999999995,
+      "evoef2_stab": 23.379999999999995,
+      "mpnn_llr": 2.990226000547409,
+      "hydro_surf": 0.2950281744034843,
+      "vdw_clash": -9.799999999999983,
+      "min_ca_dist": 6.44493344092959
+    },
+    "best_evo": {
+      "ddg": -23.379999999999995,
+      "vdw_clash_ddg": -9.799999999999983,
+      "vdw_pack_ddg": -6.639999999999873,
+      "hbond_ddg": -0.5900000000000034,
+      "electr_ddg": -2.129999999999999,
+      "desolv_polar_ddg": 3.3500000000000227,
+      "desolv_hydro_ddg": -5.720000000000027,
+      "rotamer_ddg": -2.050000000000068,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.6655
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 7.079999999999984,
+    "best_at_16": 7.079999999999984,
+    "best_at_24": 23.22999999999999,
+    "best_muts": [
+      "G39A",
+      "G65A",
+      "N94E",
+      "K119V"
+    ],
+    "best_metrics": {
+      "reward": 23.22999999999999,
+      "evoef2_stab": 23.22999999999999,
+      "mpnn_llr": 1.953868955373764,
+      "hydro_surf": 2.839987788435094,
+      "vdw_clash": -9.090000000000003,
+      "min_ca_dist": 6.44493344092959
+    },
+    "best_evo": {
+      "ddg": -23.22999999999999,
+      "vdw_clash_ddg": -9.090000000000003,
+      "vdw_pack_ddg": -9.129999999999995,
+      "hbond_ddg": -0.13000000000002387,
+      "electr_ddg": -1.4299999999999997,
+      "desolv_polar_ddg": 3.1499999999999773,
+      "desolv_hydro_ddg": -10.120000000000005,
+      "rotamer_ddg": -2.82000000000005,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.0339
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M5_TEH2_Full",
+    "best_at_8": -2.220000000000013,
+    "best_at_16": 9.629999999999995,
+    "best_at_24": 12.280000000000001,
+    "best_muts": [
+      "V21I",
+      "M63G",
+      "N94E",
+      "A113V"
+    ],
+    "best_metrics": {
+      "reward": 12.280000000000001,
+      "evoef2_stab": 12.280000000000001,
+      "mpnn_llr": 2.2703678607940674,
+      "hydro_surf": 0.4061670667307791,
+      "vdw_clash": -1.0699999999999932,
+      "min_ca_dist": 8.777427899506145
+    },
+    "best_evo": {
+      "ddg": -12.280000000000001,
+      "vdw_clash_ddg": -1.0699999999999932,
+      "vdw_pack_ddg": -4.699999999999932,
+      "hbond_ddg": 1.4399999999999977,
+      "electr_ddg": -1.1400000000000006,
+      "desolv_polar_ddg": -0.18999999999999773,
+      "desolv_hydro_ddg": -4.970000000000027,
+      "rotamer_ddg": -1.8500000000000796,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.6165
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M0_Random",
+    "best_at_8": 16.265566253224062,
+    "best_at_16": 16.265566253224062,
+    "best_at_24": 16.265566253224062,
+    "best_muts": [
+      "L6N",
+      "S15G",
+      "F30V",
+      "V40N"
+    ],
+    "best_metrics": {
+      "reward": 16.265566253224062,
+      "evoef2_stab": 18.23999999999998,
+      "mpnn_llr": -1.539605975151062,
+      "hydro_surf": 0.2766831893662179,
+      "vdw_clash": -11.060000000000002,
+      "min_ca_dist": 6.379498726358301
+    },
+    "best_evo": {
+      "ddg": -18.23999999999998,
+      "vdw_clash_ddg": -11.060000000000002,
+      "vdw_pack_ddg": 4.400000000000091,
+      "hbond_ddg": -1.839999999999975,
+      "electr_ddg": -2.849999999999998,
+      "desolv_polar_ddg": -0.13999999999998636,
+      "desolv_hydro_ddg": 1.3999999999999773,
+      "rotamer_ddg": -1.3900000000000432,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -1.2525
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -32.18412737906412,
+    "best_at_16": -0.6391273790641208,
+    "best_at_24": 2.765872620935866,
+    "best_muts": [
+      "V21I",
+      "N44R",
+      "T115Q",
+      "E117L"
+    ],
+    "best_metrics": {
+      "reward": 2.765872620935866,
+      "evoef2_stab": 5.549999999999983,
+      "mpnn_llr": 1.40297532081604,
+      "hydro_surf": 1.856084919376078,
+      "vdw_clash": 0.9900000000000091,
+      "min_ca_dist": 5.255937087573066
+    },
+    "best_evo": {
+      "ddg": -5.549999999999983,
+      "vdw_clash_ddg": 0.9900000000000091,
+      "vdw_pack_ddg": -5.509999999999991,
+      "hbond_ddg": -1.2500000000000284,
+      "electr_ddg": -1.4000000000000021,
+      "desolv_polar_ddg": 2.990000000000009,
+      "desolv_hydro_ddg": -4.7000000000000455,
+      "rotamer_ddg": 0.5999999999999659,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.1832
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 8.288135318066788,
+    "best_at_16": 18.248135318066797,
+    "best_at_24": 21.3866871494596,
+    "best_muts": [
+      "G52D",
+      "M60R",
+      "M63G",
+      "L69I"
+    ],
+    "best_metrics": {
+      "reward": 21.3866871494596,
+      "evoef2_stab": 21.400000000000006,
+      "mpnn_llr": 2.439723014831543,
+      "hydro_surf": 0.00887523369360412,
+      "vdw_clash": -8.310000000000002,
+      "min_ca_dist": 7.893904697767858
+    },
+    "best_evo": {
+      "ddg": -21.400000000000006,
+      "vdw_clash_ddg": -8.310000000000002,
+      "vdw_pack_ddg": -9.169999999999959,
+      "hbond_ddg": -0.8999999999999773,
+      "electr_ddg": -2.039999999999999,
+      "desolv_polar_ddg": 4.889999999999986,
+      "desolv_hydro_ddg": 0.01999999999998181,
+      "rotamer_ddg": -1.8500000000000227,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.1596
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 30.00999999999999,
+    "best_at_16": 30.00999999999999,
+    "best_at_24": 30.00999999999999,
+    "best_muts": [
+      "V40Q",
+      "G52D",
+      "D75Q",
+      "I96E"
+    ],
+    "best_metrics": {
+      "reward": 30.00999999999999,
+      "evoef2_stab": 30.00999999999999,
+      "mpnn_llr": 1.7724136114120483,
+      "hydro_surf": 0.0,
+      "vdw_clash": -14.129999999999995,
+      "min_ca_dist": 14.89602393149855
+    },
+    "best_evo": {
+      "ddg": -30.00999999999999,
+      "vdw_clash_ddg": -14.129999999999995,
+      "vdw_pack_ddg": -6.0499999999999545,
+      "hbond_ddg": -1.900000000000034,
+      "electr_ddg": -5.119999999999997,
+      "desolv_polar_ddg": 3.0400000000000205,
+      "desolv_hydro_ddg": 0.839999999999975,
+      "rotamer_ddg": 0.8299999999999272,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.3539
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": 6.589999999999989,
+    "best_at_16": 21.430000000000007,
+    "best_at_24": 24.799999999999983,
+    "best_muts": [
+      "V40E",
+      "M63K",
+      "M78Q",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 24.799999999999983,
+      "evoef2_stab": 24.799999999999983,
+      "mpnn_llr": 2.426687002182007,
+      "hydro_surf": 0.0,
+      "vdw_clash": -11.249999999999972,
+      "min_ca_dist": 10.512385007083346
+    },
+    "best_evo": {
+      "ddg": -24.799999999999983,
+      "vdw_clash_ddg": -11.249999999999972,
+      "vdw_pack_ddg": -1.2999999999998408,
+      "hbond_ddg": -3.3600000000000136,
+      "electr_ddg": -4.890000000000001,
+      "desolv_polar_ddg": -0.12999999999999545,
+      "desolv_hydro_ddg": 5.649999999999977,
+      "rotamer_ddg": -0.7000000000000455,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.497
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 4.601689194145203,
+    "best_at_16": 4.601689194145203,
+    "best_at_24": 4.601689194145203,
+    "best_muts": [
+      "R18K",
+      "G52D",
+      "I96A",
+      "E117K"
+    ],
+    "best_metrics": {
+      "reward": 4.601689194145203,
+      "evoef2_stab": 7.389999999999986,
+      "mpnn_llr": 1.4196396470069885,
+      "hydro_surf": 0.17220720390318786,
+      "vdw_clash": 7.060000000000002,
+      "min_ca_dist": 16.53551058965528
+    },
+    "best_evo": {
+      "ddg": -7.389999999999986,
+      "vdw_clash_ddg": 7.060000000000002,
+      "vdw_pack_ddg": -5.439999999999941,
+      "hbond_ddg": -2.9700000000000273,
+      "electr_ddg": -5.359999999999999,
+      "desolv_polar_ddg": 5.930000000000007,
+      "desolv_hydro_ddg": -2.150000000000034,
+      "rotamer_ddg": -2.7000000000000455,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.4105
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 8.45340915527434,
+    "best_at_16": 24.090000000000003,
+    "best_at_24": 32.48999999999998,
+    "best_muts": [
+      "G39P",
+      "M78R",
+      "I96E",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 32.48999999999998,
+      "evoef2_stab": 32.48999999999998,
+      "mpnn_llr": 2.4687138199806213,
+      "hydro_surf": 0.0,
+      "vdw_clash": -14.120000000000005,
+      "min_ca_dist": 18.322810575049257
+    },
+    "best_evo": {
+      "ddg": -32.48999999999998,
+      "vdw_clash_ddg": -14.120000000000005,
+      "vdw_pack_ddg": -12.469999999999914,
+      "hbond_ddg": -3.3500000000000227,
+      "electr_ddg": -5.75,
+      "desolv_polar_ddg": 4.009999999999991,
+      "desolv_hydro_ddg": 3.0499999999999545,
+      "rotamer_ddg": 1.099999999999966,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.907
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M0_Random",
+    "best_at_8": -12.850752289685218,
+    "best_at_16": -4.958824267980985,
+    "best_at_24": 1.2712295258045145,
+    "best_muts": [
+      "A2N",
+      "A42N",
+      "M60H",
+      "A101T"
+    ],
+    "best_metrics": {
+      "reward": 1.2712295258045145,
+      "evoef2_stab": 6.659999999999997,
+      "mpnn_llr": -1.3125136494636536,
+      "hydro_surf": 0.0,
+      "vdw_clash": 10.340000000000003,
+      "min_ca_dist": 13.785833294667436
+    },
+    "best_evo": {
+      "ddg": -6.659999999999997,
+      "vdw_clash_ddg": 10.340000000000003,
+      "vdw_pack_ddg": -20.339999999999918,
+      "hbond_ddg": -3.0200000000000102,
+      "electr_ddg": -2.5600000000000023,
+      "desolv_polar_ddg": 12.149999999999977,
+      "desolv_hydro_ddg": 0.8999999999999773,
+      "rotamer_ddg": 0.3599999999999568,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -2.2219
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -32.18412737906412,
+    "best_at_16": -3.892993831303893,
+    "best_at_24": 1.2018829476640285,
+    "best_muts": [
+      "V21I",
+      "A113V",
+      "T115Q",
+      "K119W"
+    ],
+    "best_metrics": {
+      "reward": 1.2018829476640285,
+      "evoef2_stab": 3.4899999999999807,
+      "mpnn_llr": 1.3090940713882446,
+      "hydro_surf": 1.348744701557301,
+      "vdw_clash": 2.530000000000001,
+      "min_ca_dist": 5.413731092594651
+    },
+    "best_evo": {
+      "ddg": -3.4899999999999807,
+      "vdw_clash_ddg": 2.530000000000001,
+      "vdw_pack_ddg": -13.029999999999859,
+      "hbond_ddg": 0.030000000000001137,
+      "electr_ddg": 2.0700000000000003,
+      "desolv_polar_ddg": 2.990000000000009,
+      "desolv_hydro_ddg": -3.580000000000041,
+      "rotamer_ddg": 0.7899999999999636,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.1582
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 25.734726162792455,
+    "best_at_16": 30.07472616279246,
+    "best_at_24": 30.07472616279246,
+    "best_muts": [
+      "G39P",
+      "M63K",
+      "G65A",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 30.07472616279246,
+      "evoef2_stab": 30.139999999999986,
+      "mpnn_llr": 2.4999590516090393,
+      "hydro_surf": 0.04351589147168569,
+      "vdw_clash": -11.120000000000005,
+      "min_ca_dist": 6.44493344092959
+    },
+    "best_evo": {
+      "ddg": -30.139999999999986,
+      "vdw_clash_ddg": -11.120000000000005,
+      "vdw_pack_ddg": -12.92999999999995,
+      "hbond_ddg": -2.859999999999985,
+      "electr_ddg": -4.5,
+      "desolv_polar_ddg": 4.170000000000016,
+      "desolv_hydro_ddg": -3.7200000000000273,
+      "rotamer_ddg": 0.6399999999999295,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.0207
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 27.71340915527433,
+    "best_at_16": 27.71340915527433,
+    "best_at_24": 27.71340915527433,
+    "best_muts": [
+      "V21I",
+      "G39P",
+      "N44R",
+      "T115Q"
+    ],
+    "best_metrics": {
+      "reward": 27.71340915527433,
+      "evoef2_stab": 27.72,
+      "mpnn_llr": 1.90855872631073,
+      "hydro_surf": 0.0043938964837793755,
+      "vdw_clash": -11.569999999999993,
+      "min_ca_dist": 8.406761085612308
+    },
+    "best_evo": {
+      "ddg": -27.72,
+      "vdw_clash_ddg": -11.569999999999993,
+      "vdw_pack_ddg": -14.139999999999986,
+      "hbond_ddg": -2.5900000000000034,
+      "electr_ddg": -2.710000000000001,
+      "desolv_polar_ddg": 4.569999999999993,
+      "desolv_hydro_ddg": -4.720000000000027,
+      "rotamer_ddg": 2.0499999999999545,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.9126
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": 10.079999999999984,
+    "best_at_16": 23.419999999999987,
+    "best_at_24": 23.419999999999987,
+    "best_muts": [
+      "V40E",
+      "G52D",
+      "M60S",
+      "M63G"
+    ],
+    "best_metrics": {
+      "reward": 23.419999999999987,
+      "evoef2_stab": 23.419999999999987,
+      "mpnn_llr": 2.8698256611824036,
+      "hydro_surf": 0.0,
+      "vdw_clash": -9.849999999999994,
+      "min_ca_dist": 7.893904697767858
+    },
+    "best_evo": {
+      "ddg": -23.419999999999987,
+      "vdw_clash_ddg": -9.849999999999994,
+      "vdw_pack_ddg": -6.269999999999982,
+      "hbond_ddg": -2.0100000000000193,
+      "electr_ddg": -0.7800000000000011,
+      "desolv_polar_ddg": 3.3999999999999773,
+      "desolv_hydro_ddg": 2.670000000000016,
+      "rotamer_ddg": -2.0300000000000864,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.0337
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": -25.034999999999997,
+    "best_at_16": -1.9600000000000222,
+    "best_at_24": -1.9600000000000222,
+    "best_muts": [
+      "D3K",
+      "V21L",
+      "T115Q",
+      "M129P"
+    ],
+    "best_metrics": {
+      "reward": -1.9600000000000222,
+      "evoef2_stab": -0.5500000000000114,
+      "mpnn_llr": 2.2052153646945953,
+      "hydro_surf": 0.0,
+      "vdw_clash": 4.820000000000022,
+      "min_ca_dist": 8.184842423528602
+    },
+    "best_evo": {
+      "ddg": 0.5500000000000114,
+      "vdw_clash_ddg": 4.820000000000022,
+      "vdw_pack_ddg": -1.9699999999999136,
+      "hbond_ddg": -0.30000000000001137,
+      "electr_ddg": 0.46999999999999886,
+      "desolv_polar_ddg": 0.7599999999999909,
+      "desolv_hydro_ddg": 0.13999999999998636,
+      "rotamer_ddg": 0.12000000000000455,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.1515
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 4.151484473034699,
+    "best_at_16": 4.151484473034699,
+    "best_at_24": 9.120000000000005,
+    "best_muts": [
+      "G52D",
+      "M63G",
+      "N94Q",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 9.120000000000005,
+      "evoef2_stab": 9.120000000000005,
+      "mpnn_llr": 2.9556609988212585,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.30000000000001137,
+      "min_ca_dist": 14.021282493541605
+    },
+    "best_evo": {
+      "ddg": -9.120000000000005,
+      "vdw_clash_ddg": 0.30000000000001137,
+      "vdw_pack_ddg": -5.759999999999877,
+      "hbond_ddg": 0.060000000000002274,
+      "electr_ddg": -1.7099999999999973,
+      "desolv_polar_ddg": 2.589999999999975,
+      "desolv_hydro_ddg": 0.339999999999975,
+      "rotamer_ddg": -1.410000000000025,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.9842
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M0_Random",
+    "best_at_8": 0.4353521609306199,
+    "best_at_16": 14.179291257379859,
+    "best_at_24": 28.08787930348073,
+    "best_muts": [
+      "I20V",
+      "V40I",
+      "T71G",
+      "A77G"
+    ],
+    "best_metrics": {
+      "reward": 28.08787930348073,
+      "evoef2_stab": 28.590000000000003,
+      "mpnn_llr": -0.5917156934738159,
+      "hydro_surf": 0.24303143753903433,
+      "vdw_clash": -22.689999999999998,
+      "min_ca_dist": 10.976561100424627
+    },
+    "best_evo": {
+      "ddg": -28.590000000000003,
+      "vdw_clash_ddg": -22.689999999999998,
+      "vdw_pack_ddg": 2.6100000000001273,
+      "hbond_ddg": -0.5000000000000284,
+      "electr_ddg": -1.8399999999999999,
+      "desolv_polar_ddg": -4.240000000000009,
+      "desolv_hydro_ddg": 4.089999999999975,
+      "rotamer_ddg": -1.5000000000000568,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.7177
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -32.18412737906412,
+    "best_at_16": -3.892993831303893,
+    "best_at_24": -3.892993831303893,
+    "best_muts": [
+      "V21I",
+      "T115Q",
+      "E117L",
+      "K119W"
+    ],
+    "best_metrics": {
+      "reward": -3.892993831303893,
+      "evoef2_stab": 0.37000000000000455,
+      "mpnn_llr": 0.6458070278167725,
+      "hydro_surf": 2.7986625542026,
+      "vdw_clash": 2.1299999999999955,
+      "min_ca_dist": 5.255937087573066
+    },
+    "best_evo": {
+      "ddg": -0.37000000000000455,
+      "vdw_clash_ddg": 2.1299999999999955,
+      "vdw_pack_ddg": -8.469999999999914,
+      "hbond_ddg": 0.8200000000000216,
+      "electr_ddg": 2.1199999999999974,
+      "desolv_polar_ddg": 0.8600000000000136,
+      "desolv_hydro_ddg": -2.590000000000032,
+      "rotamer_ddg": -0.49000000000006594,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.547
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 12.004726162792466,
+    "best_at_16": 14.024726162792476,
+    "best_at_24": 16.994726162792475,
+    "best_muts": [
+      "M60R",
+      "G65A",
+      "I96E",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 16.994726162792475,
+      "evoef2_stab": 17.060000000000002,
+      "mpnn_llr": 2.6734676361083984,
+      "hydro_surf": 0.04351589147168569,
+      "vdw_clash": 0.4300000000000068,
+      "min_ca_dist": 9.227775769132307
+    },
+    "best_evo": {
+      "ddg": -17.060000000000002,
+      "vdw_clash_ddg": 0.4300000000000068,
+      "vdw_pack_ddg": -14.120000000000005,
+      "hbond_ddg": -2.030000000000001,
+      "electr_ddg": -3.830000000000002,
+      "desolv_polar_ddg": 8.160000000000025,
+      "desolv_hydro_ddg": -0.5799999999999841,
+      "rotamer_ddg": 0.0999999999999659,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.8241
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 23.900000000000006,
+    "best_at_16": 26.840000000000003,
+    "best_at_24": 30.22340915527432,
+    "best_muts": [
+      "V21I",
+      "V40R",
+      "N44K",
+      "M63K"
+    ],
+    "best_metrics": {
+      "reward": 30.22340915527432,
+      "evoef2_stab": 30.22999999999999,
+      "mpnn_llr": 1.3928179740905762,
+      "hydro_surf": 0.0043938964837793755,
+      "vdw_clash": -15.219999999999999,
+      "min_ca_dist": 6.276002452743833
+    },
+    "best_evo": {
+      "ddg": -30.22999999999999,
+      "vdw_clash_ddg": -15.219999999999999,
+      "vdw_pack_ddg": -4.949999999999932,
+      "hbond_ddg": -2.329999999999984,
+      "electr_ddg": -5.090000000000003,
+      "desolv_polar_ddg": 1.829999999999984,
+      "desolv_hydro_ddg": -0.9300000000000068,
+      "rotamer_ddg": 0.3799999999999386,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.7608
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": 18.293518340384264,
+    "best_at_16": 18.293518340384264,
+    "best_at_24": 18.293518340384264,
+    "best_muts": [
+      "V21L",
+      "V40K",
+      "G65V",
+      "E117R"
+    ],
+    "best_metrics": {
+      "reward": 18.293518340384264,
+      "evoef2_stab": 18.430000000000007,
+      "mpnn_llr": 1.582523673772812,
+      "hydro_surf": 0.090987773077161,
+      "vdw_clash": -3.3100000000000023,
+      "min_ca_dist": 10.065007058065323
+    },
+    "best_evo": {
+      "ddg": -18.430000000000007,
+      "vdw_clash_ddg": -3.3100000000000023,
+      "vdw_pack_ddg": -8.68999999999994,
+      "hbond_ddg": 0.3699999999999761,
+      "electr_ddg": -1.870000000000001,
+      "desolv_polar_ddg": 2.819999999999993,
+      "desolv_hydro_ddg": -9.509999999999991,
+      "rotamer_ddg": 1.6299999999999955,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.7248
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 5.7749999999999915,
+    "best_at_16": 7.108135318066809,
+    "best_at_24": 7.108135318066809,
+    "best_muts": [
+      "V21I",
+      "M63G",
+      "G65A",
+      "S79R"
+    ],
+    "best_metrics": {
+      "reward": 7.108135318066809,
+      "evoef2_stab": 7.180000000000007,
+      "mpnn_llr": 2.1818372011184692,
+      "hydro_surf": 0.047909787955465064,
+      "vdw_clash": 0.5,
+      "min_ca_dist": 7.16452099870871
+    },
+    "best_evo": {
+      "ddg": -7.180000000000007,
+      "vdw_clash_ddg": 0.5,
+      "vdw_pack_ddg": -0.6899999999999409,
+      "hbond_ddg": -0.03999999999999204,
+      "electr_ddg": 0.7699999999999996,
+      "desolv_polar_ddg": -1.6299999999999955,
+      "desolv_hydro_ddg": -3.9400000000000546,
+      "rotamer_ddg": -1.4400000000000546,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.8021
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "fold": "alpha/beta_flavodoxin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 26.09472616279247,
+    "best_at_16": 26.09472616279247,
+    "best_at_24": 26.09472616279247,
+    "best_muts": [
+      "G39P",
+      "G65A",
+      "S79R",
+      "I96E"
+    ],
+    "best_metrics": {
+      "reward": 26.09472616279247,
+      "evoef2_stab": 26.159999999999997,
+      "mpnn_llr": 1.7130581140518188,
+      "hydro_surf": 0.04351589147168569,
+      "vdw_clash": -11.840000000000003,
+      "min_ca_dist": 6.44493344092959
+    },
+    "best_evo": {
+      "ddg": -26.159999999999997,
+      "vdw_clash_ddg": -11.840000000000003,
+      "vdw_pack_ddg": -11.0,
+      "hbond_ddg": -1.240000000000009,
+      "electr_ddg": -2.0599999999999987,
+      "desolv_polar_ddg": 2.8100000000000023,
+      "desolv_hydro_ddg": -4.360000000000014,
+      "rotamer_ddg": 1.3299999999999272,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.1979
+  }
+]

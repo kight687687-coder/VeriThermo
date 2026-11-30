@@ -1,0 +1,5 @@
+method,unseen_strict_pct,unseen_ci95_lo,unseen_ci95_hi,adv_strict_pct,adv_ci95_lo,adv_ci95_hi,unseen_safegate_pct,adv_safegate_pct,pooled_protection_misses,pooled_unsafe_releases,pooled_total_violations
+Rule Strict,6.25,3.43,11.12,10.0,5.52,17.44,60.0,70.0,83,94,177
+Rule Broad,75.0,67.76,81.07,40.0,30.94,49.8,88.75,80.0,24,24,48
+Frozen 1.7B,5.63,2.99,10.35,3.0,1.03,8.45,61.88,39.0,3,8,11
+LoRA-SFT 1.7B,90.0,84.37,93.75,90.0,82.56,94.48,95.63,100.0,0,0,0

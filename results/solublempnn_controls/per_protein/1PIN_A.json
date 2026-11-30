@@ -1,0 +1,353 @@
+[
+  {
+    "pdb": "1PIN_A",
+    "name": "Pin1_PPIase",
+    "fold": "alpha/beta_parvulin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": 6.447745003360481,
+    "best_at_16": 6.447745003360481,
+    "best_at_24": 6.447745003360481,
+    "best_muts": [
+      "S18G",
+      "C57V",
+      "A118N",
+      "S138A"
+    ],
+    "best_metrics": {
+      "reward": 6.447745003360481,
+      "evoef2_stab": 7.57000000000005,
+      "mpnn_llr": 2.1701310873031616,
+      "hydro_surf": 0.3415033310930462,
+      "vdw_clash": 3.219999999999999,
+      "min_ca_dist": 7.153574965493131
+    },
+    "best_evo": {
+      "ddg": -7.57000000000005,
+      "vdw_clash_ddg": 3.219999999999999,
+      "vdw_pack_ddg": -2.9600000000000364,
+      "hbond_ddg": -1.0399999999999636,
+      "electr_ddg": -0.18000000000000682,
+      "desolv_polar_ddg": -1.0499999999999545,
+      "desolv_hydro_ddg": -3.6000000000000227,
+      "rotamer_ddg": -1.2100000000000364,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.4097,
+    "soluble_mpnn_wt_llr": 2.955,
+    "soluble_mpnn_joint_llr": 2.9431
+  },
+  {
+    "pdb": "1PIN_A",
+    "name": "Pin1_PPIase",
+    "fold": "alpha/beta_parvulin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": 4.387745003360408,
+    "best_at_16": 4.590000000000039,
+    "best_at_24": 5.5927450033604345,
+    "best_muts": [
+      "S18G",
+      "G20N",
+      "C57V",
+      "S138A"
+    ],
+    "best_metrics": {
+      "reward": 5.5927450033604345,
+      "evoef2_stab": 6.6299999999999955,
+      "mpnn_llr": 2.046804368495941,
+      "hydro_surf": 0.3415033310930462,
+      "vdw_clash": 3.049999999999983,
+      "min_ca_dist": 7.153574965493131
+    },
+    "best_evo": {
+      "ddg": -6.6299999999999955,
+      "vdw_clash_ddg": 3.049999999999983,
+      "vdw_pack_ddg": -2.4300000000000637,
+      "hbond_ddg": -0.7200000000000273,
+      "electr_ddg": 0.259999999999998,
+      "desolv_polar_ddg": -1.2999999999999545,
+      "desolv_hydro_ddg": -5.180000000000007,
+      "rotamer_ddg": -1.2900000000000773,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.6653,
+    "soluble_mpnn_wt_llr": 2.6972,
+    "soluble_mpnn_joint_llr": 2.7812
+  },
+  {
+    "pdb": "1PIN_A",
+    "name": "Pin1_PPIase",
+    "fold": "alpha/beta_parvulin",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 6.70500000000002,
+    "best_at_16": 6.70500000000002,
+    "best_at_24": 6.935000000000045,
+    "best_muts": [
+      "M15Q",
+      "C57V",
+      "G91E",
+      "A118N"
+    ],
+    "best_metrics": {
+      "reward": 6.935000000000045,
+      "evoef2_stab": 8.330000000000041,
+      "mpnn_llr": 1.8430438041687012,
+      "hydro_surf": 0.0,
+      "vdw_clash": 4.789999999999992,
+      "min_ca_dist": 11.657905646329798
+    },
+    "best_evo": {
+      "ddg": -8.330000000000041,
+      "vdw_clash_ddg": 4.789999999999992,
+      "vdw_pack_ddg": -12.31000000000006,
+      "hbond_ddg": -1.5299999999999727,
+      "electr_ddg": -1.8800000000000026,
+      "desolv_polar_ddg": 6.720000000000027,
+      "desolv_hydro_ddg": -2.089999999999975,
+      "rotamer_ddg": 1.0299999999999727,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.7673,
+    "soluble_mpnn_wt_llr": 2.2276,
+    "soluble_mpnn_joint_llr": 2.1502
+  },
+  {
+    "pdb": "1PIN_A",
+    "name": "Pin1_PPIase",
+    "fold": "alpha/beta_parvulin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": 6.447745003360481,
+    "best_at_16": 6.447745003360481,
+    "best_at_24": 6.447745003360481,
+    "best_muts": [
+      "S18G",
+      "C57V",
+      "A118N",
+      "S138A"
+    ],
+    "best_metrics": {
+      "reward": 6.447745003360481,
+      "evoef2_stab": 7.57000000000005,
+      "mpnn_llr": 2.1701310873031616,
+      "hydro_surf": 0.3415033310930462,
+      "vdw_clash": 3.219999999999999,
+      "min_ca_dist": 7.153574965493131
+    },
+    "best_evo": {
+      "ddg": -7.57000000000005,
+      "vdw_clash_ddg": 3.219999999999999,
+      "vdw_pack_ddg": -2.9600000000000364,
+      "hbond_ddg": -1.0399999999999636,
+      "electr_ddg": -0.18000000000000682,
+      "desolv_polar_ddg": -1.0499999999999545,
+      "desolv_hydro_ddg": -3.6000000000000227,
+      "rotamer_ddg": -1.2100000000000364,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.4097,
+    "soluble_mpnn_wt_llr": 2.955,
+    "soluble_mpnn_joint_llr": 2.9431
+  },
+  {
+    "pdb": "1PIN_A",
+    "name": "Pin1_PPIase",
+    "fold": "alpha/beta_parvulin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": -4.225866498665674,
+    "best_at_16": 0.4607764018947105,
+    "best_at_24": 8.093254556791702,
+    "best_muts": [
+      "S32E",
+      "S108A",
+      "A118N",
+      "S138A"
+    ],
+    "best_metrics": {
+      "reward": 8.093254556791702,
+      "evoef2_stab": 8.950000000000045,
+      "mpnn_llr": 1.7763882279396057,
+      "hydro_surf": 0.5711636288055622,
+      "vdw_clash": 0.07999999999998408,
+      "min_ca_dist": 7.2215631960019895
+    },
+    "best_evo": {
+      "ddg": -8.950000000000045,
+      "vdw_clash_ddg": 0.07999999999998408,
+      "vdw_pack_ddg": -1.580000000000041,
+      "hbond_ddg": -1.670000000000016,
+      "electr_ddg": -1.0800000000000054,
+      "desolv_polar_ddg": -2.919999999999959,
+      "desolv_hydro_ddg": -3.089999999999975,
+      "rotamer_ddg": 0.5299999999999727,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.5534,
+    "soluble_mpnn_wt_llr": 2.2023,
+    "soluble_mpnn_joint_llr": 2.2803
+  },
+  {
+    "pdb": "1PIN_A",
+    "name": "Pin1_PPIase",
+    "fold": "alpha/beta_parvulin",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 7.0,
+    "best_at_16": 8.409999999999968,
+    "best_at_24": 11.040000000000077,
+    "best_muts": [
+      "S18N",
+      "G91E",
+      "Q109K",
+      "A118N"
+    ],
+    "best_metrics": {
+      "reward": 11.040000000000077,
+      "evoef2_stab": 11.040000000000077,
+      "mpnn_llr": 1.436120867729187,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.29000000000000625,
+      "min_ca_dist": 10.863522826161086
+    },
+    "best_evo": {
+      "ddg": -11.040000000000077,
+      "vdw_clash_ddg": -0.29000000000000625,
+      "vdw_pack_ddg": -6.730000000000018,
+      "hbond_ddg": -2.3600000000000705,
+      "electr_ddg": -3.0700000000000003,
+      "desolv_polar_ddg": 3.4700000000000273,
+      "desolv_hydro_ddg": -1.240000000000009,
+      "rotamer_ddg": 1.4399999999999409,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.972,
+    "soluble_mpnn_wt_llr": 1.6908,
+    "soluble_mpnn_joint_llr": 1.744
+  },
+  {
+    "pdb": "1PIN_A",
+    "name": "Pin1_PPIase",
+    "fold": "alpha/beta_parvulin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": 6.447745003360481,
+    "best_at_16": 6.447745003360481,
+    "best_at_24": 6.447745003360481,
+    "best_muts": [
+      "S18G",
+      "C57V",
+      "A118N",
+      "S138A"
+    ],
+    "best_metrics": {
+      "reward": 6.447745003360481,
+      "evoef2_stab": 7.57000000000005,
+      "mpnn_llr": 2.1701310873031616,
+      "hydro_surf": 0.3415033310930462,
+      "vdw_clash": 3.219999999999999,
+      "min_ca_dist": 7.153574965493131
+    },
+    "best_evo": {
+      "ddg": -7.57000000000005,
+      "vdw_clash_ddg": 3.219999999999999,
+      "vdw_pack_ddg": -2.9600000000000364,
+      "hbond_ddg": -1.0399999999999636,
+      "electr_ddg": -0.18000000000000682,
+      "desolv_polar_ddg": -1.0499999999999545,
+      "desolv_hydro_ddg": -3.6000000000000227,
+      "rotamer_ddg": -1.2100000000000364,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.4097,
+    "soluble_mpnn_wt_llr": 2.955,
+    "soluble_mpnn_joint_llr": 2.9431
+  },
+  {
+    "pdb": "1PIN_A",
+    "name": "Pin1_PPIase",
+    "fold": "alpha/beta_parvulin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": 7.077745003360498,
+    "best_at_16": 7.077745003360498,
+    "best_at_24": 7.077745003360498,
+    "best_muts": [
+      "S18G",
+      "C57V",
+      "G91E",
+      "S138A"
+    ],
+    "best_metrics": {
+      "reward": 7.077745003360498,
+      "evoef2_stab": 8.180000000000064,
+      "mpnn_llr": 2.011584162712097,
+      "hydro_surf": 0.3415033310930462,
+      "vdw_clash": 3.1799999999999926,
+      "min_ca_dist": 7.153574965493131
+    },
+    "best_evo": {
+      "ddg": -8.180000000000064,
+      "vdw_clash_ddg": 3.1799999999999926,
+      "vdw_pack_ddg": -5.509999999999991,
+      "hbond_ddg": 0.0,
+      "electr_ddg": -0.9200000000000088,
+      "desolv_polar_ddg": 0.4500000000000455,
+      "desolv_hydro_ddg": -6.220000000000027,
+      "rotamer_ddg": -1.1900000000000546,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.5153,
+    "soluble_mpnn_wt_llr": 2.7273,
+    "soluble_mpnn_joint_llr": 2.765
+  },
+  {
+    "pdb": "1PIN_A",
+    "name": "Pin1_PPIase",
+    "fold": "alpha/beta_parvulin",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 4.880000000000031,
+    "best_at_16": 5.690000000000055,
+    "best_at_24": 5.789999999999985,
+    "best_muts": [
+      "S32E",
+      "Q49E",
+      "G91K",
+      "Q131E"
+    ],
+    "best_metrics": {
+      "reward": 5.789999999999985,
+      "evoef2_stab": 6.149999999999977,
+      "mpnn_llr": 1.4108121395111084,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.7199999999999847,
+      "min_ca_dist": 13.82422248180843
+    },
+    "best_evo": {
+      "ddg": -6.149999999999977,
+      "vdw_clash_ddg": 2.7199999999999847,
+      "vdw_pack_ddg": -9.75,
+      "hbond_ddg": 0.4200000000000159,
+      "electr_ddg": -3.5500000000000043,
+      "desolv_polar_ddg": 4.019999999999982,
+      "desolv_hydro_ddg": -2.8100000000000023,
+      "rotamer_ddg": 0.40999999999996817,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.7762,
+    "soluble_mpnn_wt_llr": 1.5353,
+    "soluble_mpnn_joint_llr": 1.3702
+  }
+]

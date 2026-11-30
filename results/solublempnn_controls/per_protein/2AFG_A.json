@@ -1,0 +1,353 @@
+[
+  {
+    "pdb": "2AFG_A",
+    "name": "Acidic_FGF1",
+    "fold": "all_beta_trefoil",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": 4.774943876957628,
+    "best_at_16": 6.778468984050689,
+    "best_at_24": 7.222726295195265,
+    "best_muts": [
+      "S17V",
+      "Q40P",
+      "T69D",
+      "R122E"
+    ],
+    "best_metrics": {
+      "reward": 7.222726295195265,
+      "evoef2_stab": 10.740000000000009,
+      "mpnn_llr": 2.516824185848236,
+      "hydro_surf": 2.344849136536496,
+      "vdw_clash": -2.789999999999992,
+      "min_ca_dist": 13.23528305083975
+    },
+    "best_evo": {
+      "ddg": -10.740000000000009,
+      "vdw_clash_ddg": -2.789999999999992,
+      "vdw_pack_ddg": -7.860000000000014,
+      "hbond_ddg": -0.30000000000001137,
+      "electr_ddg": -0.8000000000000043,
+      "desolv_polar_ddg": -0.44999999999998863,
+      "desolv_hydro_ddg": -3.569999999999993,
+      "rotamer_ddg": 0.11000000000001364,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.5751,
+    "soluble_mpnn_wt_llr": 2.9077,
+    "soluble_mpnn_joint_llr": 2.7619
+  },
+  {
+    "pdb": "2AFG_A",
+    "name": "Acidic_FGF1",
+    "fold": "all_beta_trefoil",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": 9.769999999999982,
+    "best_at_16": 9.769999999999982,
+    "best_at_24": 9.769999999999982,
+    "best_muts": [
+      "T69D",
+      "L72N",
+      "H93N",
+      "P121D"
+    ],
+    "best_metrics": {
+      "reward": 9.769999999999982,
+      "evoef2_stab": 9.769999999999982,
+      "mpnn_llr": 2.3892317414283752,
+      "hydro_surf": 0.0,
+      "vdw_clash": -5.139999999999986,
+      "min_ca_dist": 7.386782355341576
+    },
+    "best_evo": {
+      "ddg": -9.769999999999982,
+      "vdw_clash_ddg": -5.139999999999986,
+      "vdw_pack_ddg": -4.659999999999968,
+      "hbond_ddg": -2.140000000000015,
+      "electr_ddg": -1.009999999999998,
+      "desolv_polar_ddg": 6.0,
+      "desolv_hydro_ddg": 4.399999999999977,
+      "rotamer_ddg": -0.06000000000005912,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.2199,
+    "soluble_mpnn_wt_llr": 2.3515,
+    "soluble_mpnn_joint_llr": 2.5229
+  },
+  {
+    "pdb": "2AFG_A",
+    "name": "Acidic_FGF1",
+    "fold": "all_beta_trefoil",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 10.949999999999989,
+    "best_at_16": 11.70999999999998,
+    "best_at_24": 11.70999999999998,
+    "best_muts": [
+      "Q40R",
+      "V51E",
+      "T69E",
+      "P121D"
+    ],
+    "best_metrics": {
+      "reward": 11.70999999999998,
+      "evoef2_stab": 11.70999999999998,
+      "mpnn_llr": 2.1281860768795013,
+      "hydro_surf": 0.0,
+      "vdw_clash": -2.5,
+      "min_ca_dist": 10.207746474343109
+    },
+    "best_evo": {
+      "ddg": -11.70999999999998,
+      "vdw_clash_ddg": -2.5,
+      "vdw_pack_ddg": -7.750000000000114,
+      "hbond_ddg": -4.130000000000052,
+      "electr_ddg": -3.200000000000003,
+      "desolv_polar_ddg": 6.910000000000025,
+      "desolv_hydro_ddg": 0.39999999999997726,
+      "rotamer_ddg": 2.430000000000007,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.8056,
+    "soluble_mpnn_wt_llr": 2.3577,
+    "soluble_mpnn_joint_llr": 2.3776
+  },
+  {
+    "pdb": "2AFG_A",
+    "name": "Acidic_FGF1",
+    "fold": "all_beta_trefoil",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": 4.774943876957628,
+    "best_at_16": 4.774943876957628,
+    "best_at_24": 9.042863233561057,
+    "best_muts": [
+      "C16N",
+      "V51E",
+      "N95Y",
+      "P121D"
+    ],
+    "best_metrics": {
+      "reward": 9.042863233561057,
+      "evoef2_stab": 9.389999999999986,
+      "mpnn_llr": 2.9339951872825623,
+      "hydro_surf": 0.231424510959286,
+      "vdw_clash": -0.5300000000000011,
+      "min_ca_dist": 9.590881612355622
+    },
+    "best_evo": {
+      "ddg": -9.389999999999986,
+      "vdw_clash_ddg": -0.5300000000000011,
+      "vdw_pack_ddg": -15.559999999999945,
+      "hbond_ddg": -2.7400000000000375,
+      "electr_ddg": -1.2800000000000011,
+      "desolv_polar_ddg": 10.53000000000003,
+      "desolv_hydro_ddg": 1.6599999999999682,
+      "rotamer_ddg": 1.42999999999995,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.6868,
+    "soluble_mpnn_wt_llr": 2.8942,
+    "soluble_mpnn_joint_llr": 2.87
+  },
+  {
+    "pdb": "2AFG_A",
+    "name": "Acidic_FGF1",
+    "fold": "all_beta_trefoil",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": 8.398847863687234,
+    "best_at_16": 8.398847863687234,
+    "best_at_24": 8.398847863687234,
+    "best_muts": [
+      "S17V",
+      "V51E",
+      "H93N",
+      "R122E"
+    ],
+    "best_metrics": {
+      "reward": 8.398847863687234,
+      "evoef2_stab": 11.420000000000016,
+      "mpnn_llr": 2.396555483341217,
+      "hydro_surf": 2.014101424208522,
+      "vdw_clash": -2.019999999999982,
+      "min_ca_dist": 11.698144650082009
+    },
+    "best_evo": {
+      "ddg": -11.420000000000016,
+      "vdw_clash_ddg": -2.019999999999982,
+      "vdw_pack_ddg": -6.029999999999973,
+      "hbond_ddg": -0.2599999999999909,
+      "electr_ddg": -2.279999999999994,
+      "desolv_polar_ddg": 3.25,
+      "desolv_hydro_ddg": -3.740000000000009,
+      "rotamer_ddg": 0.7099999999999795,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.1869,
+    "soluble_mpnn_wt_llr": 2.6804,
+    "soluble_mpnn_joint_llr": 2.3148
+  },
+  {
+    "pdb": "2AFG_A",
+    "name": "Acidic_FGF1",
+    "fold": "all_beta_trefoil",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 10.409999999999968,
+    "best_at_16": 10.639999999999986,
+    "best_at_24": 10.639999999999986,
+    "best_muts": [
+      "C16N",
+      "V51E",
+      "T69E",
+      "P121D"
+    ],
+    "best_metrics": {
+      "reward": 10.639999999999986,
+      "evoef2_stab": 10.639999999999986,
+      "mpnn_llr": 2.5063375532627106,
+      "hydro_surf": 0.0,
+      "vdw_clash": -2.8400000000000034,
+      "min_ca_dist": 10.207746474343109
+    },
+    "best_evo": {
+      "ddg": -10.639999999999986,
+      "vdw_clash_ddg": -2.8400000000000034,
+      "vdw_pack_ddg": -14.960000000000036,
+      "hbond_ddg": -3.410000000000025,
+      "electr_ddg": -1.1000000000000014,
+      "desolv_polar_ddg": 12.189999999999998,
+      "desolv_hydro_ddg": 3.3700000000000045,
+      "rotamer_ddg": 2.67999999999995,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.7895,
+    "soluble_mpnn_wt_llr": 2.6813,
+    "soluble_mpnn_joint_llr": 2.6337
+  },
+  {
+    "pdb": "2AFG_A",
+    "name": "Acidic_FGF1",
+    "fold": "all_beta_trefoil",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": 4.774943876957628,
+    "best_at_16": 6.5617110972482955,
+    "best_at_24": 11.784524083306698,
+    "best_muts": [
+      "Q40P",
+      "N95Y",
+      "P121D",
+      "R122E"
+    ],
+    "best_metrics": {
+      "reward": 11.784524083306698,
+      "evoef2_stab": 13.579999999999984,
+      "mpnn_llr": 2.964943826198578,
+      "hydro_surf": 1.1969839444621913,
+      "vdw_clash": -6.75,
+      "min_ca_dist": 3.75653859615121
+    },
+    "best_evo": {
+      "ddg": -13.579999999999984,
+      "vdw_clash_ddg": -6.75,
+      "vdw_pack_ddg": -8.220000000000027,
+      "hbond_ddg": -0.6400000000000432,
+      "electr_ddg": -1.7899999999999991,
+      "desolv_polar_ddg": 3.160000000000025,
+      "desolv_hydro_ddg": -1.2800000000000296,
+      "rotamer_ddg": -1.5699999999999932,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.1923,
+    "soluble_mpnn_wt_llr": 2.9491,
+    "soluble_mpnn_joint_llr": 3.0029
+  },
+  {
+    "pdb": "2AFG_A",
+    "name": "Acidic_FGF1",
+    "fold": "all_beta_trefoil",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": 4.42367103724568,
+    "best_at_16": 7.590605750489622,
+    "best_at_24": 7.590605750489622,
+    "best_muts": [
+      "S47I",
+      "A48K",
+      "V51E",
+      "T69D"
+    ],
+    "best_metrics": {
+      "reward": 7.590605750489622,
+      "evoef2_stab": 9.689999999999998,
+      "mpnn_llr": 1.9103668928146362,
+      "hydro_surf": 1.2962628330069166,
+      "vdw_clash": 2.3100000000000023,
+      "min_ca_dist": 3.758390978731294
+    },
+    "best_evo": {
+      "ddg": -9.689999999999998,
+      "vdw_clash_ddg": 2.3100000000000023,
+      "vdw_pack_ddg": -12.18999999999994,
+      "hbond_ddg": -1.8800000000000239,
+      "electr_ddg": -1.4899999999999949,
+      "desolv_polar_ddg": 4.439999999999998,
+      "desolv_hydro_ddg": -2.759999999999991,
+      "rotamer_ddg": 2.490000000000009,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.5935,
+    "soluble_mpnn_wt_llr": 2.2942,
+    "soluble_mpnn_joint_llr": 2.5014
+  },
+  {
+    "pdb": "2AFG_A",
+    "name": "Acidic_FGF1",
+    "fold": "all_beta_trefoil",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 10.420000000000016,
+    "best_at_16": 10.420000000000016,
+    "best_at_24": 10.420000000000016,
+    "best_muts": [
+      "V51E",
+      "L72R",
+      "P121D",
+      "P134E"
+    ],
+    "best_metrics": {
+      "reward": 10.420000000000016,
+      "evoef2_stab": 10.420000000000016,
+      "mpnn_llr": 1.9596606194972992,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.210000000000008,
+      "min_ca_dist": 9.279487967153507
+    },
+    "best_evo": {
+      "ddg": -10.420000000000016,
+      "vdw_clash_ddg": 1.210000000000008,
+      "vdw_pack_ddg": -8.460000000000036,
+      "hbond_ddg": -5.530000000000001,
+      "electr_ddg": -5.440000000000005,
+      "desolv_polar_ddg": 11.439999999999998,
+      "desolv_hydro_ddg": 1.4899999999999523,
+      "rotamer_ddg": 1.9700000000000273,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.4241,
+    "soluble_mpnn_wt_llr": 2.3861,
+    "soluble_mpnn_joint_llr": 2.5043
+  }
+]

@@ -1,0 +1,1556 @@
+[
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M0_Random",
+    "best_at_8": -11.25918760895729,
+    "best_at_16": -11.25918760895729,
+    "best_at_24": -11.25918760895729,
+    "best_muts": [
+      "Q3I",
+      "K17Y",
+      "E31S",
+      "E54D"
+    ],
+    "best_metrics": {
+      "reward": -11.25918760895729,
+      "evoef2_stab": -9.25,
+      "mpnn_llr": -2.339458405971527,
+      "hydro_surf": 6.649550199371562,
+      "vdw_clash": 0.5300000000000082,
+      "min_ca_dist": 12.8994483693155
+    },
+    "best_evo": {
+      "ddg": 9.25,
+      "vdw_clash_ddg": 0.5300000000000082,
+      "vdw_pack_ddg": 4.769999999999982,
+      "hbond_ddg": 1.7499999999999716,
+      "electr_ddg": 0.9399999999999977,
+      "desolv_polar_ddg": -2.579999999999984,
+      "desolv_hydro_ddg": 0.8999999999999773,
+      "rotamer_ddg": -2.650000000000034,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -1.079
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 0.4550000000000054,
+    "best_at_16": 3.1150000000000055,
+    "best_at_24": 6.430000000000078,
+    "best_muts": [
+      "T21I",
+      "C22V",
+      "E31L",
+      "H87L"
+    ],
+    "best_metrics": {
+      "reward": 6.430000000000078,
+      "evoef2_stab": 6.660000000000082,
+      "mpnn_llr": 1.0481593906879425,
+      "hydro_surf": 6.571449475077335,
+      "vdw_clash": 2.460000000000008,
+      "min_ca_dist": 3.784144428452172
+    },
+    "best_evo": {
+      "ddg": -6.660000000000082,
+      "vdw_clash_ddg": 2.460000000000008,
+      "vdw_pack_ddg": -4.2299999999999045,
+      "hbond_ddg": 0.01999999999998181,
+      "electr_ddg": 0.509999999999998,
+      "desolv_polar_ddg": -1.829999999999984,
+      "desolv_hydro_ddg": -11.130000000000024,
+      "rotamer_ddg": -1.150000000000034,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.5881
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 9.39500000000007,
+    "best_at_16": 9.460000000000036,
+    "best_at_24": 10.030000000000086,
+    "best_muts": [
+      "M29W",
+      "D32N",
+      "H87L",
+      "H94N"
+    ],
+    "best_metrics": {
+      "reward": 10.030000000000086,
+      "evoef2_stab": 10.030000000000086,
+      "mpnn_llr": 2.660031706094742,
+      "hydro_surf": 2.443324598944249,
+      "vdw_clash": 1.9000000000000057,
+      "min_ca_dist": 7.811944455293477
+    },
+    "best_evo": {
+      "ddg": -10.030000000000086,
+      "vdw_clash_ddg": 1.9000000000000057,
+      "vdw_pack_ddg": -7.009999999999991,
+      "hbond_ddg": 0.009999999999990905,
+      "electr_ddg": -0.13000000000000256,
+      "desolv_polar_ddg": 0.910000000000025,
+      "desolv_hydro_ddg": -3.0000000000000284,
+      "rotamer_ddg": -1.740000000000009,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.1672
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 8.399999999999977,
+    "best_at_16": 8.450000000000014,
+    "best_at_24": 8.450000000000014,
+    "best_muts": [
+      "T21V",
+      "C22V",
+      "D79E",
+      "H87Y"
+    ],
+    "best_metrics": {
+      "reward": 8.450000000000014,
+      "evoef2_stab": 9.110000000000014,
+      "mpnn_llr": 0.873186007142067,
+      "hydro_surf": 1.6231901144640344,
+      "vdw_clash": 3.3200000000000003,
+      "min_ca_dist": 3.784144428452172
+    },
+    "best_evo": {
+      "ddg": -9.110000000000014,
+      "vdw_clash_ddg": 3.3200000000000003,
+      "vdw_pack_ddg": -7.159999999999968,
+      "hbond_ddg": -0.620000000000033,
+      "electr_ddg": -0.720000000000006,
+      "desolv_polar_ddg": -0.6399999999999864,
+      "desolv_hydro_ddg": -6.940000000000026,
+      "rotamer_ddg": -0.160000000000025,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.9655
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": 4.295000000000076,
+    "best_at_16": 4.295000000000076,
+    "best_at_24": 4.295000000000076,
+    "best_muts": [
+      "R18P",
+      "M29W",
+      "E31K",
+      "M49I"
+    ],
+    "best_metrics": {
+      "reward": 4.295000000000076,
+      "evoef2_stab": 6.290000000000077,
+      "mpnn_llr": 2.0869146287441254,
+      "hydro_surf": 2.5407027165071794,
+      "vdw_clash": 5.990000000000002,
+      "min_ca_dist": 6.3318615638151385
+    },
+    "best_evo": {
+      "ddg": -6.290000000000077,
+      "vdw_clash_ddg": 5.990000000000002,
+      "vdw_pack_ddg": -7.959999999999923,
+      "hbond_ddg": -0.42000000000004434,
+      "electr_ddg": -0.9900000000000091,
+      "desolv_polar_ddg": -0.6100000000000136,
+      "desolv_hydro_ddg": -0.8000000000000398,
+      "rotamer_ddg": -3.4400000000000546,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.8493
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 8.130000000000063,
+    "best_at_16": 8.130000000000063,
+    "best_at_24": 8.130000000000063,
+    "best_muts": [
+      "C22V",
+      "M29W",
+      "Q53G",
+      "H87L"
+    ],
+    "best_metrics": {
+      "reward": 8.130000000000063,
+      "evoef2_stab": 9.050000000000068,
+      "mpnn_llr": 2.9781058728694916,
+      "hydro_surf": 4.744865217828586,
+      "vdw_clash": 3.8400000000000105,
+      "min_ca_dist": 13.250320622538432
+    },
+    "best_evo": {
+      "ddg": -9.050000000000068,
+      "vdw_clash_ddg": 3.8400000000000105,
+      "vdw_pack_ddg": -9.699999999999932,
+      "hbond_ddg": 0.7999999999999261,
+      "electr_ddg": 0.5899999999999963,
+      "desolv_polar_ddg": -0.6100000000000136,
+      "desolv_hydro_ddg": -6.659999999999997,
+      "rotamer_ddg": -1.670000000000016,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.0341
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 7,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 7.07000000000005,
+    "best_at_16": 7.07000000000005,
+    "best_at_24": 7.07000000000005,
+    "best_muts": [
+      "S8R",
+      "M49V",
+      "H87L",
+      "H94N"
+    ],
+    "best_metrics": {
+      "reward": 7.07000000000005,
+      "evoef2_stab": 7.07000000000005,
+      "mpnn_llr": 2.568011462688446,
+      "hydro_surf": 3.045470717614692,
+      "vdw_clash": 1.720000000000006,
+      "min_ca_dist": 10.258816774734296
+    },
+    "best_evo": {
+      "ddg": -7.07000000000005,
+      "vdw_clash_ddg": 1.720000000000006,
+      "vdw_pack_ddg": -1.4500000000000455,
+      "hbond_ddg": -1.420000000000016,
+      "electr_ddg": -0.5300000000000082,
+      "desolv_polar_ddg": 0.4700000000000273,
+      "desolv_hydro_ddg": -5.530000000000001,
+      "rotamer_ddg": -1.0400000000000205,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.5931
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M0_Random",
+    "best_at_8": -13.034260785579683,
+    "best_at_16": -13.034260785579683,
+    "best_at_24": -12.489999999999974,
+    "best_muts": [
+      "K34R",
+      "Y80Q",
+      "H94F",
+      "L104I"
+    ],
+    "best_metrics": {
+      "reward": -12.489999999999974,
+      "evoef2_stab": -10.529999999999973,
+      "mpnn_llr": -0.7294982969760895,
+      "hydro_surf": 4.263436964980241,
+      "vdw_clash": 5.920000000000002,
+      "min_ca_dist": 10.354671891184985
+    },
+    "best_evo": {
+      "ddg": 10.529999999999973,
+      "vdw_clash_ddg": 5.920000000000002,
+      "vdw_pack_ddg": 6.1200000000000045,
+      "hbond_ddg": 1.129999999999967,
+      "electr_ddg": 0.4099999999999966,
+      "desolv_polar_ddg": -1.6499999999999773,
+      "desolv_hydro_ddg": -0.45000000000001705,
+      "rotamer_ddg": -0.37999999999999545,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -1.9296
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 0.4550000000000054,
+    "best_at_16": 8.730000000000018,
+    "best_at_24": 8.730000000000018,
+    "best_muts": [
+      "M29W",
+      "E31L",
+      "D32N",
+      "H87L"
+    ],
+    "best_metrics": {
+      "reward": 8.730000000000018,
+      "evoef2_stab": 8.730000000000018,
+      "mpnn_llr": 1.8288216292858124,
+      "hydro_surf": 5.55267183283472,
+      "vdw_clash": 1.9000000000000057,
+      "min_ca_dist": 3.801622526948576
+    },
+    "best_evo": {
+      "ddg": -8.730000000000018,
+      "vdw_clash_ddg": 1.9000000000000057,
+      "vdw_pack_ddg": -7.009999999999991,
+      "hbond_ddg": 0.0,
+      "electr_ddg": 0.22999999999999687,
+      "desolv_polar_ddg": -0.30000000000001137,
+      "desolv_hydro_ddg": -5.349999999999994,
+      "rotamer_ddg": -2.420000000000016,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.6621
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 8.040000000000035,
+    "best_at_16": 9.39500000000007,
+    "best_at_24": 9.39500000000007,
+    "best_muts": [
+      "M29W",
+      "M49V",
+      "Q70E",
+      "H87L"
+    ],
+    "best_metrics": {
+      "reward": 9.39500000000007,
+      "evoef2_stab": 9.920000000000073,
+      "mpnn_llr": 3.300885319709778,
+      "hydro_surf": 3.045470717614692,
+      "vdw_clash": 3.0500000000000043,
+      "min_ca_dist": 13.29240023062085
+    },
+    "best_evo": {
+      "ddg": -9.920000000000073,
+      "vdw_clash_ddg": 3.0500000000000043,
+      "vdw_pack_ddg": -12.889999999999986,
+      "hbond_ddg": 0.3599999999999852,
+      "electr_ddg": 0.02999999999999403,
+      "desolv_polar_ddg": 2.8100000000000023,
+      "desolv_hydro_ddg": -4.960000000000008,
+      "rotamer_ddg": -2.490000000000009,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.4735
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 0.4900000000000091,
+    "best_at_16": 2.3799999999999955,
+    "best_at_24": 2.3799999999999955,
+    "best_muts": [
+      "R18P",
+      "E31K",
+      "M49K",
+      "K52S"
+    ],
+    "best_metrics": {
+      "reward": 2.3799999999999955,
+      "evoef2_stab": 2.3799999999999955,
+      "mpnn_llr": 1.1341018378734589,
+      "hydro_surf": 3.8085643676791907,
+      "vdw_clash": 0.20000000000000284,
+      "min_ca_dist": 6.136981478753616
+    },
+    "best_evo": {
+      "ddg": -2.3799999999999955,
+      "vdw_clash_ddg": 0.20000000000000284,
+      "vdw_pack_ddg": 5.399999999999977,
+      "hbond_ddg": -1.8100000000000023,
+      "electr_ddg": -1.220000000000006,
+      "desolv_polar_ddg": -3.490000000000009,
+      "desolv_hydro_ddg": 3.319999999999993,
+      "rotamer_ddg": -1.6800000000000068,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.1526
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": 4.090000000000032,
+    "best_at_16": 8.130000000000017,
+    "best_at_24": 8.295000000000012,
+    "best_muts": [
+      "C22V",
+      "D32N",
+      "M49R",
+      "H94N"
+    ],
+    "best_metrics": {
+      "reward": 8.295000000000012,
+      "evoef2_stab": 9.360000000000014,
+      "mpnn_llr": 1.5762099623680115,
+      "hydro_surf": 0.0,
+      "vdw_clash": 4.130000000000003,
+      "min_ca_dist": 6.181769064926742
+    },
+    "best_evo": {
+      "ddg": -9.360000000000014,
+      "vdw_clash_ddg": 4.130000000000003,
+      "vdw_pack_ddg": -3.090000000000032,
+      "hbond_ddg": -2.8200000000000216,
+      "electr_ddg": -2.25,
+      "desolv_polar_ddg": 1.3899999999999864,
+      "desolv_hydro_ddg": -2.7700000000000387,
+      "rotamer_ddg": 0.4499999999999318,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.0935
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 8.150000000000073,
+    "best_at_16": 8.150000000000073,
+    "best_at_24": 8.150000000000073,
+    "best_muts": [
+      "Q3T",
+      "C22V",
+      "M29W",
+      "H87L"
+    ],
+    "best_metrics": {
+      "reward": 8.150000000000073,
+      "evoef2_stab": 9.290000000000077,
+      "mpnn_llr": 2.643247038125992,
+      "hydro_surf": 3.771913682589039,
+      "vdw_clash": 4.280000000000008,
+      "min_ca_dist": 13.29240023062085
+    },
+    "best_evo": {
+      "ddg": -9.290000000000077,
+      "vdw_clash_ddg": 4.280000000000008,
+      "vdw_pack_ddg": -11.009999999999991,
+      "hbond_ddg": 0.009999999999990905,
+      "electr_ddg": -0.35999999999999943,
+      "desolv_polar_ddg": 1.2099999999999795,
+      "desolv_hydro_ddg": -7.590000000000003,
+      "rotamer_ddg": -1.8000000000000682,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.8146
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 19,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 3.4249999999999865,
+    "best_at_16": 3.4249999999999865,
+    "best_at_24": 3.7550000000000594,
+    "best_muts": [
+      "T14N",
+      "M49V",
+      "K73R",
+      "L104I"
+    ],
+    "best_metrics": {
+      "reward": 3.7550000000000594,
+      "evoef2_stab": 3.810000000000059,
+      "mpnn_llr": 0.821260929107666,
+      "hydro_surf": 0.8314364682403129,
+      "vdw_clash": 2.1099999999999994,
+      "min_ca_dist": 11.271502097823642
+    },
+    "best_evo": {
+      "ddg": -3.810000000000059,
+      "vdw_clash_ddg": 2.1099999999999994,
+      "vdw_pack_ddg": -2.1499999999999773,
+      "hbond_ddg": -2.340000000000032,
+      "electr_ddg": -1.220000000000006,
+      "desolv_polar_ddg": 2.3899999999999864,
+      "desolv_hydro_ddg": -0.9000000000000057,
+      "rotamer_ddg": -0.5900000000000318,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.2545
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M0_Random",
+    "best_at_8": -4.710843081474309,
+    "best_at_16": -4.710843081474309,
+    "best_at_24": -4.710843081474309,
+    "best_muts": [
+      "E5A",
+      "K52M",
+      "T75K",
+      "H87N"
+    ],
+    "best_metrics": {
+      "reward": -4.710843081474309,
+      "evoef2_stab": -3.3700000000000045,
+      "mpnn_llr": -1.8938953876495361,
+      "hydro_surf": 5.279529269815447,
+      "vdw_clash": 0.23000000000000398,
+      "min_ca_dist": 8.333277940398606
+    },
+    "best_evo": {
+      "ddg": 3.3700000000000045,
+      "vdw_clash_ddg": 0.23000000000000398,
+      "vdw_pack_ddg": 6.440000000000055,
+      "hbond_ddg": -0.2300000000000466,
+      "electr_ddg": 1.259999999999998,
+      "desolv_polar_ddg": -4.46999999999997,
+      "desolv_hydro_ddg": -0.4200000000000159,
+      "rotamer_ddg": 0.0,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -1.8819
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 0.4550000000000054,
+    "best_at_16": 3.6900000000000546,
+    "best_at_24": 3.6900000000000546,
+    "best_muts": [
+      "T21I",
+      "M29W",
+      "R40W",
+      "H87L"
+    ],
+    "best_metrics": {
+      "reward": 3.6900000000000546,
+      "evoef2_stab": 3.6900000000000546,
+      "mpnn_llr": 1.786136507987976,
+      "hydro_surf": 4.689037942700546,
+      "vdw_clash": 1.7900000000000063,
+      "min_ca_dist": 13.29240023062085
+    },
+    "best_evo": {
+      "ddg": -3.6900000000000546,
+      "vdw_clash_ddg": 1.7900000000000063,
+      "vdw_pack_ddg": -7.440000000000055,
+      "hbond_ddg": 1.6199999999999761,
+      "electr_ddg": 1.4399999999999906,
+      "desolv_polar_ddg": -3.9399999999999977,
+      "desolv_hydro_ddg": -4.120000000000033,
+      "rotamer_ddg": -1.8000000000000682,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.0731
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 7.780000000000086,
+    "best_at_16": 7.780000000000086,
+    "best_at_24": 7.780000000000086,
+    "best_muts": [
+      "M29W",
+      "E31K",
+      "Q53G",
+      "H87L"
+    ],
+    "best_metrics": {
+      "reward": 7.780000000000086,
+      "evoef2_stab": 7.780000000000086,
+      "mpnn_llr": 3.162202477455139,
+      "hydro_surf": 4.744865217828586,
+      "vdw_clash": 1.480000000000004,
+      "min_ca_dist": 6.3318615638151385
+    },
+    "best_evo": {
+      "ddg": -7.780000000000086,
+      "vdw_clash_ddg": 1.480000000000004,
+      "vdw_pack_ddg": -4.6299999999999955,
+      "hbond_ddg": 0.3899999999999295,
+      "electr_ddg": -0.35999999999999943,
+      "desolv_polar_ddg": -2.0299999999999727,
+      "desolv_hydro_ddg": -2.930000000000007,
+      "rotamer_ddg": -2.3600000000000136,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.4087
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 2.740000000000009,
+    "best_at_16": 7.110000000000024,
+    "best_at_24": 7.525000000000009,
+    "best_muts": [
+      "C22V",
+      "M29W",
+      "E31L",
+      "M49Q"
+    ],
+    "best_metrics": {
+      "reward": 7.525000000000009,
+      "evoef2_stab": 8.610000000000014,
+      "mpnn_llr": 1.2615709602832794,
+      "hydro_surf": 3.1093472338904715,
+      "vdw_clash": 4.170000000000009,
+      "min_ca_dist": 6.181769064926742
+    },
+    "best_evo": {
+      "ddg": -8.610000000000014,
+      "vdw_clash_ddg": 4.170000000000009,
+      "vdw_pack_ddg": -11.919999999999959,
+      "hbond_ddg": -0.009999999999990905,
+      "electr_ddg": -0.3299999999999983,
+      "desolv_polar_ddg": 1.5300000000000296,
+      "desolv_hydro_ddg": -4.77000000000001,
+      "rotamer_ddg": -0.3800000000000523,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.713
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": -5.354999999999972,
+    "best_at_16": 7.570000000000011,
+    "best_at_24": 7.570000000000011,
+    "best_muts": [
+      "C22V",
+      "M29W",
+      "M49V",
+      "H94N"
+    ],
+    "best_metrics": {
+      "reward": 7.570000000000011,
+      "evoef2_stab": 9.360000000000014,
+      "mpnn_llr": 2.67135688662529,
+      "hydro_surf": 0.602146118670443,
+      "vdw_clash": 5.580000000000005,
+      "min_ca_dist": 6.181769064926742
+    },
+    "best_evo": {
+      "ddg": -9.360000000000014,
+      "vdw_clash_ddg": 5.580000000000005,
+      "vdw_pack_ddg": -12.659999999999968,
+      "hbond_ddg": -0.009999999999990905,
+      "electr_ddg": -0.07000000000000739,
+      "desolv_polar_ddg": 3.340000000000032,
+      "desolv_hydro_ddg": -5.409999999999997,
+      "rotamer_ddg": -1.2300000000000182,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.4352
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 9.604999999999997,
+    "best_at_16": 9.604999999999997,
+    "best_at_24": 9.604999999999997,
+    "best_muts": [
+      "C22V",
+      "M29W",
+      "H87L",
+      "H94N"
+    ],
+    "best_metrics": {
+      "reward": 9.604999999999997,
+      "evoef2_stab": 10.75,
+      "mpnn_llr": 2.7848821580410004,
+      "hydro_surf": 2.443324598944249,
+      "vdw_clash": 4.290000000000006,
+      "min_ca_dist": 10.258816774734296
+    },
+    "best_evo": {
+      "ddg": -10.75,
+      "vdw_clash_ddg": 4.290000000000006,
+      "vdw_pack_ddg": -11.490000000000009,
+      "hbond_ddg": 0.009999999999990905,
+      "electr_ddg": 0.14000000000000057,
+      "desolv_polar_ddg": 1.8400000000000318,
+      "desolv_hydro_ddg": -6.940000000000026,
+      "rotamer_ddg": -0.9600000000000364,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.7372
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "max_stability",
+    "seed": 43,
+    "method": "M5_TEH2_Full",
+    "best_at_8": -3.3099999999999206,
+    "best_at_16": 0.1100000000000172,
+    "best_at_24": 0.1100000000000172,
+    "best_muts": [
+      "S8R",
+      "E31K",
+      "M49V",
+      "F99Y"
+    ],
+    "best_metrics": {
+      "reward": 0.1100000000000172,
+      "evoef2_stab": 1.3500000000000227,
+      "mpnn_llr": 1.2235001623630524,
+      "hydro_surf": 0.602146118670443,
+      "vdw_clash": 4.480000000000011,
+      "min_ca_dist": 9.356103032461416
+    },
+    "best_evo": {
+      "ddg": -1.3500000000000227,
+      "vdw_clash_ddg": 4.480000000000011,
+      "vdw_pack_ddg": -1.419999999999959,
+      "hbond_ddg": -1.860000000000042,
+      "electr_ddg": -1.6300000000000026,
+      "desolv_polar_ddg": 1.8799999999999955,
+      "desolv_hydro_ddg": -3.4900000000000375,
+      "rotamer_ddg": -0.37999999999999545,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.2665
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M0_Random",
+    "best_at_8": -17.13177579442776,
+    "best_at_16": -13.420424311144156,
+    "best_at_24": -13.420424311144156,
+    "best_muts": [
+      "K17N",
+      "E54Y",
+      "I90Y",
+      "T96G"
+    ],
+    "best_metrics": {
+      "reward": -13.420424311144156,
+      "evoef2_stab": -6.3799999999999955,
+      "mpnn_llr": -3.7694501876831055,
+      "hydro_surf": 1.424166019746335,
+      "vdw_clash": 0.1600000000000037,
+      "min_ca_dist": 12.971897561132
+    },
+    "best_evo": {
+      "ddg": 6.3799999999999955,
+      "vdw_clash_ddg": 0.1600000000000037,
+      "vdw_pack_ddg": 4.899999999999977,
+      "hbond_ddg": -0.36000000000004206,
+      "electr_ddg": 1.2800000000000011,
+      "desolv_polar_ddg": -4.96999999999997,
+      "desolv_hydro_ddg": 5.97999999999999,
+      "rotamer_ddg": 0.8299999999999272,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -3.3364
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -6.049424403106226,
+    "best_at_16": -3.9260684609762446,
+    "best_at_24": 2.950979149164298,
+    "best_muts": [
+      "C22V",
+      "M29W",
+      "E31L",
+      "D32N"
+    ],
+    "best_metrics": {
+      "reward": 2.950979149164298,
+      "evoef2_stab": 8.740000000000009,
+      "mpnn_llr": 1.0207809209823608,
+      "hydro_surf": 3.1093472338904715,
+      "vdw_clash": 4.250000000000007,
+      "min_ca_dist": 3.801622526948576
+    },
+    "best_evo": {
+      "ddg": -8.740000000000009,
+      "vdw_clash_ddg": 4.250000000000007,
+      "vdw_pack_ddg": -10.909999999999968,
+      "hbond_ddg": -0.009999999999990905,
+      "electr_ddg": 0.01999999999999602,
+      "desolv_polar_ddg": 1.2699999999999818,
+      "desolv_hydro_ddg": -6.159999999999997,
+      "rotamer_ddg": -1.2200000000000273,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.6888
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 7.090000000000032,
+    "best_at_16": 10.370000000000026,
+    "best_at_24": 10.370000000000026,
+    "best_muts": [
+      "M29W",
+      "D32N",
+      "D79E",
+      "H94N"
+    ],
+    "best_metrics": {
+      "reward": 10.370000000000026,
+      "evoef2_stab": 10.720000000000027,
+      "mpnn_llr": 1.8556222170591354,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.700000000000003,
+      "min_ca_dist": 7.811944455293477
+    },
+    "best_evo": {
+      "ddg": -10.720000000000027,
+      "vdw_clash_ddg": 2.700000000000003,
+      "vdw_pack_ddg": -8.75,
+      "hbond_ddg": -0.6500000000000341,
+      "electr_ddg": -1.2800000000000082,
+      "desolv_polar_ddg": 2.25,
+      "desolv_hydro_ddg": -0.5000000000000284,
+      "rotamer_ddg": -1.2300000000000182,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.8392
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 0.5228705632911022,
+    "best_at_16": 4.040000000000077,
+    "best_at_24": 6.324999999999996,
+    "best_muts": [
+      "Q3K",
+      "C22V",
+      "M29K",
+      "E31K"
+    ],
+    "best_metrics": {
+      "reward": 6.324999999999996,
+      "evoef2_stab": 6.5,
+      "mpnn_llr": 1.2270652949810028,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.3500000000000085,
+      "min_ca_dist": 6.3318615638151385
+    },
+    "best_evo": {
+      "ddg": -6.5,
+      "vdw_clash_ddg": 2.3500000000000085,
+      "vdw_pack_ddg": -0.8400000000000318,
+      "hbond_ddg": -0.4700000000000273,
+      "electr_ddg": -2.8600000000000065,
+      "desolv_polar_ddg": -1.1100000000000136,
+      "desolv_hydro_ddg": -3.5300000000000296,
+      "rotamer_ddg": -0.42000000000007276,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.0527
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": 7.465000000000007,
+    "best_at_16": 7.465000000000007,
+    "best_at_24": 7.465000000000007,
+    "best_muts": [
+      "C22V",
+      "M29W",
+      "K73R",
+      "H94N"
+    ],
+    "best_metrics": {
+      "reward": 7.465000000000007,
+      "evoef2_stab": 8.990000000000009,
+      "mpnn_llr": 2.1970836222171783,
+      "hydro_surf": 0.0,
+      "vdw_clash": 5.050000000000004,
+      "min_ca_dist": 10.93810159974197
+    },
+    "best_evo": {
+      "ddg": -8.990000000000009,
+      "vdw_clash_ddg": 5.050000000000004,
+      "vdw_pack_ddg": -13.340000000000032,
+      "hbond_ddg": -1.3899999999999864,
+      "electr_ddg": -0.740000000000002,
+      "desolv_polar_ddg": 5.550000000000011,
+      "desolv_hydro_ddg": -4.280000000000001,
+      "rotamer_ddg": -0.37000000000000455,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.5734
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 7.5300000000000615,
+    "best_at_16": 7.5300000000000615,
+    "best_at_24": 7.5300000000000615,
+    "best_muts": [
+      "C22V",
+      "M29W",
+      "Q53N",
+      "H87R"
+    ],
+    "best_metrics": {
+      "reward": 7.5300000000000615,
+      "evoef2_stab": 8.680000000000064,
+      "mpnn_llr": 1.7336460649967194,
+      "hydro_surf": 0.0,
+      "vdw_clash": 4.300000000000004,
+      "min_ca_dist": 13.250320622538432
+    },
+    "best_evo": {
+      "ddg": -8.680000000000064,
+      "vdw_clash_ddg": 4.300000000000004,
+      "vdw_pack_ddg": -11.579999999999927,
+      "hbond_ddg": 0.7099999999999795,
+      "electr_ddg": 0.5700000000000003,
+      "desolv_polar_ddg": 2.2099999999999795,
+      "desolv_hydro_ddg": -5.250000000000028,
+      "rotamer_ddg": -0.7600000000000477,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.8918
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 4.920000000000034,
+    "best_at_16": 7.580000000000084,
+    "best_at_24": 7.580000000000084,
+    "best_muts": [
+      "T14R",
+      "C22V",
+      "K73R",
+      "H94N"
+    ],
+    "best_metrics": {
+      "reward": 7.580000000000084,
+      "evoef2_stab": 8.030000000000086,
+      "mpnn_llr": 0.9719660580158234,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.9000000000000057,
+      "min_ca_dist": 11.555563838365957
+    },
+    "best_evo": {
+      "ddg": -8.030000000000086,
+      "vdw_clash_ddg": 2.9000000000000057,
+      "vdw_pack_ddg": -4.8799999999999955,
+      "hbond_ddg": -2.930000000000007,
+      "electr_ddg": -2.1700000000000017,
+      "desolv_polar_ddg": 2.920000000000016,
+      "desolv_hydro_ddg": -3.5500000000000114,
+      "rotamer_ddg": 1.3199999999999932,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.6724
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M0_Random",
+    "best_at_8": -9.337235079182562,
+    "best_at_16": -9.337235079182562,
+    "best_at_24": -9.337235079182562,
+    "best_muts": [
+      "T21K",
+      "L30A",
+      "H87Y",
+      "E102W"
+    ],
+    "best_metrics": {
+      "reward": -9.337235079182562,
+      "evoef2_stab": -4.969999999999914,
+      "mpnn_llr": -2.2486080527305603,
+      "hydro_surf": 1.1628820000578726,
+      "vdw_clash": 0.38000000000000966,
+      "min_ca_dist": 12.175397208454227
+    },
+    "best_evo": {
+      "ddg": 4.969999999999914,
+      "vdw_clash_ddg": 0.38000000000000966,
+      "vdw_pack_ddg": -3.4999999999998863,
+      "hbond_ddg": 0.1999999999999602,
+      "electr_ddg": 0.5,
+      "desolv_polar_ddg": 1.4800000000000182,
+      "desolv_hydro_ddg": 4.239999999999981,
+      "rotamer_ddg": 0.6399999999999864,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -2.521
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -6.049424403106226,
+    "best_at_16": -3.9260684609762446,
+    "best_at_24": -3.9260684609762446,
+    "best_muts": [
+      "C22V",
+      "M29W",
+      "E31L",
+      "K105S"
+    ],
+    "best_metrics": {
+      "reward": -3.9260684609762446,
+      "evoef2_stab": 4.240000000000009,
+      "mpnn_llr": 1.2264495193958282,
+      "hydro_surf": 4.694045640650834,
+      "vdw_clash": 4.250000000000007,
+      "min_ca_dist": 6.237523613679159
+    },
+    "best_evo": {
+      "ddg": -4.240000000000009,
+      "vdw_clash_ddg": 4.250000000000007,
+      "vdw_pack_ddg": -8.899999999999977,
+      "hbond_ddg": 0.01999999999998181,
+      "electr_ddg": 0.9099999999999966,
+      "desolv_polar_ddg": 1.079999999999984,
+      "desolv_hydro_ddg": -4.390000000000015,
+      "rotamer_ddg": -1.7200000000000273,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.9403
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 6.919999999999995,
+    "best_at_16": 10.475000000000083,
+    "best_at_24": 10.475000000000083,
+    "best_muts": [
+      "M29W",
+      "D79E",
+      "T85S",
+      "H87K"
+    ],
+    "best_metrics": {
+      "reward": 10.475000000000083,
+      "evoef2_stab": 10.780000000000086,
+      "mpnn_llr": 1.3389187008142471,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.6100000000000065,
+      "min_ca_dist": 6.638161957835503
+    },
+    "best_evo": {
+      "ddg": -10.780000000000086,
+      "vdw_clash_ddg": 2.6100000000000065,
+      "vdw_pack_ddg": -8.809999999999945,
+      "hbond_ddg": -0.6400000000000432,
+      "electr_ddg": -1.3400000000000034,
+      "desolv_polar_ddg": 1.3100000000000023,
+      "desolv_hydro_ddg": -1.6000000000000227,
+      "rotamer_ddg": -0.8000000000000114,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.3554
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": -2.3051817505422783,
+    "best_at_16": -1.4369625725366282,
+    "best_at_24": 3.2317808219943442,
+    "best_muts": [
+      "K17R",
+      "E31Q",
+      "K44R",
+      "M49V"
+    ],
+    "best_metrics": {
+      "reward": 3.2317808219943442,
+      "evoef2_stab": 4.610000000000014,
+      "mpnn_llr": 0.5806911289691925,
+      "hydro_surf": 0.602146118670443,
+      "vdw_clash": 2.95000000000001,
+      "min_ca_dist": 9.385958822964058
+    },
+    "best_evo": {
+      "ddg": -4.610000000000014,
+      "vdw_clash_ddg": 2.95000000000001,
+      "vdw_pack_ddg": -2.980000000000018,
+      "hbond_ddg": -3.079999999999984,
+      "electr_ddg": -1.1899999999999977,
+      "desolv_polar_ddg": 2.3600000000000136,
+      "desolv_hydro_ddg": -1.460000000000008,
+      "rotamer_ddg": -0.9700000000000273,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.1402
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": 8.015000000000065,
+    "best_at_16": 8.015000000000065,
+    "best_at_24": 8.015000000000065,
+    "best_muts": [
+      "M29W",
+      "E31K",
+      "M49K",
+      "K73R"
+    ],
+    "best_metrics": {
+      "reward": 8.015000000000065,
+      "evoef2_stab": 8.300000000000068,
+      "mpnn_llr": 2.1275554895401,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.5700000000000074,
+      "min_ca_dist": 6.3318615638151385
+    },
+    "best_evo": {
+      "ddg": -8.300000000000068,
+      "vdw_clash_ddg": 2.5700000000000074,
+      "vdw_pack_ddg": -9.209999999999923,
+      "hbond_ddg": -3.160000000000025,
+      "electr_ddg": -1.3500000000000014,
+      "desolv_polar_ddg": 3.9700000000000273,
+      "desolv_hydro_ddg": 0.18999999999999773,
+      "rotamer_ddg": -0.3800000000000523,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.4417
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 4.06606447564528,
+    "best_at_16": 6.770000000000042,
+    "best_at_24": 6.770000000000042,
+    "best_muts": [
+      "C22V",
+      "E31K",
+      "H87K",
+      "H94N"
+    ],
+    "best_metrics": {
+      "reward": 6.770000000000042,
+      "evoef2_stab": 6.9500000000000455,
+      "mpnn_llr": 1.819484144449234,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.3600000000000065,
+      "min_ca_dist": 10.258816774734296
+    },
+    "best_evo": {
+      "ddg": -6.9500000000000455,
+      "vdw_clash_ddg": 2.3600000000000065,
+      "vdw_pack_ddg": -0.4399999999999409,
+      "hbond_ddg": -0.4200000000000159,
+      "electr_ddg": -1.0400000000000063,
+      "desolv_polar_ddg": -0.5,
+      "desolv_hydro_ddg": -5.540000000000049,
+      "rotamer_ddg": 0.049999999999954525,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.4222
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 8.945000000000007,
+    "best_at_16": 8.945000000000007,
+    "best_at_24": 10.690000000000047,
+    "best_muts": [
+      "S8R",
+      "T14N",
+      "M29W",
+      "K73R"
+    ],
+    "best_metrics": {
+      "reward": 10.690000000000047,
+      "evoef2_stab": 11.07000000000005,
+      "mpnn_llr": 0.6380624175071716,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.760000000000005,
+      "min_ca_dist": 9.823845304591012
+    },
+    "best_evo": {
+      "ddg": -11.07000000000005,
+      "vdw_clash_ddg": 2.760000000000005,
+      "vdw_pack_ddg": -13.819999999999936,
+      "hbond_ddg": -3.80000000000004,
+      "electr_ddg": -1.8400000000000034,
+      "desolv_polar_ddg": 5.920000000000016,
+      "desolv_hydro_ddg": -0.44000000000002615,
+      "rotamer_ddg": 0.5799999999999841,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.9588
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M0_Random",
+    "best_at_8": -26.41028761534116,
+    "best_at_16": -18.660280469388425,
+    "best_at_24": -11.76150477503273,
+    "best_muts": [
+      "D32Y",
+      "I90T",
+      "A95G",
+      "E102R"
+    ],
+    "best_metrics": {
+      "reward": -11.76150477503273,
+      "evoef2_stab": -4.839999999999918,
+      "mpnn_llr": -3.399208664894104,
+      "hydro_surf": 1.7151278517944373,
+      "vdw_clash": -0.20999999999999375,
+      "min_ca_dist": 10.422545187775095
+    },
+    "best_evo": {
+      "ddg": 4.839999999999918,
+      "vdw_clash_ddg": -0.20999999999999375,
+      "vdw_pack_ddg": 1.7300000000000182,
+      "hbond_ddg": 0.32999999999995566,
+      "electr_ddg": 1.1400000000000006,
+      "desolv_polar_ddg": 0.040000000000020464,
+      "desolv_hydro_ddg": 3.7199999999999704,
+      "rotamer_ddg": 0.47999999999996135,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -3.8639
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -6.049424403106226,
+    "best_at_16": -3.9260684609762446,
+    "best_at_24": 2.952952389859508,
+    "best_muts": [
+      "C22V",
+      "M29W",
+      "D32N",
+      "K105S"
+    ],
+    "best_metrics": {
+      "reward": 2.952952389859508,
+      "evoef2_stab": 6.440000000000055,
+      "mpnn_llr": 1.4366419315338135,
+      "hydro_surf": 1.5846984067603622,
+      "vdw_clash": 4.220000000000006,
+      "min_ca_dist": 6.237523613679159
+    },
+    "best_evo": {
+      "ddg": -6.440000000000055,
+      "vdw_clash_ddg": 4.220000000000006,
+      "vdw_pack_ddg": -9.259999999999991,
+      "hbond_ddg": 0.01999999999998181,
+      "electr_ddg": 0.46999999999999176,
+      "desolv_polar_ddg": 1.6899999999999977,
+      "desolv_hydro_ddg": -2.3000000000000114,
+      "rotamer_ddg": -1.1400000000000432,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.9093
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 7.465000000000007,
+    "best_at_16": 8.770000000000064,
+    "best_at_24": 8.915000000000074,
+    "best_muts": [
+      "C22V",
+      "M29W",
+      "D32N",
+      "H94N"
+    ],
+    "best_metrics": {
+      "reward": 8.915000000000074,
+      "evoef2_stab": 10.040000000000077,
+      "mpnn_llr": 1.8519909977912903,
+      "hydro_surf": 0.0,
+      "vdw_clash": 4.250000000000007,
+      "min_ca_dist": 7.811944455293477
+    },
+    "best_evo": {
+      "ddg": -10.040000000000077,
+      "vdw_clash_ddg": 4.250000000000007,
+      "vdw_pack_ddg": -10.930000000000064,
+      "hbond_ddg": -0.009999999999990905,
+      "electr_ddg": -0.3400000000000034,
+      "desolv_polar_ddg": 2.480000000000018,
+      "desolv_hydro_ddg": -3.8100000000000307,
+      "rotamer_ddg": -0.5500000000000114,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.1939
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 6.030925900894404,
+    "best_at_16": 6.030925900894404,
+    "best_at_24": 7.735000000000049,
+    "best_muts": [
+      "C22V",
+      "D32N",
+      "Q70E",
+      "H87Q"
+    ],
+    "best_metrics": {
+      "reward": 7.735000000000049,
+      "evoef2_stab": 7.82000000000005,
+      "mpnn_llr": 0.887144923210144,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.1700000000000017,
+      "min_ca_dist": 12.15517679126425
+    },
+    "best_evo": {
+      "ddg": -7.82000000000005,
+      "vdw_clash_ddg": 2.1700000000000017,
+      "vdw_pack_ddg": -5.919999999999959,
+      "hbond_ddg": 0.37999999999996703,
+      "electr_ddg": -0.6200000000000045,
+      "desolv_polar_ddg": 1.5500000000000114,
+      "desolv_hydro_ddg": -4.810000000000031,
+      "rotamer_ddg": 0.32999999999992724,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.0991
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": 7.160000000000082,
+    "best_at_16": 7.160000000000082,
+    "best_at_24": 7.160000000000082,
+    "best_muts": [
+      "M29W",
+      "E31K",
+      "M49Q",
+      "Q53N"
+    ],
+    "best_metrics": {
+      "reward": 7.160000000000082,
+      "evoef2_stab": 7.160000000000082,
+      "mpnn_llr": 1.939211666584015,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.7900000000000063,
+      "min_ca_dist": 6.3318615638151385
+    },
+    "best_evo": {
+      "ddg": -7.160000000000082,
+      "vdw_clash_ddg": 1.7900000000000063,
+      "vdw_pack_ddg": -6.8799999999999955,
+      "hbond_ddg": 0.31999999999993634,
+      "electr_ddg": -0.8599999999999994,
+      "desolv_polar_ddg": 0.5099999999999909,
+      "desolv_hydro_ddg": 1.3499999999999943,
+      "rotamer_ddg": -1.0600000000000023,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.2451
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 6.154999999999976,
+    "best_at_16": 8.770000000000064,
+    "best_at_24": 8.770000000000064,
+    "best_muts": [
+      "C22V",
+      "M29W",
+      "H87R",
+      "H94N"
+    ],
+    "best_metrics": {
+      "reward": 8.770000000000064,
+      "evoef2_stab": 9.930000000000064,
+      "mpnn_llr": 2.071312040090561,
+      "hydro_surf": 0.0,
+      "vdw_clash": 4.32,
+      "min_ca_dist": 10.258816774734296
+    },
+    "best_evo": {
+      "ddg": -9.930000000000064,
+      "vdw_clash_ddg": 4.32,
+      "vdw_pack_ddg": -11.499999999999886,
+      "hbond_ddg": -0.03000000000002956,
+      "electr_ddg": -0.05000000000000426,
+      "desolv_polar_ddg": 3.0300000000000296,
+      "desolv_hydro_ddg": -5.280000000000001,
+      "rotamer_ddg": -0.12000000000000455,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.7792
+  },
+  {
+    "pdb": "1FKB_A",
+    "name": "FKBP12",
+    "fold": "alpha+beta_FKBP",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_TEH2_Full",
+    "best_at_8": 5.109805866926393,
+    "best_at_16": 5.109805866926393,
+    "best_at_24": 5.210000000000036,
+    "best_muts": [
+      "T14R",
+      "M29W",
+      "D41E",
+      "Q53N"
+    ],
+    "best_metrics": {
+      "reward": 5.210000000000036,
+      "evoef2_stab": 5.210000000000036,
+      "mpnn_llr": 0.8972887396812439,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.6800000000000068,
+      "min_ca_dist": 13.888639363129048
+    },
+    "best_evo": {
+      "ddg": -5.210000000000036,
+      "vdw_clash_ddg": 1.6800000000000068,
+      "vdw_pack_ddg": -7.019999999999982,
+      "hbond_ddg": 0.1999999999999602,
+      "electr_ddg": 0.19999999999999574,
+      "desolv_polar_ddg": 0.39999999999997726,
+      "desolv_hydro_ddg": 0.5599999999999739,
+      "rotamer_ddg": -0.07000000000005002,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.6621
+  }
+]

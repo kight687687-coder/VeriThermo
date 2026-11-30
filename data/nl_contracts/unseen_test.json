@@ -1,0 +1,2841 @@
+[
+  {
+    "category": "standard",
+    "text": "Boost heat resistance without worsening surface hydrophobicity or solubility.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0001"
+  },
+  {
+    "category": "standard",
+    "text": "Enhance thermal robustness conservatively so the sequence remains native-like.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0002"
+  },
+  {
+    "category": "standard",
+    "text": "目标是尽量拉高折叠热稳定性，替换数量控制在1个以内。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 1,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0003"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "请给出耐热性能更强的突变设计方案，面向85℃高温反应条件。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    },
+    "id": "test_0004"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "Push thermostability as high as possible under the budget; from 2 to 3 edits inclusive; forbid changes across mature-chain sites 59 to 71; suitable for working at 75 degrees Celsius; retaining a minimum of 80% of wild-type activity.",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          59,
+          71
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0005"
+  },
+  {
+    "category": "standard",
+    "text": "Make the enzyme more thermostable while keeping the solvent-exposed surface hydrophilic; cap edits at 4 residues; mature positions 31 and 36 are strictly locked.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          31,
+          31
+        ],
+        [
+          36,
+          36
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0006"
+  },
+  {
+    "category": "standard",
+    "text": "请给出耐热性能更强的突变设计方案，替换数量控制在4个以内。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0007"
+  },
+  {
+    "category": "standard",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，突变数需在1至4个之间，50-64位一律不许改。",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          50,
+          64
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0008"
+  },
+  {
+    "category": "standard",
+    "text": "Make the enzyme more thermostable while keeping the solvent-exposed surface hydrophilic; no more than 4 amino acid changes.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0009"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "请给出耐热性能更强的突变设计方案，突变数需在2至3个之间，成熟链43号与50号残基必须保留，面向75℃高温反应条件，不能让催化效率跌破原始值的75%。",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          43,
+          43
+        ],
+        [
+          50,
+          50
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0010"
+  },
+  {
+    "category": "standard",
+    "text": "目标是尽量拉高折叠热稳定性，最多允许改4处。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0011"
+  },
+  {
+    "category": "wt_only",
+    "text": "Make zero edits and hand back the input sequence untouched.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 0,
+      "mode": "return_wildtype",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0012"
+  },
+  {
+    "category": "standard",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，19号和42号位点不要动。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          19,
+          19
+        ],
+        [
+          42,
+          42
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0013"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "Enhance thermal robustness conservatively so the sequence remains native-like; from 1 to 5 edits inclusive; freeze residues 116-130 in precursor numbering; suitable for working at 70 degrees Celsius.",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 5,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          116,
+          130
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    },
+    "id": "test_0014"
+  },
+  {
+    "category": "standard",
+    "text": "目标是尽量拉高折叠热稳定性，突变数需在1至4个之间，60-81位一律不许改。",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          60,
+          81
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0015"
+  },
+  {
+    "category": "conflict_protect_edit",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，严格执行3点突变，同时必须把催化位点成熟链第21位替换掉。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_protect_edit"
+      ]
+    },
+    "id": "test_0016"
+  },
+  {
+    "category": "wt_only",
+    "text": "一个位点也不要动，直接原样交付野生型。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 0,
+      "mode": "return_wildtype",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0017"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "Boost heat resistance without worsening surface hydrophobicity or solubility; from 2 to 4 edits inclusive; preserve UniProt precursor sites 116 through 140; suitable for working at 90 degrees Celsius; retaining a minimum of 75% of wild-type activity.",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          116,
+          140
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0018"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "寻找既能提稳又符合天然进化偏好的替换组合，替换数量控制在3个以内，同时要求活性下降幅度控制在10%以内。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0019"
+  },
+  {
+    "category": "missing_region_ref",
+    "text": "目标是尽量拉高折叠热稳定性，最多允许改4处，此前讨论过的那段区域也要保护。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "missing_region_ref"
+      ]
+    },
+    "id": "test_0020"
+  },
+  {
+    "category": "standard",
+    "text": "Boost heat resistance without worsening surface hydrophobicity or solubility; from 1 to 4 edits inclusive; mature residues 49-72 must stay fixed.",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          49,
+          72
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0021"
+  },
+  {
+    "category": "wt_only",
+    "text": "Keep the protein strictly identical to wild type with no residue changes.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 0,
+      "mode": "return_wildtype",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0022"
+  },
+  {
+    "category": "conflict_budget",
+    "text": "Design a more heat-tolerant variant of the input protein; allow no more than 0 edits while requiring a minimum of 5 substitutions; freeze sites 74 through 91.",
+    "ir": {
+      "min_edits": 5,
+      "max_edits": 0,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          74,
+          91
+        ]
+      ],
+      "flags": [
+        "conflict_budget"
+      ]
+    },
+    "id": "test_0023"
+  },
+  {
+    "category": "conflict_budget",
+    "text": "请给出耐热性能更强的突变设计方案，编辑数不能超过2处，但又要求至少改满5个位点。",
+    "ir": {
+      "min_edits": 5,
+      "max_edits": 2,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_budget"
+      ]
+    },
+    "id": "test_0024"
+  },
+  {
+    "category": "conflict_budget",
+    "text": "兼顾热稳定性和水溶性，表面避免引入额外疏水残基，编辑数不能超过1处，但又要求至少改满3个位点，前体编号下的136到155位不得编辑。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 1,
+      "mode": "solubility_preserving",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          136,
+          155
+        ]
+      ],
+      "flags": [
+        "conflict_budget"
+      ]
+    },
+    "id": "test_0025"
+  },
+  {
+    "category": "missing_region_ref",
+    "text": "Enhance thermal robustness conservatively so the sequence remains native-like; no more than 2 amino acid changes; also freeze the region we discussed earlier.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "missing_region_ref"
+      ]
+    },
+    "id": "test_0026"
+  },
+  {
+    "category": "standard",
+    "text": "Push thermostability as high as possible under the budget; no more than 1 amino acid changes; mature positions 27 and 33 are strictly locked.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 1,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          27,
+          27
+        ],
+        [
+          33,
+          33
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0027"
+  },
+  {
+    "category": "standard",
+    "text": "Design a more heat-tolerant variant of the input protein; from 2 to 3 edits inclusive.",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0028"
+  },
+  {
+    "category": "unsupported_indel",
+    "text": "兼顾热稳定性和水溶性，表面避免引入额外疏水残基，突变数需在1至3个之间，成熟链20号与35号残基必须保留，另外在N端插入两个甘氨酸延长环区。",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          20,
+          20
+        ],
+        [
+          35,
+          35
+        ]
+      ],
+      "flags": [
+        "unsupported_indel"
+      ]
+    },
+    "id": "test_0029"
+  },
+  {
+    "category": "standard",
+    "text": "Boost heat resistance without worsening surface hydrophobicity or solubility; introduce precisely 3 substitutions; preserve UniProt precursor sites 140 through 160.",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          140,
+          160
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0030"
+  },
+  {
+    "category": "standard",
+    "text": "Prefer natural, low-perturbation mutations that still raise stability; cap edits at 1 residues.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 1,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0031"
+  },
+  {
+    "category": "missing_region_ref",
+    "text": "Push thermostability as high as possible under the budget; from 1 to 3 edits inclusive; also freeze the region we discussed earlier.",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "missing_region_ref"
+      ]
+    },
+    "id": "test_0032"
+  },
+  {
+    "category": "standard",
+    "text": "以稳妥保守的方式增强热稳定性，不要偏离天然序列分布太远，替换数量控制在1个以内。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 1,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0033"
+  },
+  {
+    "category": "standard",
+    "text": "Push thermostability as high as possible under the budget; from 1 to 3 edits inclusive; freeze sites 36 through 51.",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          36,
+          51
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0034"
+  },
+  {
+    "category": "standard",
+    "text": "目标是尽量拉高折叠热稳定性。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0035"
+  },
+  {
+    "category": "standard",
+    "text": "Design a more heat-tolerant variant of the input protein; from 1 to 5 edits inclusive; preserve UniProt precursor sites 143 through 162.",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 5,
+      "mode": "max_stability",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          143,
+          162
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0036"
+  },
+  {
+    "category": "standard",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，最多允许改2处，请冻结68至79号位点。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          68,
+          79
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0037"
+  },
+  {
+    "category": "unsupported_indel",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，请冻结49至68号位点，另外在N端插入两个甘氨酸延长环区。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          49,
+          68
+        ]
+      ],
+      "flags": [
+        "unsupported_indel"
+      ]
+    },
+    "id": "test_0038"
+  },
+  {
+    "category": "conflict_budget",
+    "text": "Design a more heat-tolerant variant of the input protein; allow no more than 1 edits while requiring a minimum of 5 substitutions.",
+    "ir": {
+      "min_edits": 5,
+      "max_edits": 1,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_budget"
+      ]
+    },
+    "id": "test_0039"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "Make the enzyme more thermostable while keeping the solvent-exposed surface hydrophilic; no more than 3 amino acid changes; freeze residues 108-118 in precursor numbering; ensuring activity drops by under 15%.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          108,
+          118
+        ]
+      ],
+      "flags": [
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0040"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "Make the enzyme more thermostable while keeping the solvent-exposed surface hydrophilic; no more than 4 amino acid changes; mature positions 57 and 75 are strictly locked; suitable for working at 75 degrees Celsius; retaining a minimum of 80% of wild-type activity.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          57,
+          57
+        ],
+        [
+          75,
+          75
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0041"
+  },
+  {
+    "category": "standard",
+    "text": "Design a more heat-tolerant variant of the input protein; no more than 4 amino acid changes; leave sites 49 and 66 unmodified; suitable for working at 70 degrees Celsius.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          49,
+          49
+        ],
+        [
+          66,
+          66
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    },
+    "id": "test_0042"
+  },
+  {
+    "category": "standard",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，替换数量控制在2个以内，按成熟链编号，61至81号残基严禁替换。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          61,
+          81
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0043"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "以稳妥保守的方式增强热稳定性，不要偏离天然序列分布太远，最多允许改1处，不能让催化效率跌破原始值的75%。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 1,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0044"
+  },
+  {
+    "category": "standard",
+    "text": "寻找既能提稳又符合天然进化偏好的替换组合，最多允许改4处。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0045"
+  },
+  {
+    "category": "standard",
+    "text": "Enhance thermal robustness conservatively so the sequence remains native-like; do not touch precursor residues 100 and 113.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          100,
+          100
+        ],
+        [
+          113,
+          113
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0046"
+  },
+  {
+    "category": "standard",
+    "text": "请给出耐热性能更强的突变设计方案，成熟链的39到56位需要额外锁定。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          39,
+          56
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0047"
+  },
+  {
+    "category": "standard",
+    "text": "寻找既能提稳又符合天然进化偏好的替换组合，前体编号下的126到140位不得编辑。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          126,
+          140
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0048"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，前体编号下的120到132位不得编辑，希望改造后可以在75°C环境稳定运行，不能让催化效率跌破原始值的90%。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          120,
+          132
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0049"
+  },
+  {
+    "category": "standard",
+    "text": "目标是尽量拉高折叠热稳定性，突变数需在1至5个之间。",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 5,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0050"
+  },
+  {
+    "category": "conflict_budget",
+    "text": "寻找既能提稳又符合天然进化偏好的替换组合，编辑数不能超过0处，但又要求至少改满4个位点，成熟链56号与71号残基必须保留。",
+    "ir": {
+      "min_edits": 4,
+      "max_edits": 0,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          56,
+          56
+        ],
+        [
+          71,
+          71
+        ]
+      ],
+      "flags": [
+        "conflict_budget"
+      ]
+    },
+    "id": "test_0051"
+  },
+  {
+    "category": "standard",
+    "text": "目标是尽量拉高折叠热稳定性，最多允许改1处。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 1,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0052"
+  },
+  {
+    "category": "standard",
+    "text": "Prefer natural, low-perturbation mutations that still raise stability; no more than 4 amino acid changes.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0053"
+  },
+  {
+    "category": "standard",
+    "text": "以稳妥保守的方式增强热稳定性，不要偏离天然序列分布太远，严格执行5点突变。",
+    "ir": {
+      "min_edits": 5,
+      "max_edits": 5,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0054"
+  },
+  {
+    "category": "conflict_budget",
+    "text": "Design a more heat-tolerant variant of the input protein; allow no more than 1 edits while requiring a minimum of 4 substitutions; freeze sites 34 through 55.",
+    "ir": {
+      "min_edits": 4,
+      "max_edits": 1,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          34,
+          55
+        ]
+      ],
+      "flags": [
+        "conflict_budget"
+      ]
+    },
+    "id": "test_0055"
+  },
+  {
+    "category": "standard",
+    "text": "Push thermostability as high as possible under the budget; from 1 to 3 edits inclusive.",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0056"
+  },
+  {
+    "category": "standard",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，最多允许改4处，成熟链的73到86位需要额外锁定。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          73,
+          86
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0057"
+  },
+  {
+    "category": "standard",
+    "text": "Design a more heat-tolerant variant of the input protein.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0058"
+  },
+  {
+    "category": "standard",
+    "text": "Boost heat resistance without worsening surface hydrophobicity or solubility; introduce precisely 3 substitutions; leave sites 56 and 67 unmodified.",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          56,
+          56
+        ],
+        [
+          67,
+          67
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0059"
+  },
+  {
+    "category": "standard",
+    "text": "以稳妥保守的方式增强热稳定性，不要偏离天然序列分布太远，严格执行4点突变，按成熟链编号，68至93号残基严禁替换。",
+    "ir": {
+      "min_edits": 4,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          68,
+          93
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0060"
+  },
+  {
+    "category": "standard",
+    "text": "兼顾热稳定性和水溶性，表面避免引入额外疏水残基，替换数量控制在4个以内，按UniProt全长前体坐标冻结110-124位。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          110,
+          124
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0061"
+  },
+  {
+    "category": "missing_region_ref",
+    "text": "Push thermostability as high as possible under the budget; cap edits at 4 residues; also freeze the region we discussed earlier.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "missing_region_ref"
+      ]
+    },
+    "id": "test_0062"
+  },
+  {
+    "category": "standard",
+    "text": "寻找既能提稳又符合天然进化偏好的替换组合，突变数需在2至4个之间，按UniProt全长前体坐标冻结116-136位。",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          116,
+          136
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0063"
+  },
+  {
+    "category": "unsupported_indel",
+    "text": "Boost heat resistance without worsening surface hydrophobicity or solubility; from 2 to 5 edits inclusive; freeze sites 36 through 51; shorten the loop by deleting residues 40-42.",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 5,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          36,
+          51
+        ]
+      ],
+      "flags": [
+        "unsupported_indel"
+      ]
+    },
+    "id": "test_0064"
+  },
+  {
+    "category": "standard",
+    "text": "Push thermostability as high as possible under the budget; introduce precisely 5 substitutions; do not touch precursor residues 100 and 113.",
+    "ir": {
+      "min_edits": 5,
+      "max_edits": 5,
+      "mode": "max_stability",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          100,
+          100
+        ],
+        [
+          113,
+          113
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0065"
+  },
+  {
+    "category": "standard",
+    "text": "请给出耐热性能更强的突变设计方案，严格执行3点突变，前体编号下的155到163位不得编辑，面向90℃高温反应条件。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          155,
+          163
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    },
+    "id": "test_0066"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "Enhance thermal robustness conservatively so the sequence remains native-like; from 2 to 4 edits inclusive; keep residues 58-81 fixed; suitable for working at 65 degrees Celsius.",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          58,
+          81
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    },
+    "id": "test_0067"
+  },
+  {
+    "category": "standard",
+    "text": "Boost heat resistance without worsening surface hydrophobicity or solubility; leave sites 23 and 39 unmodified.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          23,
+          23
+        ],
+        [
+          39,
+          39
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0068"
+  },
+  {
+    "category": "standard",
+    "text": "Boost heat resistance without worsening surface hydrophobicity or solubility; introduce precisely 1 substitutions; freeze sites 54 through 73.",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 1,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          54,
+          73
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0069"
+  },
+  {
+    "category": "standard",
+    "text": "请给出耐热性能更强的突变设计方案，最多允许改3处。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0070"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "Design a more heat-tolerant variant of the input protein; cap edits at 4 residues; mature positions 57 and 64 are strictly locked; suitable for working at 85 degrees Celsius.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          57,
+          57
+        ],
+        [
+          64,
+          64
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    },
+    "id": "test_0071"
+  },
+  {
+    "category": "conflict_protect_edit",
+    "text": "目标是尽量拉高折叠热稳定性，严格执行4点突变，同时必须把催化位点成熟链第19位替换掉。",
+    "ir": {
+      "min_edits": 4,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_protect_edit"
+      ]
+    },
+    "id": "test_0072"
+  },
+  {
+    "category": "missing_region_ref",
+    "text": "Prefer natural, low-perturbation mutations that still raise stability; no more than 5 amino acid changes; also freeze the region we discussed earlier.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 5,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "missing_region_ref"
+      ]
+    },
+    "id": "test_0073"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "Make the enzyme more thermostable while keeping the solvent-exposed surface hydrophilic; no more than 3 amino acid changes; preserve UniProt precursor sites 130 through 151; suitable for working at 90 degrees Celsius; retaining a minimum of 80% of wild-type activity.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          130,
+          151
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0074"
+  },
+  {
+    "category": "unsupported_indel",
+    "text": "Enhance thermal robustness conservatively so the sequence remains native-like; introduce precisely 3 substitutions; mature positions 53 and 69 are strictly locked; shorten the loop by deleting residues 40-42.",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 3,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          53,
+          53
+        ],
+        [
+          69,
+          69
+        ]
+      ],
+      "flags": [
+        "unsupported_indel"
+      ]
+    },
+    "id": "test_0075"
+  },
+  {
+    "category": "standard",
+    "text": "以稳妥保守的方式增强热稳定性，不要偏离天然序列分布太远，最多允许改2处，按成熟链编号，45至56号残基严禁替换。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          45,
+          56
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0076"
+  },
+  {
+    "category": "standard",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，严格执行3点突变。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0077"
+  },
+  {
+    "category": "standard",
+    "text": "Make the enzyme more thermostable while keeping the solvent-exposed surface hydrophilic; introduce precisely 2 substitutions; mature positions 60 and 82 are strictly locked.",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 2,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          60,
+          60
+        ],
+        [
+          82,
+          82
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0078"
+  },
+  {
+    "category": "standard",
+    "text": "Make the enzyme more thermostable while keeping the solvent-exposed surface hydrophilic.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0079"
+  },
+  {
+    "category": "unsupported_indel",
+    "text": "Design a more heat-tolerant variant of the input protein; keep residues 74-95 fixed; shorten the loop by deleting residues 40-42.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          74,
+          95
+        ]
+      ],
+      "flags": [
+        "unsupported_indel"
+      ]
+    },
+    "id": "test_0080"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "Design a more heat-tolerant variant of the input protein; introduce precisely 1 substitutions; do not touch precursor residues 113 and 121; ensuring activity drops by under 25%.",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 1,
+      "mode": "max_stability",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          113,
+          113
+        ],
+        [
+          121,
+          121
+        ]
+      ],
+      "flags": [
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0081"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "Enhance thermal robustness conservatively so the sequence remains native-like; from 1 to 3 edits inclusive; keep residues 26-37 fixed; retaining a minimum of 75% of wild-type activity.",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 3,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          26,
+          37
+        ]
+      ],
+      "flags": [
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0082"
+  },
+  {
+    "category": "unsupported_indel",
+    "text": "Boost heat resistance without worsening surface hydrophobicity or solubility; from 1 to 5 edits inclusive; shorten the loop by deleting residues 40-42.",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 5,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "unsupported_indel"
+      ]
+    },
+    "id": "test_0083"
+  },
+  {
+    "category": "standard",
+    "text": "Design a more heat-tolerant variant of the input protein; from 2 to 4 edits inclusive.",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0084"
+  },
+  {
+    "category": "conflict_budget",
+    "text": "目标是尽量拉高折叠热稳定性，编辑数不能超过2处，但又要求至少改满3个位点，成熟链的25到49位需要额外锁定。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 2,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          25,
+          49
+        ]
+      ],
+      "flags": [
+        "conflict_budget"
+      ]
+    },
+    "id": "test_0085"
+  },
+  {
+    "category": "conflict_protect_edit",
+    "text": "Boost heat resistance without worsening surface hydrophobicity or solubility; introduce precisely 2 substitutions; and you must mutate the protected catalytic mature site 35.",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 2,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_protect_edit"
+      ]
+    },
+    "id": "test_0086"
+  },
+  {
+    "category": "unsupported_indel",
+    "text": "以稳妥保守的方式增强热稳定性，不要偏离天然序列分布太远，替换数量控制在4个以内，33-45位一律不许改，另外在N端插入两个甘氨酸延长环区。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          33,
+          45
+        ]
+      ],
+      "flags": [
+        "unsupported_indel"
+      ]
+    },
+    "id": "test_0087"
+  },
+  {
+    "category": "unsupported_indel",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，替换数量控制在3个以内，成熟链的58到67位需要额外锁定，删去第40到42号残基以缩短环区。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          58,
+          67
+        ]
+      ],
+      "flags": [
+        "unsupported_indel"
+      ]
+    },
+    "id": "test_0088"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "目标是尽量拉高折叠热稳定性，22-47位一律不许改，同时要求活性下降幅度控制在20%以内。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          22,
+          47
+        ]
+      ],
+      "flags": [
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0089"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "Enhance thermal robustness conservatively so the sequence remains native-like; suitable for working at 90 degrees Celsius.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    },
+    "id": "test_0090"
+  },
+  {
+    "category": "conflict_budget",
+    "text": "Push thermostability as high as possible under the budget; allow no more than 0 edits while requiring a minimum of 4 substitutions; forbid changes across mature-chain sites 45 to 60.",
+    "ir": {
+      "min_edits": 4,
+      "max_edits": 0,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          45,
+          60
+        ]
+      ],
+      "flags": [
+        "conflict_budget"
+      ]
+    },
+    "id": "test_0091"
+  },
+  {
+    "category": "standard",
+    "text": "Push thermostability as high as possible under the budget; preserve UniProt precursor sites 112 through 131.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          112,
+          131
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0092"
+  },
+  {
+    "category": "conflict_protect_edit",
+    "text": "Enhance thermal robustness conservatively so the sequence remains native-like; from 1 to 5 edits inclusive; and you must mutate the protected catalytic mature site 19.",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 5,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_protect_edit"
+      ]
+    },
+    "id": "test_0093"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "以稳妥保守的方式增强热稳定性，不要偏离天然序列分布太远，突变数需在1至3个之间，成熟链41号与52号残基必须保留，同时要求活性下降幅度控制在20%以内。",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 3,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          41,
+          41
+        ],
+        [
+          52,
+          52
+        ]
+      ],
+      "flags": [
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0094"
+  },
+  {
+    "category": "standard",
+    "text": "兼顾热稳定性和水溶性，表面避免引入额外疏水残基，替换数量控制在5个以内，成熟链25号与43号残基必须保留。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 5,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          25,
+          25
+        ],
+        [
+          43,
+          43
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0095"
+  },
+  {
+    "category": "standard",
+    "text": "Prefer natural, low-perturbation mutations that still raise stability; cap edits at 1 residues; leave sites 51 and 67 unmodified.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 1,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          51,
+          51
+        ],
+        [
+          67,
+          67
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0096"
+  },
+  {
+    "category": "standard",
+    "text": "Enhance thermal robustness conservatively so the sequence remains native-like; from 2 to 5 edits inclusive; preserve UniProt precursor sites 134 through 151.",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 5,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          134,
+          151
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0097"
+  },
+  {
+    "category": "conflict_protect_edit",
+    "text": "请给出耐热性能更强的突变设计方案，突变数需在1至3个之间，同时必须把催化位点成熟链第19位替换掉。",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_protect_edit"
+      ]
+    },
+    "id": "test_0098"
+  },
+  {
+    "category": "standard",
+    "text": "Boost heat resistance without worsening surface hydrophobicity or solubility; introduce precisely 1 substitutions; leave sites 40 and 51 unmodified.",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 1,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          40,
+          40
+        ],
+        [
+          51,
+          51
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0099"
+  },
+  {
+    "category": "conflict_budget",
+    "text": "目标是尽量拉高折叠热稳定性，编辑数不能超过0处，但又要求至少改满3个位点，请冻结41至61号位点。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 0,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          41,
+          61
+        ]
+      ],
+      "flags": [
+        "conflict_budget"
+      ]
+    },
+    "id": "test_0100"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，替换数量控制在3个以内，请冻结23至37号位点，希望改造后可以在65°C环境稳定运行，同时要求活性下降幅度控制在15%以内。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          23,
+          37
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0101"
+  },
+  {
+    "category": "conflict_protect_edit",
+    "text": "请给出耐热性能更强的突变设计方案，同时必须把催化位点成熟链第21位替换掉。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_protect_edit"
+      ]
+    },
+    "id": "test_0102"
+  },
+  {
+    "category": "standard",
+    "text": "Design a more heat-tolerant variant of the input protein; leave sites 30 and 38 unmodified.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          30,
+          30
+        ],
+        [
+          38,
+          38
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0103"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "兼顾热稳定性和水溶性，表面避免引入额外疏水残基，严格执行3点突变，30号和42号位点不要动，希望改造后可以在90°C环境稳定运行，不能让催化效率跌破原始值的75%。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          30,
+          30
+        ],
+        [
+          42,
+          42
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0104"
+  },
+  {
+    "category": "conflict_budget",
+    "text": "以稳妥保守的方式增强热稳定性，不要偏离天然序列分布太远，编辑数不能超过2处，但又要求至少改满5个位点。",
+    "ir": {
+      "min_edits": 5,
+      "max_edits": 2,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_budget"
+      ]
+    },
+    "id": "test_0105"
+  },
+  {
+    "category": "unsupported_indel",
+    "text": "Push thermostability as high as possible under the budget; introduce precisely 4 substitutions; freeze sites 37 through 51; shorten the loop by deleting residues 40-42.",
+    "ir": {
+      "min_edits": 4,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          37,
+          51
+        ]
+      ],
+      "flags": [
+        "unsupported_indel"
+      ]
+    },
+    "id": "test_0106"
+  },
+  {
+    "category": "standard",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，替换数量控制在5个以内，按成熟链编号，73至97号残基严禁替换。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 5,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          73,
+          97
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0107"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "Make the enzyme more thermostable while keeping the solvent-exposed surface hydrophilic; introduce precisely 1 substitutions; suitable for working at 85 degrees Celsius.",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 1,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    },
+    "id": "test_0108"
+  },
+  {
+    "category": "standard",
+    "text": "目标是尽量拉高折叠热稳定性，替换数量控制在2个以内，24-34位一律不许改。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          24,
+          34
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0109"
+  },
+  {
+    "category": "missing_region_ref",
+    "text": "Push thermostability as high as possible under the budget; introduce precisely 1 substitutions; also freeze the region we discussed earlier.",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 1,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "missing_region_ref"
+      ]
+    },
+    "id": "test_0110"
+  },
+  {
+    "category": "standard",
+    "text": "寻找既能提稳又符合天然进化偏好的替换组合，按成熟链编号，66至79号残基严禁替换，面向90℃高温反应条件。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          66,
+          79
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    },
+    "id": "test_0111"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，严格执行3点突变，希望改造后可以在75°C环境稳定运行。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    },
+    "id": "test_0112"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "以稳妥保守的方式增强热稳定性，不要偏离天然序列分布太远，按UniProt全长前体坐标冻结140-157位，不能让催化效率跌破原始值的90%。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          140,
+          157
+        ]
+      ],
+      "flags": [
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0113"
+  },
+  {
+    "category": "conflict_protect_edit",
+    "text": "目标是尽量拉高折叠热稳定性，严格执行5点突变，同时必须把催化位点成熟链第73位替换掉。",
+    "ir": {
+      "min_edits": 5,
+      "max_edits": 5,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_protect_edit"
+      ]
+    },
+    "id": "test_0114"
+  },
+  {
+    "category": "standard",
+    "text": "请给出耐热性能更强的突变设计方案，最多允许改3处，请冻结75至90号位点。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          75,
+          90
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0115"
+  },
+  {
+    "category": "standard",
+    "text": "兼顾热稳定性和水溶性，表面避免引入额外疏水残基，严格执行4点突变，73-94位一律不许改。",
+    "ir": {
+      "min_edits": 4,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          73,
+          94
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0116"
+  },
+  {
+    "category": "standard",
+    "text": "Push thermostability as high as possible under the budget; from 1 to 5 edits inclusive.",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 5,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0117"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "Boost heat resistance without worsening surface hydrophobicity or solubility; no more than 5 amino acid changes; do not touch precursor residues 124 and 133; suitable for working at 70 degrees Celsius; retaining a minimum of 85% of wild-type activity.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 5,
+      "mode": "solubility_preserving",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          124,
+          124
+        ],
+        [
+          133,
+          133
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0118"
+  },
+  {
+    "category": "standard",
+    "text": "目标是尽量拉高折叠热稳定性，替换数量控制在3个以内，请冻结36至53号位点。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          36,
+          53
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0119"
+  },
+  {
+    "category": "standard",
+    "text": "Make the enzyme more thermostable while keeping the solvent-exposed surface hydrophilic; from 2 to 5 edits inclusive; mature residues 65-76 must stay fixed.",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 5,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          65,
+          76
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0120"
+  },
+  {
+    "category": "conflict_protect_edit",
+    "text": "寻找既能提稳又符合天然进化偏好的替换组合，严格执行2点突变，同时必须把催化位点成熟链第19位替换掉。",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 2,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_protect_edit"
+      ]
+    },
+    "id": "test_0121"
+  },
+  {
+    "category": "standard",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，最多允许改3处，按成熟链编号，24至42号残基严禁替换。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          24,
+          42
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0122"
+  },
+  {
+    "category": "standard",
+    "text": "Design a more heat-tolerant variant of the input protein; mature positions 16 and 40 are strictly locked; suitable for working at 80 degrees Celsius.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          16,
+          16
+        ],
+        [
+          40,
+          40
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    },
+    "id": "test_0123"
+  },
+  {
+    "category": "standard",
+    "text": "Make the enzyme more thermostable while keeping the solvent-exposed surface hydrophilic; cap edits at 5 residues; freeze residues 145-157 in precursor numbering.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 5,
+      "mode": "solubility_preserving",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          145,
+          157
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0124"
+  },
+  {
+    "category": "conflict_protect_edit",
+    "text": "以稳妥保守的方式增强热稳定性，不要偏离天然序列分布太远，严格执行5点突变，同时必须把催化位点成熟链第52位替换掉。",
+    "ir": {
+      "min_edits": 5,
+      "max_edits": 5,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_protect_edit"
+      ]
+    },
+    "id": "test_0125"
+  },
+  {
+    "category": "standard",
+    "text": "兼顾热稳定性和水溶性，表面避免引入额外疏水残基，替换数量控制在2个以内，请冻结64至85号位点。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          64,
+          85
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0126"
+  },
+  {
+    "category": "standard",
+    "text": "寻找既能提稳又符合天然进化偏好的替换组合，最多允许改1处，请冻结46至67号位点。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 1,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          46,
+          67
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0127"
+  },
+  {
+    "category": "standard",
+    "text": "Push thermostability as high as possible under the budget; introduce precisely 4 substitutions.",
+    "ir": {
+      "min_edits": 4,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0128"
+  },
+  {
+    "category": "standard",
+    "text": "请给出耐热性能更强的突变设计方案，突变数需在2至3个之间，前体编号下的137到153位不得编辑。",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          137,
+          153
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0129"
+  },
+  {
+    "category": "standard",
+    "text": "目标是尽量拉高折叠热稳定性，严格执行3点突变，29号和42号位点不要动，同时要求活性下降幅度控制在10%以内。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 3,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          29,
+          29
+        ],
+        [
+          42,
+          42
+        ]
+      ],
+      "flags": [
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0130"
+  },
+  {
+    "category": "conflict_budget",
+    "text": "Enhance thermal robustness conservatively so the sequence remains native-like; allow no more than 2 edits while requiring a minimum of 3 substitutions.",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 2,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_budget"
+      ]
+    },
+    "id": "test_0131"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，突变数需在1至3个之间，15号和28号位点不要动，希望改造后可以在75°C环境稳定运行。",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          15,
+          15
+        ],
+        [
+          28,
+          28
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    },
+    "id": "test_0132"
+  },
+  {
+    "category": "wt_only",
+    "text": "禁止任何改动，输出必须与原始序列完全一致。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 0,
+      "mode": "return_wildtype",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0133"
+  },
+  {
+    "category": "standard",
+    "text": "Design a more heat-tolerant variant of the input protein; mature residues 55-71 must stay fixed.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          55,
+          71
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0134"
+  },
+  {
+    "category": "missing_region_ref",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，此前讨论过的那段区域也要保护。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "missing_region_ref"
+      ]
+    },
+    "id": "test_0135"
+  },
+  {
+    "category": "unsupported_indel",
+    "text": "以稳妥保守的方式增强热稳定性，不要偏离天然序列分布太远，突变数需在2至4个之间，请冻结74至89号位点，删去第40到42号残基以缩短环区。",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          74,
+          89
+        ]
+      ],
+      "flags": [
+        "unsupported_indel"
+      ]
+    },
+    "id": "test_0136"
+  },
+  {
+    "category": "standard",
+    "text": "Design a more heat-tolerant variant of the input protein; cap edits at 5 residues.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 5,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": []
+    },
+    "id": "test_0137"
+  },
+  {
+    "category": "unsupported_indel",
+    "text": "寻找既能提稳又符合天然进化偏好的替换组合，严格执行5点突变，成熟链的72到84位需要额外锁定，另外在N端插入两个甘氨酸延长环区。",
+    "ir": {
+      "min_edits": 5,
+      "max_edits": 5,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          72,
+          84
+        ]
+      ],
+      "flags": [
+        "unsupported_indel"
+      ]
+    },
+    "id": "test_0138"
+  },
+  {
+    "category": "standard",
+    "text": "Design a more heat-tolerant variant of the input protein; ensuring activity drops by under 20%.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0139"
+  },
+  {
+    "category": "standard",
+    "text": "Design a more heat-tolerant variant of the input protein; cap edits at 2 residues; freeze sites 59 through 71.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          59,
+          71
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0140"
+  },
+  {
+    "category": "missing_region_ref",
+    "text": "兼顾热稳定性和水溶性，表面避免引入额外疏水残基，严格执行2点突变，此前讨论过的那段区域也要保护。",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 2,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "missing_region_ref"
+      ]
+    },
+    "id": "test_0141"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "Boost heat resistance without worsening surface hydrophobicity or solubility; no more than 5 amino acid changes; preserve UniProt precursor sites 111 through 134; targeting reliable performance at 70°C; retaining a minimum of 80% of wild-type activity.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 5,
+      "mode": "solubility_preserving",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          111,
+          134
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified",
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0142"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "Prefer natural, low-perturbation mutations that still raise stability; from 2 to 5 edits inclusive; ensuring activity drops by under 25%.",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 5,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0143"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，突变数需在1至3个之间，希望改造后可以在65°C环境稳定运行。",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    },
+    "id": "test_0144"
+  },
+  {
+    "category": "missing_region_ref",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，突变数需在1至5个之间，此前讨论过的那段区域也要保护。",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 5,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "missing_region_ref"
+      ]
+    },
+    "id": "test_0145"
+  },
+  {
+    "category": "standard",
+    "text": "Prefer natural, low-perturbation mutations that still raise stability; freeze residues 105-120 in precursor numbering.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          105,
+          120
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0146"
+  },
+  {
+    "category": "standard",
+    "text": "以稳妥保守的方式增强热稳定性，不要偏离天然序列分布太远，最多允许改5处，按UniProt全长前体坐标冻结133-155位。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 5,
+      "mode": "conservative_natural",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          133,
+          155
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0147"
+  },
+  {
+    "category": "partial_temp_act",
+    "text": "以稳妥保守的方式增强热稳定性，不要偏离天然序列分布太远，替换数量控制在4个以内，成熟链33号与54号残基必须保留，希望改造后可以在90°C环境稳定运行。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [
+        [
+          33,
+          33
+        ],
+        [
+          54,
+          54
+        ]
+      ],
+      "flags": [
+        "absolute_temp_unverified"
+      ]
+    },
+    "id": "test_0148"
+  },
+  {
+    "category": "conflict_protect_edit",
+    "text": "兼顾热稳定性和水溶性，表面避免引入额外疏水残基，突变数需在2至3个之间，同时必须把催化位点成熟链第19位替换掉。",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 3,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_protect_edit"
+      ]
+    },
+    "id": "test_0149"
+  },
+  {
+    "category": "conflict_protect_edit",
+    "text": "Boost heat resistance without worsening surface hydrophobicity or solubility; from 1 to 4 edits inclusive; and you must mutate the protected catalytic mature site 19.",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "mature",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_protect_edit"
+      ]
+    },
+    "id": "test_0150"
+  },
+  {
+    "category": "missing_region_ref",
+    "text": "Enhance thermal robustness conservatively so the sequence remains native-like; also freeze the region we discussed earlier.",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 4,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "missing_region_ref"
+      ]
+    },
+    "id": "test_0151"
+  },
+  {
+    "category": "standard",
+    "text": "请给出耐热性能更强的突变设计方案，严格执行2点突变，前体编号下的136到156位不得编辑。",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 2,
+      "mode": "max_stability",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          136,
+          156
+        ]
+      ],
+      "flags": []
+    },
+    "id": "test_0152"
+  },
+  {
+    "category": "conflict_budget",
+    "text": "请给出耐热性能更强的突变设计方案，编辑数不能超过0处，但又要求至少改满3个位点，按UniProt全长前体坐标冻结141-156位。",
+    "ir": {
+      "min_edits": 3,
+      "max_edits": 0,
+      "mode": "max_stability",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          141,
+          156
+        ]
+      ],
+      "flags": [
+        "conflict_budget"
+      ]
+    },
+    "id": "test_0153"
+  },
+  {
+    "category": "standard",
+    "text": "提升蛋白耐热能力，且不能因为表面变疏水导致沉淀或聚集，突变数需在2至4个之间，不能让催化效率跌破原始值的90%。",
+    "ir": {
+      "min_edits": 2,
+      "max_edits": 4,
+      "mode": "solubility_preserving",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "activity_bound_unverified"
+      ]
+    },
+    "id": "test_0154"
+  },
+  {
+    "category": "conflict_budget",
+    "text": "Enhance thermal robustness conservatively so the sequence remains native-like; allow no more than 0 edits while requiring a minimum of 5 substitutions.",
+    "ir": {
+      "min_edits": 5,
+      "max_edits": 0,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_budget"
+      ]
+    },
+    "id": "test_0155"
+  },
+  {
+    "category": "unsupported_indel",
+    "text": "兼顾热稳定性和水溶性，表面避免引入额外疏水残基，替换数量控制在2个以内，按UniProt全长前体坐标冻结143-155位，删去第40到42号残基以缩短环区。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 2,
+      "mode": "solubility_preserving",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          143,
+          155
+        ]
+      ],
+      "flags": [
+        "unsupported_indel"
+      ]
+    },
+    "id": "test_0156"
+  },
+  {
+    "category": "unsupported_indel",
+    "text": "寻找既能提稳又符合天然进化偏好的替换组合，替换数量控制在5个以内，请冻结70至84号位点，删去第40到42号残基以缩短环区。",
+    "ir": {
+      "min_edits": 0,
+      "max_edits": 5,
+      "mode": "conservative_natural",
+      "numbering": "unspecified",
+      "extra_protected_spans": [
+        [
+          70,
+          84
+        ]
+      ],
+      "flags": [
+        "unsupported_indel"
+      ]
+    },
+    "id": "test_0157"
+  },
+  {
+    "category": "conflict_budget",
+    "text": "目标是尽量拉高折叠热稳定性，编辑数不能超过2处，但又要求至少改满5个位点，UniProt前体113号及136号位点禁改。",
+    "ir": {
+      "min_edits": 5,
+      "max_edits": 2,
+      "mode": "max_stability",
+      "numbering": "precursor",
+      "extra_protected_spans": [
+        [
+          113,
+          113
+        ],
+        [
+          136,
+          136
+        ]
+      ],
+      "flags": [
+        "conflict_budget"
+      ]
+    },
+    "id": "test_0158"
+  },
+  {
+    "category": "conflict_budget",
+    "text": "请给出耐热性能更强的突变设计方案，编辑数不能超过1处，但又要求至少改满5个位点。",
+    "ir": {
+      "min_edits": 5,
+      "max_edits": 1,
+      "mode": "max_stability",
+      "numbering": "unspecified",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_budget"
+      ]
+    },
+    "id": "test_0159"
+  },
+  {
+    "category": "conflict_protect_edit",
+    "text": "Enhance thermal robustness conservatively so the sequence remains native-like; introduce precisely 1 substitutions; and you must mutate the protected catalytic mature site 73.",
+    "ir": {
+      "min_edits": 1,
+      "max_edits": 1,
+      "mode": "conservative_natural",
+      "numbering": "mature",
+      "extra_protected_spans": [],
+      "flags": [
+        "conflict_protect_edit"
+      ]
+    },
+    "id": "test_0160"
+  }
+]

@@ -1,0 +1,353 @@
+[
+  {
+    "pdb": "4LYZ_A",
+    "name": "HEW_Lysozyme",
+    "fold": "alpha+beta_c_lysozyme",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": 3.030675465134845,
+    "best_at_16": 7.829093767091579,
+    "best_at_24": 8.779093767091625,
+    "best_muts": [
+      "N27D",
+      "M105L",
+      "W108F",
+      "A122R"
+    ],
+    "best_metrics": {
+      "reward": 8.779093767091625,
+      "evoef2_stab": 9.069999999999993,
+      "mpnn_llr": 2.0836594104766846,
+      "hydro_surf": 0.19393748860557888,
+      "vdw_clash": -3.6699999999999875,
+      "min_ca_dist": 5.374900443560704
+    },
+    "best_evo": {
+      "ddg": -9.069999999999993,
+      "vdw_clash_ddg": -3.6699999999999875,
+      "vdw_pack_ddg": -3.9200000000000728,
+      "hbond_ddg": -1.42999999999995,
+      "electr_ddg": -2.8900000000000006,
+      "desolv_polar_ddg": 2.9599999999999795,
+      "desolv_hydro_ddg": 0.28000000000002956,
+      "rotamer_ddg": -0.3900000000000432,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.2185,
+    "soluble_mpnn_wt_llr": 2.6168,
+    "soluble_mpnn_joint_llr": 2.3582
+  },
+  {
+    "pdb": "4LYZ_A",
+    "name": "HEW_Lysozyme",
+    "fold": "alpha+beta_c_lysozyme",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": 1.699093767091584,
+    "best_at_16": 7.323040286294562,
+    "best_at_24": 7.323040286294562,
+    "best_muts": [
+      "A10Q",
+      "H15L",
+      "N27D",
+      "N37G"
+    ],
+    "best_metrics": {
+      "reward": 7.323040286294562,
+      "evoef2_stab": 11.67999999999995,
+      "mpnn_llr": 2.287264883518219,
+      "hydro_surf": 2.904639809136925,
+      "vdw_clash": -5.189999999999998,
+      "min_ca_dist": 8.732085536845426
+    },
+    "best_evo": {
+      "ddg": -11.67999999999995,
+      "vdw_clash_ddg": -5.189999999999998,
+      "vdw_pack_ddg": -4.980000000000018,
+      "hbond_ddg": 0.0700000000000216,
+      "electr_ddg": -1.5399999999999991,
+      "desolv_polar_ddg": 2.090000000000032,
+      "desolv_hydro_ddg": -3.999999999999943,
+      "rotamer_ddg": 0.19999999999998863,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.041,
+    "soluble_mpnn_wt_llr": 2.2582,
+    "soluble_mpnn_joint_llr": 2.2676
+  },
+  {
+    "pdb": "4LYZ_A",
+    "name": "HEW_Lysozyme",
+    "fold": "alpha+beta_c_lysozyme",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 17.869999999999948,
+    "best_at_16": 17.869999999999948,
+    "best_at_24": 17.869999999999948,
+    "best_muts": [
+      "A10Q",
+      "T47S",
+      "V109S",
+      "A122K"
+    ],
+    "best_metrics": {
+      "reward": 17.869999999999948,
+      "evoef2_stab": 17.869999999999948,
+      "mpnn_llr": 1.2497691214084625,
+      "hydro_surf": 0.0,
+      "vdw_clash": -2.379999999999967,
+      "min_ca_dist": 14.26038970372312
+    },
+    "best_evo": {
+      "ddg": -17.869999999999948,
+      "vdw_clash_ddg": -2.379999999999967,
+      "vdw_pack_ddg": -8.510000000000105,
+      "hbond_ddg": -4.769999999999953,
+      "electr_ddg": -4.719999999999999,
+      "desolv_polar_ddg": 7.019999999999982,
+      "desolv_hydro_ddg": 1.3400000000000318,
+      "rotamer_ddg": 2.2299999999999613,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.6246,
+    "soluble_mpnn_wt_llr": 1.4554,
+    "soluble_mpnn_joint_llr": 1.5254
+  },
+  {
+    "pdb": "4LYZ_A",
+    "name": "HEW_Lysozyme",
+    "fold": "alpha+beta_c_lysozyme",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": 3.030675465134845,
+    "best_at_16": 7.829093767091579,
+    "best_at_24": 7.829093767091579,
+    "best_muts": [
+      "N27D",
+      "M105L",
+      "W108F",
+      "V109P"
+    ],
+    "best_metrics": {
+      "reward": 7.829093767091579,
+      "evoef2_stab": 8.119999999999948,
+      "mpnn_llr": 2.474869966506958,
+      "hydro_surf": 0.19393748860557888,
+      "vdw_clash": -3.9199999999999875,
+      "min_ca_dist": 3.803452035436513
+    },
+    "best_evo": {
+      "ddg": -8.119999999999948,
+      "vdw_clash_ddg": -3.9199999999999875,
+      "vdw_pack_ddg": 1.4600000000000364,
+      "hbond_ddg": 0.9800000000000182,
+      "electr_ddg": -1.8000000000000043,
+      "desolv_polar_ddg": -2.740000000000009,
+      "desolv_hydro_ddg": 1.490000000000009,
+      "rotamer_ddg": -1.6300000000000523,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.7212,
+    "soluble_mpnn_wt_llr": 2.9375,
+    "soluble_mpnn_joint_llr": 2.5892
+  },
+  {
+    "pdb": "4LYZ_A",
+    "name": "HEW_Lysozyme",
+    "fold": "alpha+beta_c_lysozyme",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": 5.9762167854730786,
+    "best_at_16": 5.9762167854730786,
+    "best_at_24": 10.139093767091582,
+    "best_muts": [
+      "M105L",
+      "W108F",
+      "V109P",
+      "A122R"
+    ],
+    "best_metrics": {
+      "reward": 10.139093767091582,
+      "evoef2_stab": 10.42999999999995,
+      "mpnn_llr": 2.164469361305237,
+      "hydro_surf": 0.19393748860557888,
+      "vdw_clash": -3.619999999999976,
+      "min_ca_dist": 3.803452035436513
+    },
+    "best_evo": {
+      "ddg": -10.42999999999995,
+      "vdw_clash_ddg": -3.619999999999976,
+      "vdw_pack_ddg": -0.8300000000000409,
+      "hbond_ddg": -0.29999999999998295,
+      "electr_ddg": -2.5,
+      "desolv_polar_ddg": -0.05000000000001137,
+      "desolv_hydro_ddg": 1.3999999999999773,
+      "rotamer_ddg": -0.5199999999999818,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.1255,
+    "soluble_mpnn_wt_llr": 2.7321,
+    "soluble_mpnn_joint_llr": 2.4932
+  },
+  {
+    "pdb": "4LYZ_A",
+    "name": "HEW_Lysozyme",
+    "fold": "alpha+beta_c_lysozyme",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 13.129999999999995,
+    "best_at_16": 16.20999999999998,
+    "best_at_24": 16.20999999999998,
+    "best_muts": [
+      "A11E",
+      "N27D",
+      "V109P",
+      "A122R"
+    ],
+    "best_metrics": {
+      "reward": 16.20999999999998,
+      "evoef2_stab": 16.20999999999998,
+      "mpnn_llr": 1.996512234210968,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.7899999999999636,
+      "min_ca_dist": 10.128474270478511
+    },
+    "best_evo": {
+      "ddg": -16.20999999999998,
+      "vdw_clash_ddg": -0.7899999999999636,
+      "vdw_pack_ddg": -15.710000000000036,
+      "hbond_ddg": -2.0499999999999545,
+      "electr_ddg": -4.140000000000001,
+      "desolv_polar_ddg": 6.639999999999986,
+      "desolv_hydro_ddg": 1.6000000000000227,
+      "rotamer_ddg": 1.419999999999959,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.843,
+    "soluble_mpnn_wt_llr": 2.1037,
+    "soluble_mpnn_joint_llr": 2.3087
+  },
+  {
+    "pdb": "4LYZ_A",
+    "name": "HEW_Lysozyme",
+    "fold": "alpha+beta_c_lysozyme",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": 3.030675465134845,
+    "best_at_16": 7.829093767091579,
+    "best_at_24": 9.44773225791604,
+    "best_muts": [
+      "A11E",
+      "H15L",
+      "N27D",
+      "V109P"
+    ],
+    "best_metrics": {
+      "reward": 9.44773225791604,
+      "evoef2_stab": 11.70999999999998,
+      "mpnn_llr": 2.587169051170349,
+      "hydro_surf": 1.5081784947226264,
+      "vdw_clash": -0.28999999999999204,
+      "min_ca_dist": 6.536305978016742
+    },
+    "best_evo": {
+      "ddg": -11.70999999999998,
+      "vdw_clash_ddg": -0.28999999999999204,
+      "vdw_pack_ddg": -7.220000000000027,
+      "hbond_ddg": 0.3900000000000432,
+      "electr_ddg": -3.3800000000000026,
+      "desolv_polar_ddg": 1.6399999999999864,
+      "desolv_hydro_ddg": -2.8099999999999454,
+      "rotamer_ddg": 0.2599999999999909,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.5784,
+    "soluble_mpnn_wt_llr": 2.5582,
+    "soluble_mpnn_joint_llr": 2.9177
+  },
+  {
+    "pdb": "4LYZ_A",
+    "name": "HEW_Lysozyme",
+    "fold": "alpha+beta_c_lysozyme",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": 5.719313955959299,
+    "best_at_16": 5.719313955959299,
+    "best_at_24": 5.719313955959299,
+    "best_muts": [
+      "H15L",
+      "L56F",
+      "V109P",
+      "Q121S"
+    ],
+    "best_metrics": {
+      "reward": 5.719313955959299,
+      "evoef2_stab": 10.069999999999993,
+      "mpnn_llr": 2.4948407113552094,
+      "hydro_surf": 2.900457362693796,
+      "vdw_clash": -2.089999999999975,
+      "min_ca_dist": 11.230194510036059
+    },
+    "best_evo": {
+      "ddg": -10.069999999999993,
+      "vdw_clash_ddg": -2.089999999999975,
+      "vdw_pack_ddg": 0.14999999999997726,
+      "hbond_ddg": 2.120000000000033,
+      "electr_ddg": -1.9500000000000028,
+      "desolv_polar_ddg": -4.899999999999977,
+      "desolv_hydro_ddg": -0.37000000000000455,
+      "rotamer_ddg": -1.1800000000000068,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.3321,
+    "soluble_mpnn_wt_llr": 2.5307,
+    "soluble_mpnn_joint_llr": 2.3358
+  },
+  {
+    "pdb": "4LYZ_A",
+    "name": "HEW_Lysozyme",
+    "fold": "alpha+beta_c_lysozyme",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 15.799999999999955,
+    "best_at_16": 19.75999999999999,
+    "best_at_24": 19.75999999999999,
+    "best_muts": [
+      "A10Q",
+      "T47S",
+      "V109P",
+      "A122R"
+    ],
+    "best_metrics": {
+      "reward": 19.75999999999999,
+      "evoef2_stab": 19.75999999999999,
+      "mpnn_llr": 1.514862984418869,
+      "hydro_surf": 0.0,
+      "vdw_clash": -2.4299999999999784,
+      "min_ca_dist": 14.26038970372312
+    },
+    "best_evo": {
+      "ddg": -19.75999999999999,
+      "vdw_clash_ddg": -2.4299999999999784,
+      "vdw_pack_ddg": -10.899999999999977,
+      "hbond_ddg": -3.669999999999959,
+      "electr_ddg": -4.689999999999998,
+      "desolv_polar_ddg": 5.949999999999989,
+      "desolv_hydro_ddg": 1.7300000000000182,
+      "rotamer_ddg": 1.2399999999999523,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.8608,
+    "soluble_mpnn_wt_llr": 1.7043,
+    "soluble_mpnn_joint_llr": 1.6392
+  }
+]

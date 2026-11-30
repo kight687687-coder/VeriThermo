@@ -1,0 +1,353 @@
+[
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "fold": "alpha+beta_metalloenzyme",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": -1.366983793572347,
+    "best_at_16": -1.366983793572347,
+    "best_at_24": -0.9078796117967878,
+    "best_muts": [
+      "H36K",
+      "K111G",
+      "K172E",
+      "V223L"
+    ],
+    "best_metrics": {
+      "reward": -0.9078796117967878,
+      "evoef2_stab": 3.4699999999998,
+      "mpnn_llr": 3.09378519654274,
+      "hydro_surf": 2.4119197411977216,
+      "vdw_clash": 3.5200000000000102,
+      "min_ca_dist": 12.162751880760672
+    },
+    "best_evo": {
+      "ddg": -3.4699999999998,
+      "vdw_clash_ddg": 3.5200000000000102,
+      "vdw_pack_ddg": -0.540000000000191,
+      "hbond_ddg": -0.3800000000000523,
+      "electr_ddg": 2.730000000000004,
+      "desolv_polar_ddg": -1.5799999999999272,
+      "desolv_hydro_ddg": -0.4700000000000273,
+      "rotamer_ddg": -3.7399999999998954,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.1576,
+    "soluble_mpnn_wt_llr": 3.602,
+    "soluble_mpnn_joint_llr": 2.8782
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "fold": "alpha+beta_metalloenzyme",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": -2.2825839275916664,
+    "best_at_16": -1.7804666478489022,
+    "best_at_24": -1.7804666478489022,
+    "best_muts": [
+      "H10D",
+      "Y51L",
+      "K111G",
+      "V223L"
+    ],
+    "best_metrics": {
+      "reward": -1.7804666478489022,
+      "evoef2_stab": 1.8299999999999272,
+      "mpnn_llr": 3.3196901679039,
+      "hydro_surf": 2.3469777652325505,
+      "vdw_clash": 2.180000000000007,
+      "min_ca_dist": 21.42222143435594
+    },
+    "best_evo": {
+      "ddg": -1.8299999999999272,
+      "vdw_clash_ddg": 2.180000000000007,
+      "vdw_pack_ddg": 8.319999999999709,
+      "hbond_ddg": -0.010000000000104592,
+      "electr_ddg": 0.5799999999999983,
+      "desolv_polar_ddg": -4.339999999999918,
+      "desolv_hydro_ddg": -3.169999999999959,
+      "rotamer_ddg": -4.049999999999841,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.426,
+    "soluble_mpnn_wt_llr": 3.3576,
+    "soluble_mpnn_joint_llr": 2.9458
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "fold": "alpha+beta_metalloenzyme",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 10.959999999999809,
+    "best_at_16": 10.959999999999809,
+    "best_at_24": 11.399999999999864,
+    "best_muts": [
+      "H10D",
+      "S48E",
+      "L100D",
+      "S220E"
+    ],
+    "best_metrics": {
+      "reward": 11.399999999999864,
+      "evoef2_stab": 11.399999999999864,
+      "mpnn_llr": 1.9922552406787872,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.4399999999999977,
+      "min_ca_dist": 10.23939832351992
+    },
+    "best_evo": {
+      "ddg": -11.399999999999864,
+      "vdw_clash_ddg": 0.4399999999999977,
+      "vdw_pack_ddg": -8.360000000000127,
+      "hbond_ddg": -3.400000000000034,
+      "electr_ddg": -3.019999999999996,
+      "desolv_polar_ddg": 3.730000000000018,
+      "desolv_hydro_ddg": -0.38999999999998636,
+      "rotamer_ddg": 1.07000000000005,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.9384,
+    "soluble_mpnn_wt_llr": 2.6446,
+    "soluble_mpnn_joint_llr": 2.6013
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "fold": "alpha+beta_metalloenzyme",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": -1.366983793572347,
+    "best_at_16": -1.0254666478490346,
+    "best_at_24": -1.0254666478490346,
+    "best_muts": [
+      "Y51L",
+      "L100T",
+      "K111G",
+      "V223L"
+    ],
+    "best_metrics": {
+      "reward": -1.0254666478490346,
+      "evoef2_stab": 2.9699999999998,
+      "mpnn_llr": 3.755113124847412,
+      "hydro_surf": 2.3469777652325505,
+      "vdw_clash": 2.950000000000017,
+      "min_ca_dist": 9.497612690018526
+    },
+    "best_evo": {
+      "ddg": -2.9699999999998,
+      "vdw_clash_ddg": 2.950000000000017,
+      "vdw_pack_ddg": 8.97999999999979,
+      "hbond_ddg": 0.12999999999999545,
+      "electr_ddg": 1.3200000000000074,
+      "desolv_polar_ddg": -4.399999999999977,
+      "desolv_hydro_ddg": -3.419999999999959,
+      "rotamer_ddg": -5.119999999999891,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 1.4804,
+    "soluble_mpnn_wt_llr": 3.6369,
+    "soluble_mpnn_joint_llr": 3.0434
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "fold": "alpha+beta_metalloenzyme",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": -2.7800000000002,
+    "best_at_16": 0.0030090925707435545,
+    "best_at_24": 6.402801621239953,
+    "best_muts": [
+      "H10D",
+      "L100T",
+      "G132E",
+      "K172E"
+    ],
+    "best_metrics": {
+      "reward": 6.402801621239953,
+      "evoef2_stab": 6.809999999999945,
+      "mpnn_llr": 2.1508278250694275,
+      "hydro_surf": 0.1281322525066497,
+      "vdw_clash": 2.4300000000000352,
+      "min_ca_dist": 21.01702909488065
+    },
+    "best_evo": {
+      "ddg": -6.809999999999945,
+      "vdw_clash_ddg": 2.4300000000000352,
+      "vdw_pack_ddg": -11.88000000000011,
+      "hbond_ddg": -2.2100000000000364,
+      "electr_ddg": 1.9000000000000057,
+      "desolv_polar_ddg": 6.850000000000023,
+      "desolv_hydro_ddg": -0.3300000000000409,
+      "rotamer_ddg": -1.0299999999999727,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.0722,
+    "soluble_mpnn_wt_llr": 3.2206,
+    "soluble_mpnn_joint_llr": 2.3649
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "fold": "alpha+beta_metalloenzyme",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 9.89048272233231,
+    "best_at_16": 9.89048272233231,
+    "best_at_24": 9.89048272233231,
+    "best_muts": [
+      "V49I",
+      "L100D",
+      "S166K",
+      "V223L"
+    ],
+    "best_metrics": {
+      "reward": 9.89048272233231,
+      "evoef2_stab": 10.559999999999945,
+      "mpnn_llr": 2.51981058716774,
+      "hydro_surf": 0.06967818511174854,
+      "vdw_clash": 3.130000000000024,
+      "min_ca_dist": 9.497612690018526
+    },
+    "best_evo": {
+      "ddg": -10.559999999999945,
+      "vdw_clash_ddg": 3.130000000000024,
+      "vdw_pack_ddg": -5.269999999999982,
+      "hbond_ddg": -0.24000000000006594,
+      "electr_ddg": -0.029999999999986926,
+      "desolv_polar_ddg": -1.259999999999991,
+      "desolv_hydro_ddg": -4.559999999999945,
+      "rotamer_ddg": -1.0199999999999818,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 2.1719,
+    "soluble_mpnn_wt_llr": 2.4446,
+    "soluble_mpnn_joint_llr": 2.5225
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "fold": "alpha+beta_metalloenzyme",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S1_SolubleMPNN_TopK",
+    "best_at_8": -1.366983793572347,
+    "best_at_16": -1.366983793572347,
+    "best_at_24": -1.366983793572347,
+    "best_muts": [
+      "H36K",
+      "Y51L",
+      "L100T",
+      "K172E"
+    ],
+    "best_metrics": {
+      "reward": -1.366983793572347,
+      "evoef2_stab": -1.0800000000001546,
+      "mpnn_llr": 2.869296222925186,
+      "hydro_surf": 0.19132252904812827,
+      "vdw_clash": 0.6700000000000159,
+      "min_ca_dist": 25.194766800280565
+    },
+    "best_evo": {
+      "ddg": 1.0800000000001546,
+      "vdw_clash_ddg": 0.6700000000000159,
+      "vdw_pack_ddg": 4.099999999999909,
+      "hbond_ddg": 1.170000000000016,
+      "electr_ddg": 2.219999999999999,
+      "desolv_polar_ddg": 0.030000000000086402,
+      "desolv_hydro_ddg": -2.1000000000000227,
+      "rotamer_ddg": -2.6200000000000045,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": -0.04,
+    "soluble_mpnn_wt_llr": 3.9437,
+    "soluble_mpnn_joint_llr": 2.7538
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "fold": "alpha+beta_metalloenzyme",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S2_SolubleMPNN_AR_B24",
+    "best_at_8": 2.2106973075200136,
+    "best_at_16": 2.2106973075200136,
+    "best_at_24": 2.2106973075200136,
+    "best_muts": [
+      "H36K",
+      "V49I",
+      "Y51L",
+      "L100T"
+    ],
+    "best_metrics": {
+      "reward": 2.2106973075200136,
+      "evoef2_stab": 2.4099999999998545,
+      "mpnn_llr": 3.088710278272629,
+      "hydro_surf": 0.13286846165322713,
+      "vdw_clash": 0.17000000000001592,
+      "min_ca_dist": 6.140193436871505
+    },
+    "best_evo": {
+      "ddg": -2.4099999999998545,
+      "vdw_clash_ddg": 0.17000000000001592,
+      "vdw_pack_ddg": 7.319999999999936,
+      "hbond_ddg": 0.8299999999999272,
+      "electr_ddg": 0.20000000000000284,
+      "desolv_polar_ddg": -2.2199999999999136,
+      "desolv_hydro_ddg": -4.899999999999977,
+      "rotamer_ddg": -1.8799999999999955,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.9068,
+    "soluble_mpnn_wt_llr": 3.5319,
+    "soluble_mpnn_joint_llr": 3.1856
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "fold": "alpha+beta_metalloenzyme",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "S3_VeriThermo_SolublePrior",
+    "best_at_8": 10.465482722332313,
+    "best_at_16": 11.53548272233225,
+    "best_at_24": 11.599999999999866,
+    "best_muts": [
+      "S48Q",
+      "L100D",
+      "G132E",
+      "V160I"
+    ],
+    "best_metrics": {
+      "reward": 11.599999999999866,
+      "evoef2_stab": 11.639999999999873,
+      "mpnn_llr": 1.6561484336853027,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.0800000000000125,
+      "min_ca_dist": 20.104169222500364
+    },
+    "best_evo": {
+      "ddg": -11.639999999999873,
+      "vdw_clash_ddg": 2.0800000000000125,
+      "vdw_pack_ddg": -11.2800000000002,
+      "hbond_ddg": -2.2100000000000364,
+      "electr_ddg": -1.9300000000000068,
+      "desolv_polar_ddg": 2.7200000000000273,
+      "desolv_hydro_ddg": -2.1200000000000045,
+      "rotamer_ddg": 2.3900000000001,
+      "ok": true
+    },
+    "tmpnn_d_epi_stab": 0.9778,
+    "soluble_mpnn_wt_llr": 2.3172,
+    "soluble_mpnn_joint_llr": 2.1601
+  }
+]
