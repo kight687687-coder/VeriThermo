@@ -39,7 +39,7 @@
 ```text
 VeriThermo/
 ├── assets/                          # Architecture overview banner for README
-├── checkpoints/                     # LoRA adapter configs (adapter_model.safetensors hosted in Releases / Zenodo)
+├── checkpoints/                     # Exact Qwen3-1.7B LoRA adapter configurations (adapter_config.json)
 │   ├── contract_lora/               # Outer-loop 6-key intent extractor (LoRA-SFT Qwen3-1.7B)
 │   ├── planner_lora_sft/            # Stage-1 trajectory SFT planner (Qwen3-1.7B)
 │   └── planner_lora_sft_dpo/        # Stage-2 NLL-anchored DPO planner (Qwen3-1.7B)
@@ -98,9 +98,9 @@ Third-party tools and base weights reused for baseline scoring and evaluation ar
 | **ESM-2-150M & ESMFold v1** | Strictly out-of-loop evolutionary & de novo 3D structure audits | [facebook/esm2_t30_150M_UR50D](https://huggingface.co/facebook/esm2_t30_150M_UR50D) / [facebook/esmfold_v1](https://huggingface.co/facebook/esmfold_v1) |
 | **MMseqs2** | Non-homologous ($<20\%$ identity) sequence clustering | [soedinglab/MMseqs2](https://github.com/soedinglab/MMseqs2) |
 
-### 3. Download Fine-Tuned LoRA Adapters
+### 3. Fine-Tuning LoRA Adapters on an 8 GB Consumer GPU
 
-The three trained `Qwen3-1.7B` LoRA adapter checkpoints (`contract_lora`, `planner_lora_sft`, and `planner_lora_sft_dpo`; rank $r = 16$, $\alpha = 32$, ~66.6 MB each) are packaged in `VeriThermo_LoRA_Adapters_v1.0.0.zip` on the [GitHub Releases](https://github.com/kight687687-coder/VeriThermo/releases) page (and archived permanently on Zenodo). Unzip them directly into the repository root so each `adapter_model.safetensors` sits beside its `adapter_config.json` under `checkpoints/`.
+Exact PEFT adapter configurations (`adapter_config.json`, rank $r = 16$, $\alpha = 32$, dropout $0.05$) for `contract_lora`, `planner_lora_sft`, and `planner_lora_sft_dpo` are provided under [`checkpoints/`](./checkpoints). To keep the repository lightweight and immediately clonable, all three adapters can be reproduced directly from `Qwen/Qwen3-1.7B` and the included datasets on a single 8 GB GPU (`<= 5.5 GiB` peak VRAM) via `src/experiments/phase4_2_contracts.py` (~38 min) and `src/experiments/phase4_3_planner_dpo.py` (~15 min).
 
 ---
 
