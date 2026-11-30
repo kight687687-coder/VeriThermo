@@ -4,7 +4,7 @@
 
 # VeriThermo
 
-**Physics-Attributed Microenvironment Hypotheses Prevent Force-Field Overfitting in Natural-Language-Guided Multi-Point Protein Stability Editing**
+**VeriThermo: a neuro-symbolic framework for natural-language-guided multi-point protein thermostability engineering**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24683173.svg)](https://doi.org/10.5281/zenodo.24683173)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](./LICENSE)
@@ -200,7 +200,7 @@ If you find VeriThermo or its benchmarks useful in your research, please cite ou
 
 ```bibtex
 @article{verithermo2026,
-  title   = {Physics-Attributed Microenvironment Hypotheses Prevent Force-Field Overfitting in Natural-Language-Guided Multi-Point Protein Stability Editing},
+  title   = {VeriThermo: a neuro-symbolic framework for natural-language-guided multi-point protein thermostability engineering},
   author  = {VeriThermo Authors},
   journal = {Briefings in Bioinformatics (Under Review)},
   year    = {2026},
