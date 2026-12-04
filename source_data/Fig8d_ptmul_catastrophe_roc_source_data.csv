@@ -1,0 +1,7 @@
+Scorer,Catastrophe_AUROC,Stabilizing_AUROC,Spearman_Rho
+"Tri-Paradigm (no-cof., 0.818)",0.8175,0.8785,0.6927
+"Tri-Paradigm (all, 0.791)",0.7909,0.8193,0.6116
+ThermoMPNN v2 (0.781),0.7809,0.8273,0.6188
+ProteinMPNN (0.780),0.7798,0.7719,0.5159
+EvoEF2 (0.711),0.7114,0.7129,0.4264
+Legacy H (0.465),0.4649,0.4913,-0.0006

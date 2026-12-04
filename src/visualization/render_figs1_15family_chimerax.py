@@ -1,4 +1,3 @@
-import os
 """Batch-align and render all 15 unseen protein families (ESMFold-WT vs. TEH 2.0 Mode B) in UCSF ChimeraX 1.12
 for Supplementary Fig. S1 (`FigS1_ESMFold_15Family_Gallery`).
 
@@ -11,6 +10,8 @@ Sharpness & anti-Z-fighting upgrade (v2 — matching Fig. 6d editorial crispness
 - Renders every tile at full native 1600x1360 supersample-4 with ZERO post-render downscaling.
 """
 from __future__ import annotations
+
+import os
 
 import json
 import subprocess
@@ -26,7 +27,7 @@ VAL_JSON = ESMFOLD_DIR / "esmfold_structure_validation.json"
 CAND_JSON = ESMFOLD_DIR / "candidates_metadata.json"
 
 OUT_DIR = ROOT / "论文材料" / "figures_v3" / "07_raw_assets" / "chimerax_gallery_15"
-ASCII_TMP = Path(r"C:\Users\26518\AppData\Local\Temp\chimerax_gallery_15_v2")
+ASCII_TMP = Path(r"")
 CHIMERAX_BIN = Path(r"C:\Program Files\ChimeraX 1.12\bin\ChimeraX-console.exe")
 
 FOLD_SHORT = {

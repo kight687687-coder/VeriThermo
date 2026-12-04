@@ -1,4 +1,3 @@
-import os
 """Render three ultra-crisp native-resolution UCSF ChimeraX 1.12 views for Fig. 7 (1RTB_A RNase A lock-3-fix-1 repair).
 
 Sharpness & contrast upgrade (v3 — matching Fig. 6d editorial crispness):
@@ -8,6 +7,8 @@ Sharpness & contrast upgrade (v3 — matching Fig. 6d editorial crispness):
 """
 from __future__ import annotations
 
+import os
+
 import subprocess
 from pathlib import Path
 import numpy as np
@@ -15,7 +16,7 @@ from PIL import Image
 
 ROOT = Path(os.environ.get("VERITHERMO_ROOT", Path(__file__).resolve().parents[2]))
 REPAIR_DIR = ROOT / "论文材料" / "figures_v3" / "07_raw_assets" / "chimerax_repair"
-ASCII_TMP = Path(r"C:\Users\26518\AppData\Local\Temp\chimerax_fig7_1rtb_v3")
+ASCII_TMP = Path(r"")
 CHIMERAX_BIN = Path(r"C:\Program Files\ChimeraX 1.12\bin\ChimeraX-console.exe")
 
 PRE_PDB = REPAIR_DIR / "1RTB_A_pre_repair.pdb"

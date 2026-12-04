@@ -1,0 +1,20 @@
+section,name,val_1,val_2,val_3
+2x2_slope,LoRA-SFT only,33.33,23.75,-9.58
+2x2_slope,LoRA-SFT + DPO,36.67,61.25,24.58
+2x2_slope,Hybrid + Guard,38.33,58.75,20.42
+2x2_slope,Prog. VeriThermo,44.58,65.42,20.84
+family_gain,1SNC_A,12.306,2.861,-9.445
+family_gain,2ABD_A,12.221,6.322,-5.899
+family_gain,1CEY_A,10.14,4.262,-5.878
+family_gain,4LYZ_A,10.109,-8.074,-18.183
+family_gain,1CA2_A,6.358,0.118,-6.24
+family_gain,1XNB_A,5.377,-24.426,-29.803
+family_gain,1RTB_A,4.723,-61.947,-66.67
+family_gain,2AFG_A,4.476,2.92,-1.556
+family_gain,1FKB_A,4.339,0.181,-4.158
+family_gain,1BVC_A,3.492,-3.442,-6.934
+family_gain,1TEN_A,2.199,1.751,-0.448
+family_gain,2IFB_A,1.514,6.143,4.629
+family_gain,1PIN_A,1.267,1.903,0.636
+family_gain,1UBQ_A,0.502,3.706,3.204
+family_gain,1BTL_A,-0.63,-3.612,-2.982

@@ -1,0 +1,1766 @@
+[
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -47.08241059577392,
+    "best_at_16": -35.47951727766771,
+    "best_at_24": -35.47951727766771,
+    "best_muts": [
+      "V49I",
+      "S166R",
+      "T169W",
+      "V223L"
+    ],
+    "best_metrics": {
+      "reward": -35.47951727766771,
+      "evoef2_stab": -20.90000000000009,
+      "mpnn_llr": 1.8551953732967377,
+      "hydro_surf": 0.06967818511174854,
+      "vdw_clash": 30.94999999999999,
+      "min_ca_dist": 8.560817408306546
+    },
+    "tmpnn_d_epi_stab": 3.0149
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": -40.10718244254055,
+    "best_at_16": 11.713753647158214,
+    "best_at_24": 11.713753647158214,
+    "best_muts": [
+      "T37K",
+      "S48N",
+      "S220R",
+      "V223I"
+    ],
+    "best_metrics": {
+      "reward": 11.713753647158214,
+      "evoef2_stab": 11.7199999999998,
+      "mpnn_llr": 1.115806221961975,
+      "hydro_surf": 0.004164235227723847,
+      "vdw_clash": 1.8200000000000216,
+      "min_ca_dist": 5.420331028337386
+    },
+    "tmpnn_d_epi_stab": 1.3389
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -25.460000000000008,
+    "best_at_16": -22.345000000000013,
+    "best_at_24": 12.274999999999991,
+    "best_muts": [
+      "S48E",
+      "L100T",
+      "S166K",
+      "V223L"
+    ],
+    "best_metrics": {
+      "reward": 12.274999999999991,
+      "evoef2_stab": 13.5,
+      "mpnn_llr": 2.75436332821846,
+      "hydro_surf": 0.0,
+      "vdw_clash": 4.450000000000017,
+      "min_ca_dist": 9.497612690018526
+    },
+    "tmpnn_d_epi_stab": 2.143
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": -2.735502015079584,
+    "best_at_16": 4.609839309535717,
+    "best_at_24": 8.155482722332367,
+    "best_muts": [
+      "V49I",
+      "T55K",
+      "L100N",
+      "L224D"
+    ],
+    "best_metrics": {
+      "reward": 8.155482722332367,
+      "evoef2_stab": 8.259999999999991,
+      "mpnn_llr": 2.1895507872104645,
+      "hydro_surf": 0.06967818511174854,
+      "vdw_clash": 0.8700000000000045,
+      "min_ca_dist": 9.429927295125228
+    },
+    "tmpnn_d_epi_stab": 0.5143
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 10.729223427431887,
+    "best_at_16": 10.729223427431887,
+    "best_at_24": 10.784839309535814,
+    "best_muts": [
+      "L100S",
+      "V109I",
+      "S166K",
+      "V223M"
+    ],
+    "best_metrics": {
+      "reward": 10.784839309535814,
+      "evoef2_stab": 10.839999999999918,
+      "mpnn_llr": 1.5937272906303406,
+      "hydro_surf": 0.03677379364273602,
+      "vdw_clash": 0.4900000000000091,
+      "min_ca_dist": 9.497612690018526
+    },
+    "tmpnn_d_epi_stab": 2.0866
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 7.228305717124047,
+    "best_at_16": 11.46758940422622,
+    "best_at_24": 11.46758940422622,
+    "best_muts": [
+      "S48E",
+      "T55Q",
+      "L100N",
+      "K154N"
+    ],
+    "best_metrics": {
+      "reward": 11.46758940422622,
+      "evoef2_stab": 11.569999999999936,
+      "mpnn_llr": 2.8021550476551056,
+      "hydro_surf": 0.06827373051581072,
+      "vdw_clash": -0.1699999999999875,
+      "min_ca_dist": 18.00762160757563
+    },
+    "tmpnn_d_epi_stab": 1.4793
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -47.08241059577392,
+    "best_at_16": -44.86644840616877,
+    "best_at_24": -40.13741059577376,
+    "best_muts": [
+      "K154N",
+      "V160I",
+      "T169W",
+      "V223L"
+    ],
+    "best_metrics": {
+      "reward": -40.13741059577376,
+      "evoef2_stab": -24.970000000000027,
+      "mpnn_llr": 2.984948843717575,
+      "hydro_surf": 0.06827373051581072,
+      "vdw_clash": 32.130000000000024,
+      "min_ca_dist": 10.602880531530264
+    },
+    "tmpnn_d_epi_stab": 3.1665
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": 4.4196992805888335,
+    "best_at_16": 10.094999999999885,
+    "best_at_24": 10.189999999999827,
+    "best_muts": [
+      "H36N",
+      "S48E",
+      "V49L",
+      "L224D"
+    ],
+    "best_metrics": {
+      "reward": 10.189999999999827,
+      "evoef2_stab": 10.189999999999827,
+      "mpnn_llr": 2.166556566953659,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.700000000000017,
+      "min_ca_dist": 3.8116309634983745
+    },
+    "tmpnn_d_epi_stab": -0.0825
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -22.02000000000008,
+    "best_at_16": 11.483753647158423,
+    "best_at_24": 11.483753647158423,
+    "best_muts": [
+      "H10D",
+      "L100N",
+      "S166K",
+      "V223I"
+    ],
+    "best_metrics": {
+      "reward": 11.483753647158423,
+      "evoef2_stab": 11.490000000000009,
+      "mpnn_llr": 1.759231150150299,
+      "hydro_surf": 0.004164235227723847,
+      "vdw_clash": -0.2599999999999909,
+      "min_ca_dist": 9.497612690018526
+    },
+    "tmpnn_d_epi_stab": 1.8127
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 0.21384976096269592,
+    "best_at_16": 4.329999999999828,
+    "best_at_24": 7.4099999999998545,
+    "best_muts": [
+      "H10D",
+      "T37K",
+      "T55Q",
+      "I167V"
+    ],
+    "best_metrics": {
+      "reward": 7.4099999999998545,
+      "evoef2_stab": 7.4099999999998545,
+      "mpnn_llr": 1.5993399024009705,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.7599999999999909,
+      "min_ca_dist": 19.881796783037853
+    },
+    "tmpnn_d_epi_stab": 0.4282
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": -7.240160690464277,
+    "best_at_16": -6.13283819633184,
+    "best_at_24": -4.665160690464203,
+    "best_muts": [
+      "H36R",
+      "T55K",
+      "V109I",
+      "F231R"
+    ],
+    "best_metrics": {
+      "reward": -4.665160690464203,
+      "evoef2_stab": -4.150000000000091,
+      "mpnn_llr": 1.2603594064712524,
+      "hydro_surf": 0.03677379364273602,
+      "vdw_clash": 2.920000000000016,
+      "min_ca_dist": 10.475120770330982
+    },
+    "tmpnn_d_epi_stab": 0.5318
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 7.269999999999953,
+    "best_at_16": 9.133072126558579,
+    "best_at_24": 11.747589404226193,
+    "best_muts": [
+      "S48E",
+      "L100T",
+      "K154N",
+      "A248P"
+    ],
+    "best_metrics": {
+      "reward": 11.747589404226193,
+      "evoef2_stab": 11.849999999999909,
+      "mpnn_llr": 3.1412300169467926,
+      "hydro_surf": 0.06827373051581072,
+      "vdw_clash": 1.2800000000000296,
+      "min_ca_dist": 17.959182213939588
+    },
+    "tmpnn_d_epi_stab": 1.4983
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -47.08241059577392,
+    "best_at_16": -47.08241059577392,
+    "best_at_24": -6.727410595773886,
+    "best_muts": [
+      "K154N",
+      "S166R",
+      "V218I",
+      "V223L"
+    ],
+    "best_metrics": {
+      "reward": -6.727410595773886,
+      "evoef2_stab": -3.060000000000173,
+      "mpnn_llr": 2.3202898800373077,
+      "hydro_surf": 0.06827373051581072,
+      "vdw_clash": 9.129999999999995,
+      "min_ca_dist": 4.978633783207015
+    },
+    "tmpnn_d_epi_stab": 1.247
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": 4.894699280589027,
+    "best_at_16": 5.70665331452728,
+    "best_at_24": 5.70665331452728,
+    "best_muts": [
+      "H36Q",
+      "L60V",
+      "L100T",
+      "K154N"
+    ],
+    "best_metrics": {
+      "reward": 5.70665331452728,
+      "evoef2_stab": 5.9099999999998545,
+      "mpnn_llr": 2.9889046251773834,
+      "hydro_surf": 0.13556445698171654,
+      "vdw_clash": -0.9999999999999716,
+      "min_ca_dist": 18.687515234555793
+    },
+    "tmpnn_d_epi_stab": 1.5854
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 6.09665331452738,
+    "best_at_16": 11.873753647158296,
+    "best_at_24": 15.25,
+    "best_muts": [
+      "T37K",
+      "S48E",
+      "V49L",
+      "L100D"
+    ],
+    "best_metrics": {
+      "reward": 15.25,
+      "evoef2_stab": 15.25,
+      "mpnn_llr": 2.202757626771927,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.3499999999999943,
+      "min_ca_dist": 3.8116309634983745
+    },
+    "tmpnn_d_epi_stab": 0.8987
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 5.772109876362563,
+    "best_at_16": 5.772109876362563,
+    "best_at_24": 7.740000000000009,
+    "best_muts": [
+      "A65T",
+      "G102S",
+      "S220K",
+      "V223M"
+    ],
+    "best_metrics": {
+      "reward": 7.740000000000009,
+      "evoef2_stab": 7.740000000000009,
+      "mpnn_llr": 1.3358014225959778,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.3100000000000023,
+      "min_ca_dist": 5.420331028337386
+    },
+    "tmpnn_d_epi_stab": 1.2746
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": -16.960000000000065,
+    "best_at_16": 8.079063910300977,
+    "best_at_24": 13.129999999999882,
+    "best_muts": [
+      "T37K",
+      "L100E",
+      "S166K",
+      "A248P"
+    ],
+    "best_metrics": {
+      "reward": 13.129999999999882,
+      "evoef2_stab": 13.129999999999882,
+      "mpnn_llr": 1.4814496636390686,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.259999999999991,
+      "min_ca_dist": 16.368609813437292
+    },
+    "tmpnn_d_epi_stab": 0.969
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 7.505482722332277,
+    "best_at_16": 7.505482722332277,
+    "best_at_24": 7.505482722332277,
+    "best_muts": [
+      "V49I",
+      "T55K",
+      "A248P",
+      "A258S"
+    ],
+    "best_metrics": {
+      "reward": 7.505482722332277,
+      "evoef2_stab": 7.6099999999999,
+      "mpnn_llr": 2.079585462808609,
+      "hydro_surf": 0.06967818511174854,
+      "vdw_clash": 1.460000000000008,
+      "min_ca_dist": 14.640322147739536
+    },
+    "tmpnn_d_epi_stab": 0.9473
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -84.85692787344138,
+    "best_at_16": -61.37129129222843,
+    "best_at_24": -50.646927873441435,
+    "best_muts": [
+      "V49I",
+      "H122F",
+      "V135L",
+      "K154N",
+      "S166R",
+      "V223L"
+    ],
+    "best_metrics": {
+      "reward": -50.646927873441435,
+      "evoef2_stab": -29.40000000000009,
+      "mpnn_llr": 2.4228582183519998,
+      "hydro_surf": 0.13795191562755926,
+      "vdw_clash": 44.08000000000001,
+      "min_ca_dist": 10.446411679129353
+    },
+    "tmpnn_d_epi_stab": 4.9524
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": 12.383072126558579,
+    "best_at_16": 12.383072126558579,
+    "best_at_24": 12.383072126558579,
+    "best_muts": [
+      "H10D",
+      "H36K",
+      "T37K",
+      "V49I",
+      "I91H",
+      "K154N"
+    ],
+    "best_metrics": {
+      "reward": 12.383072126558579,
+      "evoef2_stab": 12.589999999999918,
+      "mpnn_llr": 2.570916752020518,
+      "hydro_surf": 0.13795191562755926,
+      "vdw_clash": -4.210000000000008,
+      "min_ca_dist": 3.773582213770232
+    },
+    "tmpnn_d_epi_stab": 1.2233
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 16.25307212655847,
+    "best_at_16": 16.763072126558463,
+    "best_at_24": 18.433072126558535,
+    "best_muts": [
+      "S48E",
+      "V49I",
+      "T55Q",
+      "K154N",
+      "V223M",
+      "A248P"
+    ],
+    "best_metrics": {
+      "reward": 18.433072126558535,
+      "evoef2_stab": 18.639999999999873,
+      "mpnn_llr": 2.3741893768310547,
+      "hydro_surf": 0.13795191562755926,
+      "vdw_clash": 0.7700000000000102,
+      "min_ca_dist": 3.8116309634983745
+    },
+    "tmpnn_d_epi_stab": 1.5993
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 7.919999999999845,
+    "best_at_16": 7.919999999999845,
+    "best_at_24": 7.919999999999845,
+    "best_muts": [
+      "H10D",
+      "Q53K",
+      "Q92R",
+      "V223M",
+      "L224A",
+      "A248P"
+    ],
+    "best_metrics": {
+      "reward": 7.919999999999845,
+      "evoef2_stab": 7.919999999999845,
+      "mpnn_llr": 1.7388198773066204,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.4099999999999966,
+      "min_ca_dist": 3.800484127368419
+    },
+    "tmpnn_d_epi_stab": 1.1009
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": -0.5403413246154795,
+    "best_at_16": 11.105482722332185,
+    "best_at_24": 12.680482722332345,
+    "best_muts": [
+      "V49I",
+      "A65T",
+      "L100D",
+      "V160I",
+      "S220E",
+      "V223M"
+    ],
+    "best_metrics": {
+      "reward": 12.680482722332345,
+      "evoef2_stab": 13.279999999999973,
+      "mpnn_llr": 1.5813893874486287,
+      "hydro_surf": 0.06967818511174854,
+      "vdw_clash": 2.990000000000009,
+      "min_ca_dist": 5.420331028337386
+    },
+    "tmpnn_d_epi_stab": 2.47
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 14.453072126558586,
+    "best_at_16": 14.453072126558586,
+    "best_at_24": 14.699999999999818,
+    "best_muts": [
+      "F20Y",
+      "H36K",
+      "S48E",
+      "T55Q",
+      "L100T",
+      "V223M"
+    ],
+    "best_metrics": {
+      "reward": 14.699999999999818,
+      "evoef2_stab": 14.699999999999818,
+      "mpnn_llr": 2.1500344773133597,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.5500000000000114,
+      "min_ca_dist": 9.497612690018526
+    },
+    "tmpnn_d_epi_stab": 1.3252
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -84.85692787344138,
+    "best_at_16": -51.22866864071531,
+    "best_at_24": -41.76951727766773,
+    "best_muts": [
+      "V49I",
+      "H122F",
+      "V160I",
+      "S166R",
+      "S220W",
+      "V223L"
+    ],
+    "best_metrics": {
+      "reward": -41.76951727766773,
+      "evoef2_stab": -22.65000000000009,
+      "mpnn_llr": 1.3278697331746419,
+      "hydro_surf": 0.06967818511174854,
+      "vdw_clash": 40.03000000000003,
+      "min_ca_dist": 5.420331028337386
+    },
+    "tmpnn_d_epi_stab": 4.6084
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": -42.24241059577385,
+    "best_at_16": -13.988567812845412,
+    "best_at_24": 6.007589404226141,
+    "best_muts": [
+      "Q53K",
+      "T55E",
+      "K154N",
+      "V160I",
+      "S166R",
+      "V223L"
+    ],
+    "best_metrics": {
+      "reward": 6.007589404226141,
+      "evoef2_stab": 7.399999999999864,
+      "mpnn_llr": 1.9022302627563477,
+      "hydro_surf": 0.06827373051581072,
+      "vdw_clash": 4.5800000000000125,
+      "min_ca_dist": 6.452817277859513
+    },
+    "tmpnn_d_epi_stab": 2.9634
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 6.631343051384707,
+    "best_at_16": 13.926343051384539,
+    "best_at_24": 19.51375364715834,
+    "best_muts": [
+      "T37K",
+      "S48E",
+      "L100D",
+      "V160I",
+      "V223I",
+      "A248P"
+    ],
+    "best_metrics": {
+      "reward": 19.51375364715834,
+      "evoef2_stab": 20.319999999999936,
+      "mpnn_llr": 1.780237356821696,
+      "hydro_surf": 0.004164235227723847,
+      "vdw_clash": 3.6000000000000227,
+      "min_ca_dist": 9.497612690018526
+    },
+    "tmpnn_d_epi_stab": 1.8974
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 12.459999999999809,
+    "best_at_16": 12.8599999999999,
+    "best_at_24": 12.8599999999999,
+    "best_muts": [
+      "S48N",
+      "T55K",
+      "I91K",
+      "L100N",
+      "G132E",
+      "S220K"
+    ],
+    "best_metrics": {
+      "reward": 12.8599999999999,
+      "evoef2_stab": 12.8599999999999,
+      "mpnn_llr": 1.7535605231920879,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.0700000000000216,
+      "min_ca_dist": 9.912728248752666
+    },
+    "tmpnn_d_epi_stab": 0.805
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": -23.89978541481238,
+    "best_at_16": -23.89978541481238,
+    "best_at_24": 10.07095124725319,
+    "best_muts": [
+      "T55K",
+      "L60I",
+      "L100T",
+      "G132E",
+      "K154N",
+      "S220R"
+    ],
+    "best_metrics": {
+      "reward": 10.07095124725319,
+      "evoef2_stab": 10.349999999999909,
+      "mpnn_llr": 2.2393705248832703,
+      "hydro_surf": 0.18603250183114586,
+      "vdw_clash": 0.20000000000001705,
+      "min_ca_dist": 10.23939832351992
+    },
+    "tmpnn_d_epi_stab": 1.6654
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 18.139999999999873,
+    "best_at_16": 18.139999999999873,
+    "best_at_24": 18.139999999999873,
+    "best_muts": [
+      "H36K",
+      "S48E",
+      "L100N",
+      "V160I",
+      "S166K",
+      "V223M"
+    ],
+    "best_metrics": {
+      "reward": 18.139999999999873,
+      "evoef2_stab": 18.139999999999873,
+      "mpnn_llr": 2.0363497734069824,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.9399999999999977,
+      "min_ca_dist": 9.497612690018526
+    },
+    "tmpnn_d_epi_stab": 2.712
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -84.85692787344138,
+    "best_at_16": -66.61292897539778,
+    "best_at_24": -47.861258044941586,
+    "best_muts": [
+      "V49I",
+      "H122F",
+      "T125I",
+      "S166R",
+      "S220W",
+      "V223L"
+    ],
+    "best_metrics": {
+      "reward": -47.861258044941586,
+      "evoef2_stab": -26.75999999999999,
+      "mpnn_llr": 0.8895854353904724,
+      "hydro_surf": 1.187505363294392,
+      "vdw_clash": 40.640000000000015,
+      "min_ca_dist": 5.420331028337386
+    },
+    "tmpnn_d_epi_stab": 4.4651
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": 8.623072126558588,
+    "best_at_16": 8.670482722332354,
+    "best_at_24": 9.469999999999985,
+    "best_muts": [
+      "S48E",
+      "V49L",
+      "Q53N",
+      "L100S",
+      "A153P",
+      "V223L"
+    ],
+    "best_metrics": {
+      "reward": 9.469999999999985,
+      "evoef2_stab": 12.0,
+      "mpnn_llr": 2.3608264327049255,
+      "hydro_surf": 0.0,
+      "vdw_clash": 7.060000000000031,
+      "min_ca_dist": 3.8116309634983745
+    },
+    "tmpnn_d_epi_stab": 1.0468
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 10.443072126558524,
+    "best_at_16": 16.55454663263351,
+    "best_at_24": 18.08906391030097,
+    "best_muts": [
+      "H36K",
+      "T37K",
+      "S48D",
+      "T55Q",
+      "L60V",
+      "V223M"
+    ],
+    "best_metrics": {
+      "reward": 18.08906391030097,
+      "evoef2_stab": 18.189999999999827,
+      "mpnn_llr": 2.0240389307339988,
+      "hydro_surf": 0.06729072646590584,
+      "vdw_clash": 0.37999999999999545,
+      "min_ca_dist": 3.773582213770232
+    },
+    "tmpnn_d_epi_stab": 1.2028
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 14.954999999999828,
+    "best_at_16": 14.954999999999828,
+    "best_at_24": 14.954999999999828,
+    "best_muts": [
+      "H4E",
+      "H36R",
+      "T37K",
+      "S48E",
+      "L100N",
+      "S220K"
+    ],
+    "best_metrics": {
+      "reward": 14.954999999999828,
+      "evoef2_stab": 15.679999999999836,
+      "mpnn_llr": 1.6803195277849834,
+      "hydro_surf": 0.0,
+      "vdw_clash": 3.450000000000017,
+      "min_ca_dist": 3.773582213770232
+    },
+    "tmpnn_d_epi_stab": 1.1408
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 8.0,
+    "best_at_16": 9.809999999999945,
+    "best_at_24": 10.095482722332195,
+    "best_muts": [
+      "H36R",
+      "V49I",
+      "T55K",
+      "L100D",
+      "S152E",
+      "A248P"
+    ],
+    "best_metrics": {
+      "reward": 10.095482722332195,
+      "evoef2_stab": 10.199999999999818,
+      "mpnn_llr": 1.7580312689145405,
+      "hydro_surf": 0.06967818511174854,
+      "vdw_clash": 0.36000000000001364,
+      "min_ca_dist": 14.640322147739536
+    },
+    "tmpnn_d_epi_stab": 1.3713
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 8.482589404226193,
+    "best_at_16": 9.35758940422608,
+    "best_at_24": 11.994999999999905,
+    "best_muts": [
+      "S48E",
+      "T55K",
+      "L100T",
+      "P195Q",
+      "V223L",
+      "A248P"
+    ],
+    "best_metrics": {
+      "reward": 11.994999999999905,
+      "evoef2_stab": 14.099999999999909,
+      "mpnn_llr": 2.4269654552141824,
+      "hydro_surf": 0.0,
+      "vdw_clash": 6.210000000000008,
+      "min_ca_dist": 9.497612690018526
+    },
+    "tmpnn_d_epi_stab": 1.2107
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -85.5593417242749,
+    "best_at_16": -82.46692787344148,
+    "best_at_24": -57.931927873441474,
+    "best_muts": [
+      "V49I",
+      "H122F",
+      "V135L",
+      "K154N",
+      "S166R",
+      "V218I",
+      "S220W",
+      "V223L"
+    ],
+    "best_metrics": {
+      "reward": -57.931927873441474,
+      "evoef2_stab": -33.36000000000013,
+      "mpnn_llr": 1.6921699047088623,
+      "hydro_surf": 0.13795191562755926,
+      "vdw_clash": 50.73000000000002,
+      "min_ca_dist": 4.978633783207015
+    },
+    "tmpnn_d_epi_stab": 3.8211
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": -42.902410595773915,
+    "best_at_16": 13.569999999999936,
+    "best_at_24": 13.569999999999936,
+    "best_muts": [
+      "H10D",
+      "H36E",
+      "V49L",
+      "T55Q",
+      "L60T",
+      "L100T",
+      "G132E",
+      "L224E"
+    ],
+    "best_metrics": {
+      "reward": 13.569999999999936,
+      "evoef2_stab": 13.569999999999936,
+      "mpnn_llr": 2.2348032146692276,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.3799999999999955,
+      "min_ca_dist": 9.429927295125228
+    },
+    "tmpnn_d_epi_stab": 0.269
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 6.3080721265586615,
+    "best_at_16": 14.990482722332306,
+    "best_at_24": 16.100482722332277,
+    "best_muts": [
+      "H10D",
+      "S48E",
+      "V49I",
+      "L100S",
+      "V135L",
+      "S166K",
+      "L224A",
+      "A248P"
+    ],
+    "best_metrics": {
+      "reward": 16.100482722332277,
+      "evoef2_stab": 18.1099999999999,
+      "mpnn_llr": 2.0481156706809998,
+      "hydro_surf": 0.06967818511174854,
+      "vdw_clash": 5.810000000000002,
+      "min_ca_dist": 3.8116309634983745
+    },
+    "tmpnn_d_epi_stab": 1.8452
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 7.317589404226129,
+    "best_at_16": 13.62922342743192,
+    "best_at_24": 17.8149999999998,
+    "best_muts": [
+      "H4E",
+      "S48E",
+      "T55E",
+      "L100S",
+      "S166R",
+      "T169N",
+      "V223L",
+      "L224A"
+    ],
+    "best_metrics": {
+      "reward": 17.8149999999998,
+      "evoef2_stab": 18.20999999999981,
+      "mpnn_llr": 1.9851998090744019,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.7900000000000205,
+      "min_ca_dist": 3.800484127368419
+    },
+    "tmpnn_d_epi_stab": 1.963
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": -2.6433466854726153,
+    "best_at_16": -2.5209360896990596,
+    "best_at_24": 1.8879136712638287,
+    "best_muts": [
+      "H4D",
+      "H36K",
+      "T37K",
+      "L60V",
+      "A65G",
+      "S220E",
+      "V223L",
+      "N232T"
+    ],
+    "best_metrics": {
+      "reward": 1.8879136712638287,
+      "evoef2_stab": 4.259999999999991,
+      "mpnn_llr": 2.128144010901451,
+      "hydro_surf": 0.16805755249077178,
+      "vdw_clash": 6.240000000000009,
+      "min_ca_dist": 3.773582213770232
+    },
+    "tmpnn_d_epi_stab": 1.5191
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 15.28665331452742,
+    "best_at_16": 15.28665331452742,
+    "best_at_24": 15.28665331452742,
+    "best_muts": [
+      "H36K",
+      "V49L",
+      "L60V",
+      "L100T",
+      "K154N",
+      "S166K",
+      "S220K",
+      "A248P"
+    ],
+    "best_metrics": {
+      "reward": 15.28665331452742,
+      "evoef2_stab": 16.49000000000001,
+      "mpnn_llr": 2.6786121875047684,
+      "hydro_surf": 0.13556445698171654,
+      "vdw_clash": 4.000000000000028,
+      "min_ca_dist": 9.376388224050297
+    },
+    "tmpnn_d_epi_stab": 2.5341
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -85.5593417242749,
+    "best_at_16": -69.67244625306554,
+    "best_at_24": -69.67244625306554,
+    "best_muts": [
+      "V49I",
+      "Q92F",
+      "H122F",
+      "K154N",
+      "S166R",
+      "V218I",
+      "S220W",
+      "V223L"
+    ],
+    "best_metrics": {
+      "reward": -69.67244625306554,
+      "evoef2_stab": -40.320000000000164,
+      "mpnn_llr": 1.68758624792099,
+      "hydro_surf": 1.048297502043581,
+      "vdw_clash": 57.56000000000003,
+      "min_ca_dist": 4.978633783207015
+    },
+    "tmpnn_d_epi_stab": 4.4716
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": 11.784405430353347,
+    "best_at_16": 11.784405430353347,
+    "best_at_24": 20.254063910301074,
+    "best_muts": [
+      "S48E",
+      "T55Q",
+      "L60V",
+      "L100G",
+      "S166K",
+      "S220K",
+      "V223L",
+      "L240P"
+    ],
+    "best_metrics": {
+      "reward": 20.254063910301074,
+      "evoef2_stab": 21.069999999999936,
+      "mpnn_llr": 1.7534912675619125,
+      "hydro_surf": 0.06729072646590584,
+      "vdw_clash": 3.430000000000007,
+      "min_ca_dist": 5.420331028337386
+    },
+    "tmpnn_d_epi_stab": 1.7983
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 9.711074483549304,
+    "best_at_16": 10.762320836390934,
+    "best_at_24": 16.70665331452728,
+    "best_muts": [
+      "H10E",
+      "L60V",
+      "L100D",
+      "K154N",
+      "S166K",
+      "V223M",
+      "A248P",
+      "A258S"
+    ],
+    "best_metrics": {
+      "reward": 16.70665331452728,
+      "evoef2_stab": 16.909999999999854,
+      "mpnn_llr": 2.3981694132089615,
+      "hydro_surf": 0.13556445698171654,
+      "vdw_clash": -0.23999999999998067,
+      "min_ca_dist": 9.376388224050297
+    },
+    "tmpnn_d_epi_stab": 2.4977
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 3.1475894042261556,
+    "best_at_16": 7.177589404226271,
+    "best_at_24": 11.065214585187636,
+    "best_muts": [
+      "H10E",
+      "S48N",
+      "Y51L",
+      "I91K",
+      "G132E",
+      "S166K",
+      "V223L",
+      "L224D"
+    ],
+    "best_metrics": {
+      "reward": 11.065214585187636,
+      "evoef2_stab": 11.159999999999854,
+      "mpnn_llr": 2.2555075138807297,
+      "hydro_surf": 0.06319027654147857,
+      "vdw_clash": 0.8300000000000125,
+      "min_ca_dist": 3.800484127368419
+    },
+    "tmpnn_d_epi_stab": 1.3907
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": -13.525000000000048,
+    "best_at_16": -12.930776572568124,
+    "best_at_24": 10.446812831658105,
+    "best_muts": [
+      "H10E",
+      "S48D",
+      "L100T",
+      "V135I",
+      "S152E",
+      "K154Q",
+      "S166Q",
+      "L224A"
+    ],
+    "best_metrics": {
+      "reward": 10.446812831658105,
+      "evoef2_stab": 10.61999999999989,
+      "mpnn_llr": 1.7821739166975021,
+      "hydro_surf": 0.11545811222785635,
+      "vdw_clash": -0.44999999999998863,
+      "min_ca_dist": 6.580906634561314
+    },
+    "tmpnn_d_epi_stab": 1.3612
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 19.002589404226274,
+    "best_at_16": 19.002589404226274,
+    "best_at_24": 19.002589404226274,
+    "best_muts": [
+      "H10E",
+      "T37K",
+      "S48E",
+      "L100T",
+      "G132E",
+      "K154N",
+      "S166Q",
+      "V223L"
+    ],
+    "best_metrics": {
+      "reward": 19.002589404226274,
+      "evoef2_stab": 20.5,
+      "mpnn_llr": 2.5518147945404053,
+      "hydro_surf": 0.06827373051581072,
+      "vdw_clash": 4.7900000000000205,
+      "min_ca_dist": 9.497612690018526
+    },
+    "tmpnn_d_epi_stab": 2.7674
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -85.5593417242749,
+    "best_at_16": -59.96608249154888,
+    "best_at_24": -59.96608249154888,
+    "best_muts": [
+      "H122F",
+      "T125I",
+      "K154N",
+      "S166R",
+      "V218I",
+      "S220W",
+      "V223L",
+      "K257W"
+    ],
+    "best_metrics": {
+      "reward": -59.96608249154888,
+      "evoef2_stab": -34.56000000000017,
+      "mpnn_llr": 1.0213496834039688,
+      "hydro_surf": 1.9707216610324718,
+      "vdw_clash": 46.900000000000006,
+      "min_ca_dist": 4.978633783207015
+    },
+    "tmpnn_d_epi_stab": 3.7531
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": -29.932410595773842,
+    "best_at_16": 5.737589404226202,
+    "best_at_24": 5.737589404226202,
+    "best_muts": [
+      "T55Q",
+      "A65S",
+      "L100T",
+      "G102D",
+      "K154N",
+      "S166K",
+      "V223L",
+      "F231R"
+    ],
+    "best_metrics": {
+      "reward": 5.737589404226202,
+      "evoef2_stab": 7.579999999999927,
+      "mpnn_llr": 2.3818967640399933,
+      "hydro_surf": 0.06827373051581072,
+      "vdw_clash": 5.480000000000018,
+      "min_ca_dist": 5.363073435818203
+    },
+    "tmpnn_d_epi_stab": 2.6468
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -11.895000000000124,
+    "best_at_16": 16.069999999999936,
+    "best_at_24": 20.709999999999923,
+    "best_muts": [
+      "S48D",
+      "T55Q",
+      "L100D",
+      "V160I",
+      "S166K",
+      "L224E",
+      "A248P",
+      "A258S"
+    ],
+    "best_metrics": {
+      "reward": 20.709999999999923,
+      "evoef2_stab": 20.829999999999927,
+      "mpnn_llr": 1.9871789664030075,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.240000000000009,
+      "min_ca_dist": 9.429927295125228
+    },
+    "tmpnn_d_epi_stab": 1.6327
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 5.872428713762153,
+    "best_at_16": 5.872428713762153,
+    "best_at_24": 7.982109876362642,
+    "best_muts": [
+      "L100N",
+      "S166K",
+      "V218I",
+      "V223L",
+      "L224A",
+      "G233A",
+      "M241L",
+      "A248P"
+    ],
+    "best_metrics": {
+      "reward": 7.982109876362642,
+      "evoef2_stab": 8.599999999999909,
+      "mpnn_llr": 2.4245608299970627,
+      "hydro_surf": 0.2785934157581759,
+      "vdw_clash": 2.4000000000000057,
+      "min_ca_dist": 3.800484127368419
+    },
+    "tmpnn_d_epi_stab": 1.7639
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 2.672803989413957,
+    "best_at_16": 7.977589404226226,
+    "best_at_24": 7.977589404226226,
+    "best_muts": [
+      "H10D",
+      "S48N",
+      "T55Q",
+      "L100D",
+      "K154N",
+      "T169N",
+      "W192Y",
+      "S220E"
+    ],
+    "best_metrics": {
+      "reward": 7.977589404226226,
+      "evoef2_stab": 8.559999999999945,
+      "mpnn_llr": 2.3320674002170563,
+      "hydro_surf": 0.06827373051581072,
+      "vdw_clash": 2.960000000000008,
+      "min_ca_dist": 10.23939832351992
+    },
+    "tmpnn_d_epi_stab": 1.1702
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 14.686653314527298,
+    "best_at_16": 14.686653314527298,
+    "best_at_24": 14.686653314527298,
+    "best_muts": [
+      "H36K",
+      "S48E",
+      "T55Q",
+      "L60V",
+      "K154N",
+      "S166K",
+      "P195K",
+      "S220E"
+    ],
+    "best_metrics": {
+      "reward": 14.686653314527298,
+      "evoef2_stab": 14.889999999999873,
+      "mpnn_llr": 2.1433203369379044,
+      "hydro_surf": 0.13556445698171654,
+      "vdw_clash": -2.799999999999983,
+      "min_ca_dist": 9.376388224050297
+    },
+    "tmpnn_d_epi_stab": 1.4659
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 9.43548272233234,
+    "best_at_16": 12.214999999999904,
+    "best_at_24": 12.214999999999904,
+    "best_muts": [
+      "S48E",
+      "L100T",
+      "V223M",
+      "A258S"
+    ],
+    "best_metrics": {
+      "reward": 12.214999999999904,
+      "evoef2_stab": 12.349999999999909,
+      "mpnn_llr": 2.363451272249222,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.2700000000000102,
+      "min_ca_dist": 9.497612690018526
+    },
+    "tmpnn_d_epi_stab": 1.7219
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 7.399999999999864,
+    "best_at_16": 8.279999999999973,
+    "best_at_24": 8.279999999999973,
+    "best_muts": [
+      "L100N",
+      "S166K",
+      "S220E",
+      "A258S"
+    ],
+    "best_metrics": {
+      "reward": 8.279999999999973,
+      "evoef2_stab": 8.279999999999973,
+      "mpnn_llr": 1.97427237033844,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.5999999999999943,
+      "min_ca_dist": 10.23939832351992
+    },
+    "tmpnn_d_epi_stab": 1.4961
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 11.434999999999903,
+    "best_at_16": 12.769999999999982,
+    "best_at_24": 13.009999999999977,
+    "best_muts": [
+      "S48E",
+      "L100N",
+      "V160I",
+      "V223M"
+    ],
+    "best_metrics": {
+      "reward": 13.009999999999977,
+      "evoef2_stab": 13.269999999999982,
+      "mpnn_llr": 1.9079434871673584,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.5200000000000102,
+      "min_ca_dist": 9.497612690018526
+    },
+    "tmpnn_d_epi_stab": 1.8728
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 15.969999999999814,
+    "best_at_16": 15.969999999999814,
+    "best_at_24": 15.969999999999814,
+    "best_muts": [
+      "H10E",
+      "F20Y",
+      "S48E",
+      "T55Q",
+      "L100T",
+      "S220K"
+    ],
+    "best_metrics": {
+      "reward": 15.969999999999814,
+      "evoef2_stab": 17.199999999999818,
+      "mpnn_llr": 1.9291210273901622,
+      "hydro_surf": 0.0,
+      "vdw_clash": 4.460000000000008,
+      "min_ca_dist": 10.23939832351992
+    },
+    "tmpnn_d_epi_stab": 0.8314
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 12.867589404226084,
+    "best_at_16": 15.21499999999979,
+    "best_at_24": 15.35906391030095,
+    "best_muts": [
+      "S48E",
+      "L60V",
+      "L100N",
+      "S220K",
+      "A248P",
+      "F260S"
+    ],
+    "best_metrics": {
+      "reward": 15.35906391030095,
+      "evoef2_stab": 15.459999999999809,
+      "mpnn_llr": 1.9202965299288433,
+      "hydro_surf": 0.06729072646590584,
+      "vdw_clash": 1.0100000000000193,
+      "min_ca_dist": 10.23939832351992
+    },
+    "tmpnn_d_epi_stab": 1.3762
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 6.929999999999808,
+    "best_at_16": 14.945233590565378,
+    "best_at_24": 16.45758940422623,
+    "best_muts": [
+      "H10D",
+      "H36Q",
+      "S48E",
+      "K154Q",
+      "S166K",
+      "V223M"
+    ],
+    "best_metrics": {
+      "reward": 16.45758940422623,
+      "evoef2_stab": 16.559999999999945,
+      "mpnn_llr": 1.6476584474245708,
+      "hydro_surf": 0.06827373051581072,
+      "vdw_clash": -1.5299999999999727,
+      "min_ca_dist": 10.602880531530264
+    },
+    "tmpnn_d_epi_stab": 1.9187
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 11.964999999999876,
+    "best_at_16": 11.964999999999876,
+    "best_at_24": 12.169999999999831,
+    "best_muts": [
+      "H10D",
+      "H36K",
+      "S48D",
+      "L100N",
+      "S220E",
+      "A248P",
+      "Q255E",
+      "A258S"
+    ],
+    "best_metrics": {
+      "reward": 12.169999999999831,
+      "evoef2_stab": 12.679999999999836,
+      "mpnn_llr": 2.2334935665130615,
+      "hydro_surf": 0.0,
+      "vdw_clash": 3.0200000000000102,
+      "min_ca_dist": 9.858551974290087
+    },
+    "tmpnn_d_epi_stab": 1.7081
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 14.157589404226275,
+    "best_at_16": 16.377589404226246,
+    "best_at_24": 25.75,
+    "best_muts": [
+      "H10E",
+      "T37K",
+      "S48E",
+      "L100N",
+      "S166K",
+      "V223M",
+      "A248P",
+      "A258S"
+    ],
+    "best_metrics": {
+      "reward": 25.75,
+      "evoef2_stab": 25.75,
+      "mpnn_llr": 2.0372989028692245,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.3100000000000307,
+      "min_ca_dist": 9.497612690018526
+    },
+    "tmpnn_d_epi_stab": 2.5501
+  },
+  {
+    "pdb": "1CA2_A",
+    "name": "Carbonic_Anhydrase_II",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 19.377589404226303,
+    "best_at_16": 21.563072126558588,
+    "best_at_24": 21.563072126558588,
+    "best_muts": [
+      "V49I",
+      "T55Q",
+      "L100T",
+      "K154N",
+      "V160I",
+      "S166K",
+      "V223M",
+      "A248P"
+    ],
+    "best_metrics": {
+      "reward": 21.563072126558588,
+      "evoef2_stab": 21.829999999999927,
+      "mpnn_llr": 2.3531420528888702,
+      "hydro_surf": 0.13795191562755926,
+      "vdw_clash": 2.1200000000000045,
+      "min_ca_dist": 9.497612690018526
+    },
+    "tmpnn_d_epi_stab": 3.6175
+  }
+]

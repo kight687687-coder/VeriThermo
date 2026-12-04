@@ -1,0 +1,314 @@
+[
+  {
+    "pdb": "4GCR_A",
+    "name": "GammaB_Crystallin",
+    "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 3.7019099138617415,
+    "best_at_16": 3.7019099138617415,
+    "best_at_24": 3.7019099138617415,
+    "best_muts": [
+      "C18V",
+      "S103Y",
+      "N125L",
+      "R147M"
+    ],
+    "best_metrics": {
+      "reward": 3.7019099138617415,
+      "evoef2_stab": 10.600000000000023,
+      "mpnn_llr": 1.988406240940094,
+      "hydro_surf": 3.098726724092197,
+      "vdw_clash": 6.499999999999972,
+      "min_ca_dist": 9.437529703887494
+    },
+    "tmpnn_d_epi_stab": 4.2542
+  },
+  {
+    "pdb": "4GCR_A",
+    "name": "GammaB_Crystallin",
+    "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 0.7088800092548984,
+    "best_at_16": 3.568880009254912,
+    "best_at_24": 6.378880009254857,
+    "best_muts": [
+      "C15H",
+      "S103Y",
+      "S138G",
+      "F173K"
+    ],
+    "best_metrics": {
+      "reward": 6.378880009254857,
+      "evoef2_stab": 6.659999999999968,
+      "mpnn_llr": 1.9361344277858734,
+      "hydro_surf": 0.1874133271634072,
+      "vdw_clash": 1.539999999999992,
+      "min_ca_dist": 18.339492359998964
+    },
+    "tmpnn_d_epi_stab": 1.4192
+  },
+  {
+    "pdb": "4GCR_A",
+    "name": "GammaB_Crystallin",
+    "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 9.409725154830177,
+    "best_at_16": 9.699725154830254,
+    "best_at_24": 9.699725154830254,
+    "best_muts": [
+      "C18V",
+      "S103W",
+      "M160A",
+      "F173P"
+    ],
+    "best_metrics": {
+      "reward": 9.699725154830254,
+      "evoef2_stab": 9.850000000000023,
+      "mpnn_llr": 2.478655457496643,
+      "hydro_surf": 0.10018323011317834,
+      "vdw_clash": 1.8899999999999864,
+      "min_ca_dist": 20.23183156401224
+    },
+    "tmpnn_d_epi_stab": 2.0034
+  },
+  {
+    "pdb": "4GCR_A",
+    "name": "GammaB_Crystallin",
+    "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 10.969725154830236,
+    "best_at_16": 10.969725154830236,
+    "best_at_24": 14.429725154830173,
+    "best_muts": [
+      "C18V",
+      "S103H",
+      "M136E",
+      "M160S"
+    ],
+    "best_metrics": {
+      "reward": 14.429725154830173,
+      "evoef2_stab": 14.68999999999994,
+      "mpnn_llr": 2.9206867814064026,
+      "hydro_surf": 0.10018323011317834,
+      "vdw_clash": 2.219999999999999,
+      "min_ca_dist": 13.696425237625194
+    },
+    "tmpnn_d_epi_stab": 1.1237
+  },
+  {
+    "pdb": "4GCR_A",
+    "name": "GammaB_Crystallin",
+    "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 3.7019099138617415,
+    "best_at_16": 3.7019099138617415,
+    "best_at_24": 3.7019099138617415,
+    "best_muts": [
+      "C18V",
+      "S103Y",
+      "N125L",
+      "R147M"
+    ],
+    "best_metrics": {
+      "reward": 3.7019099138617415,
+      "evoef2_stab": 10.600000000000023,
+      "mpnn_llr": 1.988406240940094,
+      "hydro_surf": 3.098726724092197,
+      "vdw_clash": 6.499999999999972,
+      "min_ca_dist": 9.437529703887494
+    },
+    "tmpnn_d_epi_stab": 4.2542
+  },
+  {
+    "pdb": "4GCR_A",
+    "name": "GammaB_Crystallin",
+    "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 10.129999999999995,
+    "best_at_16": 10.129999999999995,
+    "best_at_24": 10.129999999999995,
+    "best_muts": [
+      "S103W",
+      "N125E",
+      "S138H",
+      "M160T"
+    ],
+    "best_metrics": {
+      "reward": 10.129999999999995,
+      "evoef2_stab": 10.129999999999995,
+      "mpnn_llr": 2.1166484355926514,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.799999999999983,
+      "min_ca_dist": 10.416768819825622
+    },
+    "tmpnn_d_epi_stab": 1.5476
+  },
+  {
+    "pdb": "4GCR_A",
+    "name": "GammaB_Crystallin",
+    "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 1.1650000000000347,
+    "best_at_16": 1.7778104103568988,
+    "best_at_24": 1.8250587081158591,
+    "best_muts": [
+      "D8E",
+      "S103F",
+      "S138D",
+      "M160A"
+    ],
+    "best_metrics": {
+      "reward": 1.8250587081158591,
+      "evoef2_stab": 2.669999999999959,
+      "mpnn_llr": 1.6894967257976532,
+      "hydro_surf": 0.5632941945893999,
+      "vdw_clash": 1.6099999999999852,
+      "min_ca_dist": 19.2268440692021
+    },
+    "tmpnn_d_epi_stab": 1.5207
+  },
+  {
+    "pdb": "4GCR_A",
+    "name": "GammaB_Crystallin",
+    "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 12.389725154830266,
+    "best_at_16": 12.389725154830266,
+    "best_at_24": 12.389725154830266,
+    "best_muts": [
+      "C18V",
+      "S103Y",
+      "M136E",
+      "M160S"
+    ],
+    "best_metrics": {
+      "reward": 12.389725154830266,
+      "evoef2_stab": 13.970000000000027,
+      "mpnn_llr": 3.169519543647766,
+      "hydro_surf": 0.10018323011317834,
+      "vdw_clash": 4.859999999999985,
+      "min_ca_dist": 13.696425237625194
+    },
+    "tmpnn_d_epi_stab": 1.9941
+  },
+  {
+    "pdb": "4GCR_A",
+    "name": "GammaB_Crystallin",
+    "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 3.7019099138617415,
+    "best_at_16": 3.7019099138617415,
+    "best_at_24": 3.7019099138617415,
+    "best_muts": [
+      "C18V",
+      "S103Y",
+      "N125L",
+      "R147M"
+    ],
+    "best_metrics": {
+      "reward": 3.7019099138617415,
+      "evoef2_stab": 10.600000000000023,
+      "mpnn_llr": 1.988406240940094,
+      "hydro_surf": 3.098726724092197,
+      "vdw_clash": 6.499999999999972,
+      "min_ca_dist": 9.437529703887494
+    },
+    "tmpnn_d_epi_stab": 4.2542
+  },
+  {
+    "pdb": "4GCR_A",
+    "name": "GammaB_Crystallin",
+    "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 8.25,
+    "best_at_16": 8.25,
+    "best_at_24": 9.124999999999943,
+    "best_muts": [
+      "Q26E",
+      "Q83R",
+      "S103Y",
+      "N125E"
+    ],
+    "best_metrics": {
+      "reward": 9.124999999999943,
+      "evoef2_stab": 9.809999999999945,
+      "mpnn_llr": 1.7386229038238525,
+      "hydro_surf": 0.0,
+      "vdw_clash": 3.3700000000000045,
+      "min_ca_dist": 10.416768819825622
+    },
+    "tmpnn_d_epi_stab": 1.7873
+  },
+  {
+    "pdb": "4GCR_A",
+    "name": "GammaB_Crystallin",
+    "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": -14.28394134638489,
+    "best_at_16": -3.137617011212329,
+    "best_at_24": 1.722441696903541,
+    "best_muts": [
+      "S103F",
+      "M160S",
+      "L167I",
+      "F173P"
+    ],
+    "best_metrics": {
+      "reward": 1.722441696903541,
+      "evoef2_stab": 5.389999999999986,
+      "mpnn_llr": 2.4243317544460297,
+      "hydro_surf": 0.5717055353976381,
+      "vdw_clash": 7.619999999999976,
+      "min_ca_dist": 13.063158629599839
+    },
+    "tmpnn_d_epi_stab": 1.5982
+  },
+  {
+    "pdb": "4GCR_A",
+    "name": "GammaB_Crystallin",
+    "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 4.14472515483022,
+    "best_at_16": 9.559999999999945,
+    "best_at_24": 9.559999999999945,
+    "best_muts": [
+      "C15S",
+      "S103H",
+      "M160S",
+      "M171R"
+    ],
+    "best_metrics": {
+      "reward": 9.559999999999945,
+      "evoef2_stab": 9.559999999999945,
+      "mpnn_llr": 3.114353060722351,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.3199999999999932,
+      "min_ca_dist": 21.444109161824205
+    },
+    "tmpnn_d_epi_stab": 0.1999
+  }
+]

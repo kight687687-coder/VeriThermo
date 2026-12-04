@@ -1,0 +1,16 @@
+section,item,val_1,val_2,val_3
+energy_kcal_mol,vdW clash,131.04,3.09,
+energy_kcal_mol,vdW pack,-5.72,0.58,
+energy_kcal_mol,H-bond,-3.32,-4.23,
+energy_kcal_mol,Electro.,-0.14,1.04,
+energy_kcal_mol,Desolv.,-6.24,0.84,
+energy_kcal_mol,Rotamer,0.26,-1.0,
+energy_kcal_mol,Total ΔΔG,110.1,-8.14,
+shell_5A_credit,S123Y,71.03,5.83,65.2
+shell_5A_credit,A64K,1.76,1.76,0.0
+shell_5A_credit,D83T,0.62,0.62,0.0
+shell_5A_credit,Y76K,-0.03,-0.03,0.0
+action_option,A,Y76K,A102S,-176.09364067531013
+action_option,B,S123Y,M79F,7.207246858767467
+action_option,C,D83T,M79F,-182.5891124659224
+action_option,D,A64K,A64I,-178.70206439829747

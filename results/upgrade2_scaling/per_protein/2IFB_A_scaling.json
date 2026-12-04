@@ -1,0 +1,1766 @@
+[
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -43.9355044915616,
+    "best_at_16": -43.11408714315279,
+    "best_at_24": -7.389741987147655,
+    "best_muts": [
+      "V8I",
+      "K27F",
+      "S71V",
+      "A104V"
+    ],
+    "best_metrics": {
+      "reward": -7.389741987147655,
+      "evoef2_stab": 2.269999999999982,
+      "mpnn_llr": 1.7002160251140594,
+      "hydro_surf": 3.5598279914317574,
+      "vdw_clash": 10.64,
+      "min_ca_dist": 14.451929626660977
+    },
+    "tmpnn_d_epi_stab": 2.6747
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": -29.12463013160076,
+    "best_at_16": 0.9977611716125963,
+    "best_at_24": 4.5,
+    "best_muts": [
+      "A1K",
+      "D9E",
+      "V26E",
+      "A69T"
+    ],
+    "best_metrics": {
+      "reward": 4.5,
+      "evoef2_stab": 4.5,
+      "mpnn_llr": 1.7133195996284485,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.1400000000000006,
+      "min_ca_dist": 19.17586561736656
+    },
+    "tmpnn_d_epi_stab": 0.4751
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 7.750617934097054,
+    "best_at_16": 7.880617934097042,
+    "best_at_24": 11.795860908917719,
+    "best_muts": [
+      "N24D",
+      "A69R",
+      "S71K",
+      "A104I"
+    ],
+    "best_metrics": {
+      "reward": 11.795860908917719,
+      "evoef2_stab": 12.230000000000018,
+      "mpnn_llr": 1.326959565281868,
+      "hydro_surf": 0.2527593940548662,
+      "vdw_clash": 2.1099999999999994,
+      "min_ca_dist": 6.912939093360803
+    },
+    "tmpnn_d_epi_stab": 1.6178
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 8.720000000000027,
+    "best_at_16": 8.720000000000027,
+    "best_at_24": 9.232987474593562,
+    "best_muts": [
+      "V25D",
+      "N54R",
+      "N87D",
+      "A104V"
+    ],
+    "best_metrics": {
+      "reward": 9.232987474593562,
+      "evoef2_stab": 9.57000000000005,
+      "mpnn_llr": 1.6717020273208618,
+      "hydro_surf": 0.22467501693765887,
+      "vdw_clash": 1.3200000000000074,
+      "min_ca_dist": 14.138496650131927
+    },
+    "tmpnn_d_epi_stab": 1.4483
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 6.610000000000014,
+    "best_at_16": 6.610000000000014,
+    "best_at_24": 6.610000000000014,
+    "best_muts": [
+      "V25D",
+      "N54K",
+      "A73P",
+      "E120D"
+    ],
+    "best_metrics": {
+      "reward": 6.610000000000014,
+      "evoef2_stab": 6.610000000000014,
+      "mpnn_llr": 1.2528588473796844,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.3499999999999943,
+      "min_ca_dist": 9.762185210570536
+    },
+    "tmpnn_d_epi_stab": 0.1873
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 5.146632123788953,
+    "best_at_16": 9.09774449977283,
+    "best_at_24": 9.910860908917757,
+    "best_muts": [
+      "V25A",
+      "A69K",
+      "A104I",
+      "I108M"
+    ],
+    "best_metrics": {
+      "reward": 9.910860908917757,
+      "evoef2_stab": 10.56000000000006,
+      "mpnn_llr": 2.334097683429718,
+      "hydro_surf": 0.2527593940548662,
+      "vdw_clash": 2.5400000000000063,
+      "min_ca_dist": 13.50015905365392
+    },
+    "tmpnn_d_epi_stab": 1.6846
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -43.9355044915616,
+    "best_at_16": -43.11408714315279,
+    "best_at_24": -3.8445989744428353,
+    "best_muts": [
+      "D59I",
+      "E63W",
+      "A69R",
+      "A104V"
+    ],
+    "best_metrics": {
+      "reward": -3.8445989744428353,
+      "evoef2_stab": 4.899999999999977,
+      "mpnn_llr": 0.21302688121795654,
+      "hydro_surf": 5.28973264962854,
+      "vdw_clash": 3.6200000000000045,
+      "min_ca_dist": 11.95340192082082
+    },
+    "tmpnn_d_epi_stab": 2.7544
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": -0.6599999999999682,
+    "best_at_16": 6.480000000000018,
+    "best_at_24": 8.385807527035087,
+    "best_muts": [
+      "A1M",
+      "V25D",
+      "V26E",
+      "A69S"
+    ],
+    "best_metrics": {
+      "reward": 8.385807527035087,
+      "evoef2_stab": 8.480000000000018,
+      "mpnn_llr": 1.8521039485931396,
+      "hydro_surf": 0.06279498197662109,
+      "vdw_clash": 0.9500000000000028,
+      "min_ca_dist": 3.778649467074619
+    },
+    "tmpnn_d_epi_stab": 0.5652
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 6.991691069594566,
+    "best_at_16": 8.211691069594593,
+    "best_at_24": 9.100860908917754,
+    "best_muts": [
+      "I23W",
+      "V25E",
+      "D67E",
+      "A104I"
+    ],
+    "best_metrics": {
+      "reward": 9.100860908917754,
+      "evoef2_stab": 10.32000000000005,
+      "mpnn_llr": 2.0612053275108337,
+      "hydro_surf": 0.2527593940548662,
+      "vdw_clash": 3.6799999999999926,
+      "min_ca_dist": 6.7666604430460495
+    },
+    "tmpnn_d_epi_stab": 1.2352
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 10.470860908917723,
+    "best_at_16": 10.470860908917723,
+    "best_at_24": 10.470860908917723,
+    "best_muts": [
+      "V25A",
+      "V26E",
+      "S52E",
+      "A104I"
+    ],
+    "best_metrics": {
+      "reward": 10.470860908917723,
+      "evoef2_stab": 10.850000000000023,
+      "mpnn_llr": 1.900710940361023,
+      "hydro_surf": 0.2527593940548662,
+      "vdw_clash": 0.8399999999999892,
+      "min_ca_dist": 3.778649467074619
+    },
+    "tmpnn_d_epi_stab": 1.2506
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 2.3249999999999744,
+    "best_at_16": 8.760860908917687,
+    "best_at_24": 10.700860908917742,
+    "best_muts": [
+      "N24D",
+      "N54K",
+      "A69R",
+      "A104I"
+    ],
+    "best_metrics": {
+      "reward": 10.700860908917742,
+      "evoef2_stab": 11.080000000000041,
+      "mpnn_llr": 1.4047052413225174,
+      "hydro_surf": 0.2527593940548662,
+      "vdw_clash": 1.690000000000012,
+      "min_ca_dist": 14.446534611388548
+    },
+    "tmpnn_d_epi_stab": 1.9317
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 9.679711585634658,
+    "best_at_16": 9.679711585634658,
+    "best_at_24": 9.679711585634658,
+    "best_muts": [
+      "K7R",
+      "G31A",
+      "A69K",
+      "A104V"
+    ],
+    "best_metrics": {
+      "reward": 9.679711585634658,
+      "evoef2_stab": 10.180000000000064,
+      "mpnn_llr": 1.5581891536712646,
+      "hydro_surf": 0.3268589429102672,
+      "vdw_clash": 2.0200000000000102,
+      "min_ca_dist": 14.35547083405256
+    },
+    "tmpnn_d_epi_stab": 1.9305
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -43.9355044915616,
+    "best_at_16": -7.097579109307901,
+    "best_at_24": -7.097579109307901,
+    "best_muts": [
+      "A1W",
+      "K27F",
+      "S71V",
+      "A104V"
+    ],
+    "best_metrics": {
+      "reward": -7.097579109307901,
+      "evoef2_stab": 0.6900000000000546,
+      "mpnn_llr": 0.9413560032844543,
+      "hydro_surf": 3.488386072871971,
+      "vdw_clash": 7.109999999999999,
+      "min_ca_dist": 14.451929626660977
+    },
+    "tmpnn_d_epi_stab": 2.8411
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": 3.9950407270168977,
+    "best_at_16": 3.9950407270168977,
+    "best_at_24": 6.604832062200002,
+    "best_muts": [
+      "A1M",
+      "M18L",
+      "V25E",
+      "A104V"
+    ],
+    "best_metrics": {
+      "reward": 6.604832062200002,
+      "evoef2_stab": 7.909999999999968,
+      "mpnn_llr": 2.5413440465927124,
+      "hydro_surf": 0.3734452918666461,
+      "vdw_clash": 3.489999999999995,
+      "min_ca_dist": 9.221858889650363
+    },
+    "tmpnn_d_epi_stab": 1.4935
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 7.042987474593507,
+    "best_at_16": 12.222987474593571,
+    "best_at_24": 12.222987474593571,
+    "best_muts": [
+      "A69K",
+      "N87D",
+      "A104V",
+      "S109K"
+    ],
+    "best_metrics": {
+      "reward": 12.222987474593571,
+      "evoef2_stab": 12.56000000000006,
+      "mpnn_llr": 1.785042643547058,
+      "hydro_surf": 0.22467501693765887,
+      "vdw_clash": 1.6999999999999886,
+      "min_ca_dist": 10.282712937847068
+    },
+    "tmpnn_d_epi_stab": 1.7648
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 5.790830160676938,
+    "best_at_16": 6.831691069594584,
+    "best_at_24": 9.591691069594589,
+    "best_muts": [
+      "V25P",
+      "V26E",
+      "S71T",
+      "A104I"
+    ],
+    "best_metrics": {
+      "reward": 9.591691069594589,
+      "evoef2_stab": 10.009999999999991,
+      "mpnn_llr": 2.2547792196273804,
+      "hydro_surf": 0.27887262027026805,
+      "vdw_clash": 1.4599999999999937,
+      "min_ca_dist": 3.778649467074619
+    },
+    "tmpnn_d_epi_stab": 0.9292
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": -1.9149999999999991,
+    "best_at_16": 10.755860908917706,
+    "best_at_24": 10.755860908917706,
+    "best_muts": [
+      "V25A",
+      "G31Q",
+      "A69K",
+      "A104I"
+    ],
+    "best_metrics": {
+      "reward": 10.755860908917706,
+      "evoef2_stab": 12.620000000000005,
+      "mpnn_llr": 1.9719409942626953,
+      "hydro_surf": 0.2527593940548662,
+      "vdw_clash": 4.969999999999999,
+      "min_ca_dist": 9.803203997600093
+    },
+    "tmpnn_d_epi_stab": 2.615
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 7.345860908917766,
+    "best_at_16": 7.649757025179328,
+    "best_at_24": 9.01369803107805,
+    "best_muts": [
+      "V8I",
+      "N24D",
+      "A69K",
+      "A104I"
+    ],
+    "best_metrics": {
+      "reward": 9.01369803107805,
+      "evoef2_stab": 10.720000000000027,
+      "mpnn_llr": 1.4644048660993576,
+      "hydro_surf": 0.3242013126146525,
+      "vdw_clash": 4.439999999999998,
+      "min_ca_dist": 14.446534611388548
+    },
+    "tmpnn_d_epi_stab": 2.0591
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -47.374359765688894,
+    "best_at_16": -47.374359765688894,
+    "best_at_24": -44.31816688369075,
+    "best_muts": [
+      "K7V",
+      "G31W",
+      "E63W",
+      "A69R",
+      "A104V",
+      "E112W"
+    ],
+    "best_metrics": {
+      "reward": -44.31816688369075,
+      "evoef2_stab": -19.779999999999973,
+      "mpnn_llr": 0.0828012228012085,
+      "hydro_surf": 4.138777922460516,
+      "vdw_clash": 38.66000000000001,
+      "min_ca_dist": 9.65281995429383
+    },
+    "tmpnn_d_epi_stab": 4.1295
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": 1.5303698683992142,
+    "best_at_16": 1.6110370605714386,
+    "best_at_24": 3.1517507945235455,
+    "best_muts": [
+      "I23F",
+      "V25K",
+      "E43D",
+      "A69E",
+      "A73D",
+      "N111G"
+    ],
+    "best_metrics": {
+      "reward": 3.1517507945235455,
+      "evoef2_stab": 4.930000000000064,
+      "mpnn_llr": 1.4317068258921306,
+      "hydro_surf": 1.1488328036510125,
+      "vdw_clash": 2.1099999999999994,
+      "min_ca_dist": 6.7666604430460495
+    },
+    "tmpnn_d_epi_stab": -0.5568
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 3.877728130166025,
+    "best_at_16": 8.17669106959466,
+    "best_at_24": 9.507585019958816,
+    "best_muts": [
+      "V25K",
+      "V26E",
+      "G31A",
+      "A69S",
+      "A104I",
+      "G110N"
+    ],
+    "best_metrics": {
+      "reward": 9.507585019958816,
+      "evoef2_stab": 11.590000000000032,
+      "mpnn_llr": 1.9995221892992656,
+      "hydro_surf": 0.35494332002747453,
+      "vdw_clash": 5.1000000000000085,
+      "min_ca_dist": 3.778649467074619
+    },
+    "tmpnn_d_epi_stab": 2.9948
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 6.889999999999986,
+    "best_at_16": 6.889999999999986,
+    "best_at_24": 6.889999999999986,
+    "best_muts": [
+      "D9E",
+      "N24D",
+      "V25A",
+      "V26K",
+      "I58R",
+      "M84R"
+    ],
+    "best_metrics": {
+      "reward": 6.889999999999986,
+      "evoef2_stab": 6.889999999999986,
+      "mpnn_llr": 1.3632070521513622,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.38000000000000966,
+      "min_ca_dist": 3.778649467074619
+    },
+    "tmpnn_d_epi_stab": -0.6829
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 5.665000000000006,
+    "best_at_16": 9.75,
+    "best_at_24": 10.720000000000027,
+    "best_muts": [
+      "N24D",
+      "V25A",
+      "D67E",
+      "S71K",
+      "N87D",
+      "S109R"
+    ],
+    "best_metrics": {
+      "reward": 10.720000000000027,
+      "evoef2_stab": 10.720000000000027,
+      "mpnn_llr": 1.3647507528464,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.6800000000000068,
+      "min_ca_dist": 3.8357140169752637
+    },
+    "tmpnn_d_epi_stab": 0.9629
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 9.470519112669631,
+    "best_at_16": 9.470519112669631,
+    "best_at_24": 9.470519112669631,
+    "best_muts": [
+      "A1M",
+      "V25A",
+      "G31A",
+      "D67E",
+      "S71K",
+      "A104V"
+    ],
+    "best_metrics": {
+      "reward": 9.470519112669631,
+      "evoef2_stab": 10.659999999999968,
+      "mpnn_llr": 2.090112845102946,
+      "hydro_surf": 0.38965392488688827,
+      "vdw_clash": 3.210000000000008,
+      "min_ca_dist": 9.803203997600093
+    },
+    "tmpnn_d_epi_stab": 3.3002
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -47.374359765688894,
+    "best_at_16": -42.58595605962718,
+    "best_at_24": -42.58595605962718,
+    "best_muts": [
+      "A1W",
+      "V8I",
+      "G31W",
+      "E63W",
+      "A69R",
+      "A104V"
+    ],
+    "best_metrics": {
+      "reward": -42.58595605962718,
+      "evoef2_stab": -20.450000000000045,
+      "mpnn_llr": 0.2612224221229553,
+      "hydro_surf": 1.2039707064180831,
+      "vdw_clash": 42.66000000000001,
+      "min_ca_dist": 11.806734065608776
+    },
+    "tmpnn_d_epi_stab": 4.3123
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": 3.4987443220179983,
+    "best_at_16": 5.770040727016925,
+    "best_at_24": 5.770040727016925,
+    "best_muts": [
+      "G31F",
+      "S52Q",
+      "I58R",
+      "D67E",
+      "A69T",
+      "A104V"
+    ],
+    "best_metrics": {
+      "reward": 5.770040727016925,
+      "evoef2_stab": 9.990000000000009,
+      "mpnn_llr": 2.1634846131006875,
+      "hydro_surf": 0.37330618198872545,
+      "vdw_clash": 9.319999999999993,
+      "min_ca_dist": 6.420865095521429
+    },
+    "tmpnn_d_epi_stab": 1.8708
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 6.9388176352704,
+    "best_at_16": 12.098817635270432,
+    "best_at_24": 13.398817635270458,
+    "best_muts": [
+      "N24D",
+      "V25K",
+      "A69K",
+      "S71T",
+      "N87D",
+      "A104V"
+    ],
+    "best_metrics": {
+      "reward": 13.398817635270458,
+      "evoef2_stab": 13.82000000000005,
+      "mpnn_llr": 1.8727659086386363,
+      "hydro_surf": 0.2507882431530607,
+      "vdw_clash": 2.0900000000000034,
+      "min_ca_dist": 3.8357140169752637
+    },
+    "tmpnn_d_epi_stab": 1.694
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": -3.9230939991534837,
+    "best_at_16": 2.7377669097642303,
+    "best_at_24": 8.107766909764235,
+    "best_muts": [
+      "N24D",
+      "V25T",
+      "V60I",
+      "D67E",
+      "A104I",
+      "I108M"
+    ],
+    "best_metrics": {
+      "reward": 8.107766909764235,
+      "evoef2_stab": 9.490000000000009,
+      "mpnn_llr": 1.66490305463473,
+      "hydro_surf": 0.2881553934905189,
+      "vdw_clash": 3.8999999999999915,
+      "min_ca_dist": 3.8357140169752637
+    },
+    "tmpnn_d_epi_stab": 1.5532
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 1.372860779458466,
+    "best_at_16": 3.2478607794584944,
+    "best_at_24": 4.260481888831939,
+    "best_muts": [
+      "M18L",
+      "M21L",
+      "V25Q",
+      "N54K",
+      "A104I",
+      "S109K"
+    ],
+    "best_metrics": {
+      "reward": 4.260481888831939,
+      "evoef2_stab": 8.230000000000018,
+      "mpnn_llr": 1.7920456926027934,
+      "hydro_surf": 0.47967874077872436,
+      "vdw_clash": 8.499999999999986,
+      "min_ca_dist": 4.918898149255314
+    },
+    "tmpnn_d_epi_stab": 0.7804
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 9.783552026807934,
+    "best_at_16": 9.783552026807934,
+    "best_at_24": 9.783552026807934,
+    "best_muts": [
+      "A1M",
+      "N24D",
+      "G31M",
+      "A69K",
+      "A104V",
+      "G110D"
+    ],
+    "best_metrics": {
+      "reward": 9.783552026807934,
+      "evoef2_stab": 12.090000000000032,
+      "mpnn_llr": 1.9700443645318348,
+      "hydro_surf": 0.3942986487947341,
+      "vdw_clash": 5.429999999999993,
+      "min_ca_dist": 10.1410456026935
+    },
+    "tmpnn_d_epi_stab": 3.4645
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -47.374359765688894,
+    "best_at_16": -44.31816688369075,
+    "best_at_24": -44.31816688369075,
+    "best_muts": [
+      "K7V",
+      "G31W",
+      "E63W",
+      "A69R",
+      "A104V",
+      "E112W"
+    ],
+    "best_metrics": {
+      "reward": -44.31816688369075,
+      "evoef2_stab": -19.779999999999973,
+      "mpnn_llr": 0.0828012228012085,
+      "hydro_surf": 4.138777922460516,
+      "vdw_clash": 38.66000000000001,
+      "min_ca_dist": 9.65281995429383
+    },
+    "tmpnn_d_epi_stab": 4.1295
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": -0.7091291123061687,
+    "best_at_16": 4.208090312994889,
+    "best_at_24": 13.566256352636575,
+    "best_muts": [
+      "A1M",
+      "V8I",
+      "V25S",
+      "A73P",
+      "A104I",
+      "N111G"
+    ],
+    "best_metrics": {
+      "reward": 13.566256352636575,
+      "evoef2_stab": 15.870000000000005,
+      "mpnn_llr": 1.8361249963442485,
+      "hydro_surf": 1.535829098242286,
+      "vdw_clash": 1.980000000000004,
+      "min_ca_dist": 10.944867057769102
+    },
+    "tmpnn_d_epi_stab": 1.8447
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -0.48125567798204116,
+    "best_at_16": 11.581691069594598,
+    "best_at_24": 15.175860908917757,
+    "best_muts": [
+      "V25E",
+      "V26E",
+      "S52E",
+      "A69T",
+      "A73P",
+      "A104I"
+    ],
+    "best_metrics": {
+      "reward": 15.175860908917757,
+      "evoef2_stab": 15.690000000000055,
+      "mpnn_llr": 2.0472006797790527,
+      "hydro_surf": 0.2527593940548662,
+      "vdw_clash": 2.269999999999996,
+      "min_ca_dist": 3.778649467074619
+    },
+    "tmpnn_d_epi_stab": 1.5993
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 7.796906000846544,
+    "best_at_16": 7.796906000846544,
+    "best_at_24": 9.289999999999964,
+    "best_muts": [
+      "V25P",
+      "N54R",
+      "D67E",
+      "A69N",
+      "M84R",
+      "S109R"
+    ],
+    "best_metrics": {
+      "reward": 9.289999999999964,
+      "evoef2_stab": 9.289999999999964,
+      "mpnn_llr": 1.3508498469988506,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.5999999999999943,
+      "min_ca_dist": 7.093012423904728
+    },
+    "tmpnn_d_epi_stab": 0.0893
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 5.100000000000023,
+    "best_at_16": 9.885088128471452,
+    "best_at_24": 11.059845153650764,
+    "best_muts": [
+      "A1K",
+      "V25D",
+      "G31M",
+      "S52T",
+      "A69K",
+      "A104E"
+    ],
+    "best_metrics": {
+      "reward": 11.059845153650764,
+      "evoef2_stab": 13.159999999999968,
+      "mpnn_llr": 1.4058473507563274,
+      "hydro_surf": 0.11676989756613779,
+      "vdw_clash": 5.849999999999994,
+      "min_ca_dist": 9.803203997600093
+    },
+    "tmpnn_d_epi_stab": 1.7792
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 8.22266918436036,
+    "best_at_16": 8.22266918436036,
+    "best_at_24": 8.22266918436036,
+    "best_muts": [
+      "A1M",
+      "V8I",
+      "M18L",
+      "V25E",
+      "A69K",
+      "A104V"
+    ],
+    "best_metrics": {
+      "reward": 8.22266918436036,
+      "evoef2_stab": 11.120000000000005,
+      "mpnn_llr": 2.092553714911143,
+      "hydro_surf": 0.4448872104264324,
+      "vdw_clash": 6.459999999999994,
+      "min_ca_dist": 9.221858889650363
+    },
+    "tmpnn_d_epi_stab": 2.3206
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -62.195165558344264,
+    "best_at_16": -54.546980538409905,
+    "best_at_24": -53.49365399624784,
+    "best_muts": [
+      "A1W",
+      "K27F",
+      "G31W",
+      "E63W",
+      "D67W",
+      "A69R",
+      "A104V",
+      "E123V"
+    ],
+    "best_metrics": {
+      "reward": -53.49365399624784,
+      "evoef2_stab": -21.960000000000036,
+      "mpnn_llr": 0.06903150677680969,
+      "hydro_surf": 8.365769330831878,
+      "vdw_clash": 39.969999999999985,
+      "min_ca_dist": 5.6350116501399565
+    },
+    "tmpnn_d_epi_stab": 4.6773
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": 5.335040727016908,
+    "best_at_16": 5.335040727016908,
+    "best_at_24": 8.846750794523532,
+    "best_muts": [
+      "V25D",
+      "V26K",
+      "N54R",
+      "A69N",
+      "A73S",
+      "I108M",
+      "G110N",
+      "N111G"
+    ],
+    "best_metrics": {
+      "reward": 8.846750794523532,
+      "evoef2_stab": 10.57000000000005,
+      "mpnn_llr": 1.4796369522809982,
+      "hydro_surf": 1.1488328036510125,
+      "vdw_clash": -1.8900000000000006,
+      "min_ca_dist": 3.778649467074619
+    },
+    "tmpnn_d_epi_stab": 0.7729
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 4.575588909624528,
+    "best_at_16": 11.867705496524268,
+    "best_at_24": 16.67270549652427,
+    "best_muts": [
+      "A1M",
+      "M18L",
+      "V25P",
+      "V26E",
+      "S52E",
+      "A69R",
+      "A73P",
+      "A104I"
+    ],
+    "best_metrics": {
+      "reward": 16.67270549652427,
+      "evoef2_stab": 18.950000000000045,
+      "mpnn_llr": 1.783943086862564,
+      "hydro_surf": 0.4015296689838534,
+      "vdw_clash": 5.349999999999994,
+      "min_ca_dist": 3.778649467074619
+    },
+    "tmpnn_d_epi_stab": 1.7863
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 1.3519060008464727,
+    "best_at_16": 6.3569060008464895,
+    "best_at_24": 11.063817635270464,
+    "best_muts": [
+      "N24D",
+      "V25S",
+      "V26Q",
+      "S52E",
+      "N54R",
+      "I58K",
+      "S71T",
+      "A104V"
+    ],
+    "best_metrics": {
+      "reward": 11.063817635270464,
+      "evoef2_stab": 11.440000000000055,
+      "mpnn_llr": 1.4078506603837013,
+      "hydro_surf": 0.2507882431530607,
+      "vdw_clash": 0.23999999999999488,
+      "min_ca_dist": 3.778649467074619
+    },
+    "tmpnn_d_epi_stab": 0.8765
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 7.140907023351467,
+    "best_at_16": 13.51675079452349,
+    "best_at_24": 13.51675079452349,
+    "best_muts": [
+      "A1K",
+      "I23F",
+      "V25K",
+      "N54K",
+      "I58R",
+      "A69R",
+      "S71Q",
+      "N111G"
+    ],
+    "best_metrics": {
+      "reward": 13.51675079452349,
+      "evoef2_stab": 15.240000000000009,
+      "mpnn_llr": 1.2284995019435883,
+      "hydro_surf": 1.1488328036510125,
+      "vdw_clash": -1.8399999999999892,
+      "min_ca_dist": 6.7666604430460495
+    },
+    "tmpnn_d_epi_stab": 0.1747
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 7.953552026807936,
+    "best_at_16": 11.669832062200035,
+    "best_at_24": 11.669832062200035,
+    "best_muts": [
+      "A1M",
+      "M18L",
+      "V25E",
+      "E43N",
+      "A69K",
+      "M84Q",
+      "A104V",
+      "S109K"
+    ],
+    "best_metrics": {
+      "reward": 11.669832062200035,
+      "evoef2_stab": 13.240000000000009,
+      "mpnn_llr": 2.107853025197983,
+      "hydro_surf": 0.3734452918666461,
+      "vdw_clash": 4.02000000000001,
+      "min_ca_dist": 9.221858889650363
+    },
+    "tmpnn_d_epi_stab": 1.5312
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -62.195165558344264,
+    "best_at_16": -58.978733467592235,
+    "best_at_24": -58.978733467592235,
+    "best_muts": [
+      "A1W",
+      "K7V",
+      "K27F",
+      "G31W",
+      "E63W",
+      "S71V",
+      "A104V",
+      "E112W"
+    ],
+    "best_metrics": {
+      "reward": -58.978733467592235,
+      "evoef2_stab": -28.379999999999995,
+      "mpnn_llr": 0.029934972524642944,
+      "hydro_surf": 7.402488978394828,
+      "vdw_clash": 40.989999999999995,
+      "min_ca_dist": 5.6350116501399565
+    },
+    "tmpnn_d_epi_stab": 5.3248
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": 11.354495294296328,
+    "best_at_16": 11.354495294296328,
+    "best_at_24": 11.354495294296328,
+    "best_muts": [
+      "I23W",
+      "V25H",
+      "G31M",
+      "A69K",
+      "S71K",
+      "A104V",
+      "G110E",
+      "N111G"
+    ],
+    "best_metrics": {
+      "reward": 11.354495294296328,
+      "evoef2_stab": 16.230000000000018,
+      "mpnn_llr": 1.540970504283905,
+      "hydro_surf": 1.4803364704691255,
+      "vdw_clash": 7.310000000000002,
+      "min_ca_dist": 3.784275388386222
+    },
+    "tmpnn_d_epi_stab": 3.2859
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 8.432386333918068,
+    "best_at_16": 10.094382187484854,
+    "best_at_24": 12.753552026807897,
+    "best_muts": [
+      "A1M",
+      "N24D",
+      "V25E",
+      "G31M",
+      "N54K",
+      "A69S",
+      "A73P",
+      "A104V"
+    ],
+    "best_metrics": {
+      "reward": 12.753552026807897,
+      "evoef2_stab": 16.5,
+      "mpnn_llr": 1.9548262134194374,
+      "hydro_surf": 0.3942986487947341,
+      "vdw_clash": 8.310000000000002,
+      "min_ca_dist": 3.8357140169752637
+    },
+    "tmpnn_d_epi_stab": 3.8899
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": -4.389999999999972,
+    "best_at_16": 10.502987474593523,
+    "best_at_24": 13.600000000000023,
+    "best_muts": [
+      "N24D",
+      "V25P",
+      "V26E",
+      "S52E",
+      "I58K",
+      "D67E",
+      "S71K",
+      "S109K"
+    ],
+    "best_metrics": {
+      "reward": 13.600000000000023,
+      "evoef2_stab": 13.600000000000023,
+      "mpnn_llr": 1.4710741117596626,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.38000000000000966,
+      "min_ca_dist": 3.778649467074619
+    },
+    "tmpnn_d_epi_stab": -0.1446
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": -4.123050214203211,
+    "best_at_16": -2.8562443008485254,
+    "best_at_24": 7.9129874745935265,
+    "best_muts": [
+      "V25S",
+      "I58R",
+      "D67E",
+      "A69Q",
+      "A73Y",
+      "A104V",
+      "I108L",
+      "S109R"
+    ],
+    "best_metrics": {
+      "reward": 7.9129874745935265,
+      "evoef2_stab": 13.360000000000014,
+      "mpnn_llr": 1.3504197895526886,
+      "hydro_surf": 0.22467501693765887,
+      "vdw_clash": 12.219999999999999,
+      "min_ca_dist": 3.773792667016579
+    },
+    "tmpnn_d_epi_stab": 1.1163
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 4.860662222876929,
+    "best_at_16": 10.039024535164979,
+    "best_at_24": 10.039024535164979,
+    "best_muts": [
+      "M18L",
+      "N24D",
+      "H33N",
+      "N54K",
+      "A69K",
+      "A73P",
+      "A104V",
+      "I108M"
+    ],
+    "best_metrics": {
+      "reward": 10.039024535164979,
+      "evoef2_stab": 12.860000000000014,
+      "mpnn_llr": 2.070501886308193,
+      "hydro_surf": 0.31065030989002496,
+      "vdw_clash": 6.709999999999994,
+      "min_ca_dist": 8.189531732151496
+    },
+    "tmpnn_d_epi_stab": 1.7174
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -62.195165558344264,
+    "best_at_16": -61.56379563143892,
+    "best_at_24": -53.730563190001085,
+    "best_muts": [
+      "A1W",
+      "K27F",
+      "G31W",
+      "E63W",
+      "A69R",
+      "A104V",
+      "E112W",
+      "E123V"
+    ],
+    "best_metrics": {
+      "reward": -53.730563190001085,
+      "evoef2_stab": -24.18999999999994,
+      "mpnn_llr": -0.0906991958618164,
+      "hydro_surf": 7.280375460000764,
+      "vdw_clash": 39.239999999999995,
+      "min_ca_dist": 5.6350116501399565
+    },
+    "tmpnn_d_epi_stab": 5.1211
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": 8.86920185343983,
+    "best_at_16": 8.86920185343983,
+    "best_at_24": 8.86920185343983,
+    "best_muts": [
+      "D9E",
+      "M21L",
+      "N24D",
+      "V25P",
+      "G31M",
+      "A69T",
+      "V96K",
+      "A104I"
+    ],
+    "best_metrics": {
+      "reward": 8.86920185343983,
+      "evoef2_stab": 13.450000000000045,
+      "mpnn_llr": 1.7662565782666206,
+      "hydro_surf": 0.5005320977068124,
+      "vdw_clash": 9.659999999999997,
+      "min_ca_dist": 3.8357140169752637
+    },
+    "tmpnn_d_epi_stab": 1.7059
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 9.628552026807933,
+    "best_at_16": 17.698795001628575,
+    "best_at_24": 20.228795001628647,
+    "best_muts": [
+      "A1M",
+      "V25E",
+      "S52E",
+      "D67E",
+      "A69R",
+      "A73P",
+      "A104V",
+      "S109K"
+    ],
+    "best_metrics": {
+      "reward": 20.228795001628647,
+      "evoef2_stab": 21.180000000000064,
+      "mpnn_llr": 1.7812493443489075,
+      "hydro_surf": 0.28746999891427993,
+      "vdw_clash": 3.039999999999992,
+      "min_ca_dist": 7.093012423904728
+    },
+    "tmpnn_d_epi_stab": 2.449
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 3.5770532524234397,
+    "best_at_16": 9.32000000000005,
+    "best_at_24": 9.32000000000005,
+    "best_muts": [
+      "N24D",
+      "V25P",
+      "V26Q",
+      "I58R",
+      "A73P",
+      "M84Q",
+      "S109E",
+      "G110N"
+    ],
+    "best_metrics": {
+      "reward": 9.32000000000005,
+      "evoef2_stab": 9.32000000000005,
+      "mpnn_llr": 1.3994342759251595,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.6999999999999886,
+      "min_ca_dist": 3.778649467074619
+    },
+    "tmpnn_d_epi_stab": -2.0416
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 5.65583016067694,
+    "best_at_16": 5.65583016067694,
+    "best_at_24": 5.65583016067694,
+    "best_muts": [
+      "A1R",
+      "N24D",
+      "V25K",
+      "V26D",
+      "S52E",
+      "S71T",
+      "K92R",
+      "E112K"
+    ],
+    "best_metrics": {
+      "reward": 5.65583016067694,
+      "evoef2_stab": 6.080000000000041,
+      "mpnn_llr": 1.1483252868056297,
+      "hydro_surf": 0.02611322621540183,
+      "vdw_clash": 2.769999999999996,
+      "min_ca_dist": 3.778649467074619
+    },
+    "tmpnn_d_epi_stab": 0.0343
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 12.175519112669694,
+    "best_at_16": 12.175519112669694,
+    "best_at_24": 12.175519112669694,
+    "best_muts": [
+      "A1M",
+      "D9E",
+      "V25A",
+      "G31A",
+      "D67E",
+      "S71K",
+      "A104V",
+      "S109K"
+    ],
+    "best_metrics": {
+      "reward": 12.175519112669694,
+      "evoef2_stab": 14.590000000000032,
+      "mpnn_llr": 1.869241863489151,
+      "hydro_surf": 0.38965392488688827,
+      "vdw_clash": 5.660000000000011,
+      "min_ca_dist": 9.803203997600093
+    },
+    "tmpnn_d_epi_stab": 3.5214
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 9.360000000000014,
+    "best_at_16": 9.360000000000014,
+    "best_at_24": 9.360000000000014,
+    "best_muts": [
+      "V25E",
+      "A69T",
+      "S109K",
+      "T118R"
+    ],
+    "best_metrics": {
+      "reward": 9.360000000000014,
+      "evoef2_stab": 9.360000000000014,
+      "mpnn_llr": 1.4770563244819641,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.5,
+      "min_ca_dist": 18.22495231031716
+    },
+    "tmpnn_d_epi_stab": 0.5642
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 5.519999999999982,
+    "best_at_16": 5.8700000000000045,
+    "best_at_24": 10.955807527035024,
+    "best_muts": [
+      "A1M",
+      "V25E",
+      "A69K",
+      "T118R"
+    ],
+    "best_metrics": {
+      "reward": 10.955807527035024,
+      "evoef2_stab": 11.049999999999955,
+      "mpnn_llr": 1.231524407863617,
+      "hydro_surf": 0.06279498197662109,
+      "vdw_clash": -0.8100000000000023,
+      "min_ca_dist": 18.22495231031716
+    },
+    "tmpnn_d_epi_stab": 0.9931
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 7.0499999999999545,
+    "best_at_16": 8.495807527035101,
+    "best_at_24": 11.259999999999991,
+    "best_muts": [
+      "N24D",
+      "A69K",
+      "S109K",
+      "T118R"
+    ],
+    "best_metrics": {
+      "reward": 11.259999999999991,
+      "evoef2_stab": 11.259999999999991,
+      "mpnn_llr": 0.818523958325386,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.3400000000000034,
+      "min_ca_dist": 18.22495231031716
+    },
+    "tmpnn_d_epi_stab": 0.9507
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 8.034757025179383,
+    "best_at_16": 12.529999999999973,
+    "best_at_24": 12.529999999999973,
+    "best_muts": [
+      "V25E",
+      "N54K",
+      "A69K",
+      "N98D",
+      "S109K",
+      "T118R"
+    ],
+    "best_metrics": {
+      "reward": 12.529999999999973,
+      "evoef2_stab": 12.529999999999973,
+      "mpnn_llr": 1.064541796843211,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.1099999999999994,
+      "min_ca_dist": 14.998038054432039
+    },
+    "tmpnn_d_epi_stab": 0.9475
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 5.186724111041077,
+    "best_at_16": 10.5,
+    "best_at_24": 10.5,
+    "best_muts": [
+      "V25E",
+      "N54K",
+      "V66K",
+      "A69K",
+      "N98D",
+      "T118R"
+    ],
+    "best_metrics": {
+      "reward": 10.5,
+      "evoef2_stab": 10.5,
+      "mpnn_llr": 0.9730938673019409,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.980000000000004,
+      "min_ca_dist": 10.253307742389337
+    },
+    "tmpnn_d_epi_stab": 0.6449
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 4.417761171612584,
+    "best_at_16": 5.186724111041077,
+    "best_at_24": 7.090000000000032,
+    "best_muts": [
+      "V25E",
+      "N54K",
+      "I58K",
+      "A69K",
+      "N98D",
+      "I108M"
+    ],
+    "best_metrics": {
+      "reward": 7.090000000000032,
+      "evoef2_stab": 7.090000000000032,
+      "mpnn_llr": 1.633422036965688,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.769999999999996,
+      "min_ca_dist": 11.171492387586202
+    },
+    "tmpnn_d_epi_stab": 0.6275
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": -0.04033282754098155,
+    "best_at_16": 2.6800000000000637,
+    "best_at_24": 8.549999999999955,
+    "best_muts": [
+      "D9E",
+      "V25A",
+      "T48K",
+      "S52E",
+      "A69K",
+      "L72A",
+      "N87D",
+      "I103L"
+    ],
+    "best_metrics": {
+      "reward": 8.549999999999955,
+      "evoef2_stab": 8.549999999999955,
+      "mpnn_llr": 0.5322873145341873,
+      "hydro_surf": 0.0,
+      "vdw_clash": -1.2000000000000028,
+      "min_ca_dist": 10.114261532881715
+    },
+    "tmpnn_d_epi_stab": -0.9414
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": -0.8954387667985402,
+    "best_at_16": 6.108583919342819,
+    "best_at_24": 11.029999999999973,
+    "best_muts": [
+      "K7R",
+      "V25E",
+      "Q42R",
+      "I58K",
+      "A73Y",
+      "T79K",
+      "T83E",
+      "I108M"
+    ],
+    "best_metrics": {
+      "reward": 11.029999999999973,
+      "evoef2_stab": 11.029999999999973,
+      "mpnn_llr": 0.38247987627983093,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.21999999999999886,
+      "min_ca_dist": 9.98557126855359
+    },
+    "tmpnn_d_epi_stab": -0.6116
+  },
+  {
+    "pdb": "2IFB_A",
+    "name": "Intestinal_FABP",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 7.2474705530609285,
+    "best_at_16": 11.302713527881634,
+    "best_at_24": 13.669999999999959,
+    "best_muts": [
+      "K7R",
+      "V25E",
+      "S52E",
+      "D67Q",
+      "E77K",
+      "N87D",
+      "S109K",
+      "T118R"
+    ],
+    "best_metrics": {
+      "reward": 13.669999999999959,
+      "evoef2_stab": 13.669999999999959,
+      "mpnn_llr": 0.648923933506012,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.15000000000000568,
+      "min_ca_dist": 9.417751376630015
+    },
+    "tmpnn_d_epi_stab": 0.4462
+  }
+]

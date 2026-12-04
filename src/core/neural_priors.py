@@ -75,6 +75,7 @@ class ProteinContext:
     seq: str                     # length L
     ca_coords: np.ndarray        # [L, 3]
     dmat: np.ndarray             # [L, L] Ca-Ca distances
+    heavy_dmat: np.ndarray       # [L, L] min heavy-atom distances (exact within Ca<=18A)
     rasa: np.ndarray             # [L] in [0, 1]
     bfactor_z: np.ndarray        # [L] z-scored Ca B-factor
     buried_hbond_anchor: np.ndarray  # [L] bool: buried polar making close non-local polar contact
@@ -116,6 +117,7 @@ class BiophysicalPriorEngine:
         rasa = np.zeros(L, dtype=np.float64)
         bfac = np.zeros(L, dtype=np.float64)
         polar_atoms: List[List[np.ndarray]] = [[] for _ in range(L)]
+        heavy_atoms: List[np.ndarray] = [np.zeros((0, 3), dtype=np.float64) for _ in range(L)]
         all_polar_coords: List[Tuple[int, np.ndarray]] = []
 
         res_map = {}
@@ -136,17 +138,38 @@ class BiophysicalPriorEngine:
                 bfac[i] = float(res["CA"].get_bfactor())
             sasa = float(getattr(res, "sasa", 0.0))
             rasa[i] = min(1.0, max(0.0, sasa / MAX_ASA.get(aa, 180.0)))
+            h_coords = []
             for atom in res.get_atoms():
                 aname = atom.get_name().strip()
                 elem = (atom.element or aname[0]).upper()
+                coord = atom.get_coord()
+                if elem != "H" and not aname.startswith("H"):
+                    h_coords.append(coord)
                 if elem in ("N", "O", "S"):
-                    coord = atom.get_coord()
                     all_polar_coords.append((i, coord))
                     if aname not in ("N", "CA", "C", "O"):
                         polar_atoms[i].append(coord)
+            if h_coords:
+                heavy_atoms[i] = np.stack(h_coords, axis=0)
 
         diff = ca_coords[:, None, :] - ca_coords[None, :, :]
         dmat = np.sqrt(np.sum(diff ** 2, axis=-1))
+
+        # Exact pairwise minimum heavy-atom distance matrix for pairs with Ca-Ca <= 18 A
+        heavy_dmat = np.full((L, L), 999.0, dtype=np.float64)
+        np.fill_diagonal(heavy_dmat, 0.0)
+        for i in range(L):
+            ci = heavy_atoms[i]
+            if ci.shape[0] == 0:
+                continue
+            cand_js = np.where((dmat[i] <= 18.0) & (np.arange(L) > i))[0]
+            for j in cand_js:
+                cj = heavy_atoms[j]
+                if cj.shape[0] == 0:
+                    continue
+                md = float(np.min(np.sqrt(np.sum((ci[:, None, :] - cj[None, :, :]) ** 2, axis=-1))))
+                heavy_dmat[i, j] = md
+                heavy_dmat[j, i] = md
 
         # Contact number (Ca < 8 A, |i-j| > 2)
         seq_sep = np.abs(np.arange(L)[:, None] - np.arange(L)[None, :])
@@ -170,7 +193,7 @@ class BiophysicalPriorEngine:
                     if np.any(dists[:, non_adj] < 3.5):
                         buried_anchor[i] = True
 
-        return ca_coords, dmat, rasa, bfactor_z, buried_anchor, contact_num
+        return ca_coords, dmat, heavy_dmat, rasa, bfactor_z, buried_anchor, contact_num
 
     def _compute_proteinmpnn_llr(self, pdb_dict: dict, device: str) -> np.ndarray:
         """Compute zero-shot ProteinMPNN conditional log-likelihood ratio using masked decoding (averaged over 4 orders)."""
@@ -305,7 +328,7 @@ class BiophysicalPriorEngine:
         mpnn_llr = llr_full[valid_indices]
 
         # WT geometry
-        ca_coords, dmat, rasa, bfactor_z, buried_anchor, contact_num = self._compute_wt_geometry(
+        ca_coords, dmat, heavy_dmat, rasa, bfactor_z, buried_anchor, contact_num = self._compute_wt_geometry(
             pdb_path, chain, resnums, seq
         )
 
@@ -332,6 +355,7 @@ class BiophysicalPriorEngine:
             seq=seq,
             ca_coords=ca_coords,
             dmat=dmat,
+            heavy_dmat=heavy_dmat,
             rasa=rasa,
             bfactor_z=bfactor_z,
             buried_hbond_anchor=buried_anchor,

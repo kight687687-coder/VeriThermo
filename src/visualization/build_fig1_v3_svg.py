@@ -34,7 +34,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 # ── Asset Paths ──────────────────────────────────────────────────────────────
-OUT_DIR = Path(r"d:\lunwen\第三篇\论文材料\figures_v3")
+OUT_DIR = Path(r"tables_v4/")
 OUT_SVG = OUT_DIR / "Fig1_Framework_Architecture.svg"
 OUT_PDF = OUT_DIR / "Fig1_Framework_Architecture.pdf"
 OUT_PNG = OUT_DIR / "Fig1_Framework_Architecture.png"

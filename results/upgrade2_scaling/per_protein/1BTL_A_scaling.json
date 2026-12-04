@@ -1,0 +1,1766 @@
+[
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -37.164947635198594,
+    "best_at_16": -37.05989293974524,
+    "best_at_24": -26.927211218823476,
+    "best_muts": [
+      "C123L",
+      "T140R",
+      "A249I",
+      "R275I"
+    ],
+    "best_metrics": {
+      "reward": -26.927211218823476,
+      "evoef2_stab": -10.789999999999964,
+      "mpnn_llr": 0.944015622138977,
+      "hydro_surf": 0.954807479215672,
+      "vdw_clash": 31.41000000000001,
+      "min_ca_dist": 13.334618668509124
+    },
+    "tmpnn_d_epi_stab": 4.0186
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": 0.19410398875368284,
+    "best_at_16": 4.389999999999873,
+    "best_at_24": 11.1099999999999,
+    "best_muts": [
+      "G78A",
+      "H153K",
+      "L201A",
+      "A217S"
+    ],
+    "best_metrics": {
+      "reward": 11.1099999999999,
+      "evoef2_stab": 11.1099999999999,
+      "mpnn_llr": 2.3050274550914764,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.00999999999999801,
+      "min_ca_dist": 12.651381757189872
+    },
+    "tmpnn_d_epi_stab": 1.0422
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 8.444321532768331,
+    "best_at_16": 8.444321532768331,
+    "best_at_24": 9.375217544014374,
+    "best_muts": [
+      "T29V",
+      "D35E",
+      "C123M",
+      "T140R"
+    ],
+    "best_metrics": {
+      "reward": 9.375217544014374,
+      "evoef2_stab": 10.11999999999989,
+      "mpnn_llr": 1.9076208770275116,
+      "hydro_surf": 0.12985497065701074,
+      "vdw_clash": 3.1000000000000014,
+      "min_ca_dist": 9.962632019166113
+    },
+    "tmpnn_d_epi_stab": 1.8095
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 8.425217544014375,
+    "best_at_16": 8.425217544014375,
+    "best_at_24": 8.425217544014375,
+    "best_muts": [
+      "T29V",
+      "Q39R",
+      "L201P",
+      "S258E"
+    ],
+    "best_metrics": {
+      "reward": 8.425217544014375,
+      "evoef2_stab": 8.61999999999989,
+      "mpnn_llr": 2.0674580335617065,
+      "hydro_surf": 0.12985497065701074,
+      "vdw_clash": 1.2000000000000028,
+      "min_ca_dist": 15.392215222313768
+    },
+    "tmpnn_d_epi_stab": 1.1666
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 4.169103988753755,
+    "best_at_16": 7.395217544014402,
+    "best_at_24": 7.395217544014402,
+    "best_muts": [
+      "T29V",
+      "D35E",
+      "H153K",
+      "L201E"
+    ],
+    "best_metrics": {
+      "reward": 7.395217544014402,
+      "evoef2_stab": 7.589999999999918,
+      "mpnn_llr": 1.9248023629188538,
+      "hydro_surf": 0.12985497065701074,
+      "vdw_clash": 0.20000000000000284,
+      "min_ca_dist": 9.962632019166113
+    },
+    "tmpnn_d_epi_stab": -0.0863
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 7.119999999999891,
+    "best_at_16": 10.139999999999926,
+    "best_at_24": 10.139999999999926,
+    "best_muts": [
+      "G78A",
+      "C123M",
+      "T140K",
+      "A284R"
+    ],
+    "best_metrics": {
+      "reward": 10.139999999999926,
+      "evoef2_stab": 11.579999999999927,
+      "mpnn_llr": 1.8477447032928467,
+      "hydro_surf": 0.0,
+      "vdw_clash": 4.880000000000003,
+      "min_ca_dist": 9.732072750421512
+    },
+    "tmpnn_d_epi_stab": 2.3367
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -37.164947635198594,
+    "best_at_16": -26.927211218823476,
+    "best_at_24": -24.42484200699929,
+    "best_muts": [
+      "E48I",
+      "T140R",
+      "A224V",
+      "A249I"
+    ],
+    "best_metrics": {
+      "reward": -24.42484200699929,
+      "evoef2_stab": -9.740000000000009,
+      "mpnn_llr": 0.06837764382362366,
+      "hydro_surf": 0.9398946713328499,
+      "vdw_clash": 28.55000000000001,
+      "min_ca_dist": 10.06322096723217
+    },
+    "tmpnn_d_epi_stab": 4.3347
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": 0.31999999999993634,
+    "best_at_16": 0.31999999999993634,
+    "best_at_24": 6.1599999999998545,
+    "best_muts": [
+      "N52D",
+      "G78A",
+      "Q99E",
+      "L201E"
+    ],
+    "best_metrics": {
+      "reward": 6.1599999999998545,
+      "evoef2_stab": 6.1599999999998545,
+      "mpnn_llr": 2.3831582963466644,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.230000000000004,
+      "min_ca_dist": 12.651381757189872
+    },
+    "tmpnn_d_epi_stab": 0.5431
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 9.354999999999908,
+    "best_at_16": 12.120217544014347,
+    "best_at_24": 12.120217544014347,
+    "best_muts": [
+      "T29V",
+      "G78A",
+      "T140K",
+      "H153K"
+    ],
+    "best_metrics": {
+      "reward": 12.120217544014347,
+      "evoef2_stab": 12.649999999999864,
+      "mpnn_llr": 2.222317188978195,
+      "hydro_surf": 0.12985497065701074,
+      "vdw_clash": 2.6700000000000017,
+      "min_ca_dist": 13.69868399665962
+    },
+    "tmpnn_d_epi_stab": 2.1079
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 3.6252175440144736,
+    "best_at_16": 5.690217544014418,
+    "best_at_24": 5.825217544014466,
+    "best_muts": [
+      "T29V",
+      "T114S",
+      "T140K",
+      "I208L"
+    ],
+    "best_metrics": {
+      "reward": 5.825217544014466,
+      "evoef2_stab": 6.019999999999982,
+      "mpnn_llr": 1.4296978116035461,
+      "hydro_surf": 0.12985497065701074,
+      "vdw_clash": 2.0,
+      "min_ca_dist": 20.004027249547573
+    },
+    "tmpnn_d_epi_stab": 1.4525
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": -3.8008960112463184,
+    "best_at_16": -3.8008960112463184,
+    "best_at_24": -1.8608960112462174,
+    "best_muts": [
+      "E48L",
+      "N52E",
+      "Q99E",
+      "N154E"
+    ],
+    "best_metrics": {
+      "reward": -1.8608960112462174,
+      "evoef2_stab": -1.4400000000000546,
+      "mpnn_llr": 2.0210269391536713,
+      "hydro_surf": 0.2805973408307752,
+      "vdw_clash": 1.9600000000000009,
+      "min_ca_dist": 12.67628657040039
+    },
+    "tmpnn_d_epi_stab": 1.281
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 6.974999999999852,
+    "best_at_16": 11.484999999999918,
+    "best_at_24": 11.484999999999918,
+    "best_muts": [
+      "D35Q",
+      "G78A",
+      "T140R",
+      "L201P"
+    ],
+    "best_metrics": {
+      "reward": 11.484999999999918,
+      "evoef2_stab": 12.589999999999918,
+      "mpnn_llr": 2.4830774664878845,
+      "hydro_surf": 0.0,
+      "vdw_clash": 4.210000000000001,
+      "min_ca_dist": 12.651381757189872
+    },
+    "tmpnn_d_epi_stab": 2.1767
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -37.164947635198594,
+    "best_at_16": -32.739896702452754,
+    "best_at_24": -16.378691732463118,
+    "best_muts": [
+      "C123L",
+      "T140R",
+      "T141L",
+      "A249I"
+    ],
+    "best_metrics": {
+      "reward": -16.378691732463118,
+      "evoef2_stab": -4.870000000000118,
+      "mpnn_llr": 1.6433603763580322,
+      "hydro_surf": 1.222461154975331,
+      "vdw_clash": 21.35000000000001,
+      "min_ca_dist": 3.8754871589326
+    },
+    "tmpnn_d_epi_stab": 4.0403
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": -17.388792195114398,
+    "best_at_16": 5.4841039887538345,
+    "best_at_24": 6.584999999999944,
+    "best_muts": [
+      "T114E",
+      "C123M",
+      "L201P",
+      "A217S"
+    ],
+    "best_metrics": {
+      "reward": 6.584999999999944,
+      "evoef2_stab": 7.559999999999945,
+      "mpnn_llr": 2.520938903093338,
+      "hydro_surf": 0.0,
+      "vdw_clash": 3.950000000000003,
+      "min_ca_dist": 16.986311728722857
+    },
+    "tmpnn_d_epi_stab": 1.4442
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -0.38895880638297786,
+    "best_at_16": 13.384999999999899,
+    "best_at_24": 13.384999999999899,
+    "best_muts": [
+      "D35Q",
+      "G78A",
+      "T140R",
+      "A217S"
+    ],
+    "best_metrics": {
+      "reward": 13.384999999999899,
+      "evoef2_stab": 13.8599999999999,
+      "mpnn_llr": 2.077524483203888,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.950000000000003,
+      "min_ca_dist": 14.9981615775168
+    },
+    "tmpnn_d_epi_stab": 2.299
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 0.4551949898373868,
+    "best_at_16": 0.4551949898373868,
+    "best_at_24": 8.919999999999856,
+    "best_muts": [
+      "D35R",
+      "T140R",
+      "V184L",
+      "L201E"
+    ],
+    "best_metrics": {
+      "reward": 8.919999999999856,
+      "evoef2_stab": 9.159999999999854,
+      "mpnn_llr": 1.4702673554420471,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.479999999999997,
+      "min_ca_dist": 21.337203051940584
+    },
+    "tmpnn_d_epi_stab": 1.2466
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 3.914999999999928,
+    "best_at_16": 3.914999999999928,
+    "best_at_24": 3.914999999999928,
+    "best_muts": [
+      "D35Q",
+      "G78A",
+      "C123M",
+      "M182T"
+    ],
+    "best_metrics": {
+      "reward": 3.914999999999928,
+      "evoef2_stab": 4.329999999999927,
+      "mpnn_llr": 2.9377962350845337,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.8299999999999983,
+      "min_ca_dist": 9.732072750421512
+    },
+    "tmpnn_d_epi_stab": 1.9262
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 9.455000000000027,
+    "best_at_16": 15.20999999999992,
+    "best_at_24": 15.20999999999992,
+    "best_muts": [
+      "G78A",
+      "C123M",
+      "T140R",
+      "S258E"
+    ],
+    "best_metrics": {
+      "reward": 15.20999999999992,
+      "evoef2_stab": 16.839999999999918,
+      "mpnn_llr": 2.132852852344513,
+      "hydro_surf": 0.0,
+      "vdw_clash": 5.259999999999998,
+      "min_ca_dist": 9.732072750421512
+    },
+    "tmpnn_d_epi_stab": 2.334
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -100.63285713400626,
+    "best_at_16": -59.43262509675704,
+    "best_at_24": -56.27099707860432,
+    "best_muts": [
+      "E48I",
+      "C123L",
+      "T140R",
+      "T141L",
+      "R244W",
+      "A249I"
+    ],
+    "best_metrics": {
+      "reward": -56.27099707860432,
+      "evoef2_stab": -32.450000000000045,
+      "mpnn_llr": 1.1951562960942586,
+      "hydro_surf": 1.8173313857361835,
+      "vdw_clash": 44.19,
+      "min_ca_dist": 3.8754871589326
+    },
+    "tmpnn_d_epi_stab": 6.1196
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": -16.52737415301187,
+    "best_at_16": -7.002912680533216,
+    "best_at_24": 5.789999999999964,
+    "best_muts": [
+      "T114E",
+      "T140Q",
+      "N154D",
+      "M182T",
+      "L201D",
+      "A270K"
+    ],
+    "best_metrics": {
+      "reward": 5.789999999999964,
+      "evoef2_stab": 5.789999999999964,
+      "mpnn_llr": 1.6863251328468323,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.8500000000000014,
+      "min_ca_dist": 17.419835147381555
+    },
+    "tmpnn_d_epi_stab": -0.1724
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 5.600000000000026,
+    "best_at_16": 6.914999999999871,
+    "best_at_24": 10.255000000000063,
+    "best_muts": [
+      "D35E",
+      "D38K",
+      "C123M",
+      "T140R",
+      "H153R",
+      "L201P"
+    ],
+    "best_metrics": {
+      "reward": 10.255000000000063,
+      "evoef2_stab": 11.680000000000064,
+      "mpnn_llr": 2.197753369808197,
+      "hydro_surf": 0.0,
+      "vdw_clash": 4.850000000000001,
+      "min_ca_dist": 5.002317950665398
+    },
+    "tmpnn_d_epi_stab": 2.5929
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 6.960000000000036,
+    "best_at_16": 9.399999999999864,
+    "best_at_24": 14.269999999999982,
+    "best_muts": [
+      "Q39R",
+      "T140K",
+      "H153R",
+      "T200S",
+      "A217S",
+      "S258E"
+    ],
+    "best_metrics": {
+      "reward": 14.269999999999982,
+      "evoef2_stab": 14.269999999999982,
+      "mpnn_llr": 1.8212653398513794,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.9899999999999949,
+      "min_ca_dist": 19.230627939611963
+    },
+    "tmpnn_d_epi_stab": 1.5462
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 0.953014836715607,
+    "best_at_16": 1.0980148367156777,
+    "best_at_24": 8.274999999999892,
+    "best_muts": [
+      "G78A",
+      "N100E",
+      "C123M",
+      "N154R",
+      "A217T",
+      "A227E"
+    ],
+    "best_metrics": {
+      "reward": 8.274999999999892,
+      "evoef2_stab": 9.86999999999989,
+      "mpnn_llr": 1.6888535022735596,
+      "hydro_surf": 0.0,
+      "vdw_clash": 5.189999999999998,
+      "min_ca_dist": 9.732072750421512
+    },
+    "tmpnn_d_epi_stab": 1.9131
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 17.254999999999853,
+    "best_at_16": 17.254999999999853,
+    "best_at_24": 17.254999999999853,
+    "best_muts": [
+      "D35Q",
+      "G78A",
+      "S124E",
+      "T140R",
+      "L201P",
+      "S258E"
+    ],
+    "best_metrics": {
+      "reward": 17.254999999999853,
+      "evoef2_stab": 18.409999999999854,
+      "mpnn_llr": 2.099922259648641,
+      "hydro_surf": 0.0,
+      "vdw_clash": 4.310000000000002,
+      "min_ca_dist": 12.312672322859369
+    },
+    "tmpnn_d_epi_stab": 2.6358
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -100.63285713400626,
+    "best_at_16": -100.63285713400626,
+    "best_at_24": -55.51123578646406,
+    "best_muts": [
+      "E48I",
+      "C123L",
+      "T141L",
+      "T189I",
+      "A224V",
+      "A249I"
+    ],
+    "best_metrics": {
+      "reward": -55.51123578646406,
+      "evoef2_stab": -30.410000000000082,
+      "mpnn_llr": 0.3619845708211263,
+      "hydro_surf": 2.190823857642657,
+      "vdw_clash": 45.629999999999995,
+      "min_ca_dist": 10.06322096723217
+    },
+    "tmpnn_d_epi_stab": 6.3634
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": -30.275802572763283,
+    "best_at_16": -4.00413522618407,
+    "best_at_24": -4.00413522618407,
+    "best_muts": [
+      "E48L",
+      "G78A",
+      "S124E",
+      "T128Q",
+      "L201E",
+      "Y264F"
+    ],
+    "best_metrics": {
+      "reward": -4.00413522618407,
+      "evoef2_stab": 0.09999999999990905,
+      "mpnn_llr": 1.8998661835988362,
+      "hydro_surf": 0.29942348412265224,
+      "vdw_clash": 9.310000000000002,
+      "min_ca_dist": 5.852080300141258
+    },
+    "tmpnn_d_epi_stab": 2.4453
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -3.311438092418453,
+    "best_at_16": 8.260217544014518,
+    "best_at_24": 9.23521754401452,
+    "best_muts": [
+      "T29V",
+      "G78S",
+      "T140K",
+      "M182T",
+      "T200S",
+      "L201P"
+    ],
+    "best_metrics": {
+      "reward": 9.23521754401452,
+      "evoef2_stab": 10.710000000000036,
+      "mpnn_llr": 2.5100815693537393,
+      "hydro_surf": 0.12985497065701074,
+      "vdw_clash": 4.560000000000002,
+      "min_ca_dist": 3.849170440343588
+    },
+    "tmpnn_d_epi_stab": 1.255
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": -3.82809855323971,
+    "best_at_16": 0.7799999999999621,
+    "best_at_24": 5.06999999999999,
+    "best_muts": [
+      "D35Q",
+      "C123M",
+      "T140Q",
+      "N154K",
+      "M182T",
+      "L201E"
+    ],
+    "best_metrics": {
+      "reward": 5.06999999999999,
+      "evoef2_stab": 6.009999999999991,
+      "mpnn_llr": 1.9898911714553833,
+      "hydro_surf": 0.0,
+      "vdw_clash": 3.8800000000000026,
+      "min_ca_dist": 13.334618668509124
+    },
+    "tmpnn_d_epi_stab": 1.4395
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 0.27999999999996206,
+    "best_at_16": 0.27999999999996206,
+    "best_at_24": 1.5599999999998602,
+    "best_muts": [
+      "N52E",
+      "T114D",
+      "S124E",
+      "M182T",
+      "T200S",
+      "A217T"
+    ],
+    "best_metrics": {
+      "reward": 1.5599999999998602,
+      "evoef2_stab": 2.3999999999998636,
+      "mpnn_llr": 1.989765703678131,
+      "hydro_surf": 0.0,
+      "vdw_clash": 3.680000000000007,
+      "min_ca_dist": 14.94787951778403
+    },
+    "tmpnn_d_epi_stab": 1.122
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 15.299999999999844,
+    "best_at_16": 15.299999999999844,
+    "best_at_24": 15.299999999999844,
+    "best_muts": [
+      "D35Q",
+      "G78A",
+      "T140K",
+      "H153R",
+      "L201P",
+      "A217S"
+    ],
+    "best_metrics": {
+      "reward": 15.299999999999844,
+      "evoef2_stab": 16.419999999999845,
+      "mpnn_llr": 2.4421114921569824,
+      "hydro_surf": 0.0,
+      "vdw_clash": 4.240000000000002,
+      "min_ca_dist": 12.651381757189872
+    },
+    "tmpnn_d_epi_stab": 2.4404
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -100.63285713400626,
+    "best_at_16": -80.89594238315092,
+    "best_at_24": -80.89594238315092,
+    "best_muts": [
+      "E48I",
+      "C123L",
+      "A135V",
+      "A224V",
+      "R244W",
+      "A249I"
+    ],
+    "best_metrics": {
+      "reward": -80.89594238315092,
+      "evoef2_stab": -48.17000000000007,
+      "mpnn_llr": -0.023139317830403645,
+      "hydro_surf": 1.2472949221005625,
+      "vdw_clash": 63.709999999999994,
+      "min_ca_dist": 7.740615500674491
+    },
+    "tmpnn_d_epi_stab": 5.4154
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": 7.248506849540998,
+    "best_at_16": 7.248506849540998,
+    "best_at_24": 9.636706456923061,
+    "best_muts": [
+      "S53T",
+      "G92D",
+      "Q99E",
+      "L201P",
+      "A202E",
+      "T271S"
+    ],
+    "best_metrics": {
+      "reward": 9.636706456923061,
+      "evoef2_stab": 9.710000000000036,
+      "mpnn_llr": 1.5868149002393086,
+      "hydro_surf": 0.04886236205131679,
+      "vdw_clash": 1.8900000000000006,
+      "min_ca_dist": 3.8832389163854746
+    },
+    "tmpnn_d_epi_stab": 0.0635
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 0.9392706000224003,
+    "best_at_16": 12.139103988753819,
+    "best_at_24": 15.460217544014462,
+    "best_muts": [
+      "T29V",
+      "N52E",
+      "G78A",
+      "T140R",
+      "E197D",
+      "L201P"
+    ],
+    "best_metrics": {
+      "reward": 15.460217544014462,
+      "evoef2_stab": 16.769999999999982,
+      "mpnn_llr": 2.442044655481974,
+      "hydro_surf": 0.12985497065701074,
+      "vdw_clash": 4.230000000000004,
+      "min_ca_dist": 8.380702348365482
+    },
+    "tmpnn_d_epi_stab": 2.3376
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": -2.0860864059568485,
+    "best_at_16": 2.0849999999999724,
+    "best_at_24": 4.919999999999845,
+    "best_muts": [
+      "D35E",
+      "N52D",
+      "Q99E",
+      "M182T",
+      "A217S",
+      "A270K"
+    ],
+    "best_metrics": {
+      "reward": 4.919999999999845,
+      "evoef2_stab": 4.919999999999845,
+      "mpnn_llr": 2.0896547635396323,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.6200000000000045,
+      "min_ca_dist": 14.62372209527906
+    },
+    "tmpnn_d_epi_stab": 0.4583
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 6.86785945602022,
+    "best_at_16": 8.569999999999936,
+    "best_at_24": 8.899999999999864,
+    "best_muts": [
+      "E63N",
+      "G78A",
+      "N100E",
+      "M182T",
+      "E197D",
+      "L201P"
+    ],
+    "best_metrics": {
+      "reward": 8.899999999999864,
+      "evoef2_stab": 8.899999999999864,
+      "mpnn_llr": 2.5211469332377114,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.9600000000000009,
+      "min_ca_dist": 5.403029505067188
+    },
+    "tmpnn_d_epi_stab": 0.73
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 10.604999999999897,
+    "best_at_16": 10.604999999999897,
+    "best_at_24": 15.160000000000018,
+    "best_muts": [
+      "D35E",
+      "G78A",
+      "S124R",
+      "T140K",
+      "T200S",
+      "S258E"
+    ],
+    "best_metrics": {
+      "reward": 15.160000000000018,
+      "evoef2_stab": 15.730000000000018,
+      "mpnn_llr": 1.673212190469106,
+      "hydro_surf": 0.0,
+      "vdw_clash": 3.1400000000000006,
+      "min_ca_dist": 11.231059397266199
+    },
+    "tmpnn_d_epi_stab": 2.2921
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -206.5706843220927,
+    "best_at_16": -142.459050914943,
+    "best_at_24": -142.459050914943,
+    "best_muts": [
+      "E48I",
+      "G78W",
+      "A79L",
+      "C123L",
+      "T140R",
+      "T141L",
+      "A224V",
+      "A249I"
+    ],
+    "best_metrics": {
+      "reward": -142.459050914943,
+      "evoef2_stab": -79.97000000000003,
+      "mpnn_llr": 0.6046423017978668,
+      "hydro_surf": 2.1693672766286394,
+      "vdw_clash": 120.47,
+      "min_ca_dist": 3.8675341646478887
+    },
+    "tmpnn_d_epi_stab": 7.1513
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": -31.913339120800245,
+    "best_at_16": 0.7095587342307361,
+    "best_at_24": 0.7095587342307361,
+    "best_muts": [
+      "T29I",
+      "T140E",
+      "N154D",
+      "M182T",
+      "L201Q",
+      "A217S",
+      "A237S",
+      "S258T"
+    ],
+    "best_metrics": {
+      "reward": 0.7095587342307361,
+      "evoef2_stab": 3.6299999999998818,
+      "mpnn_llr": 1.4971588253974915,
+      "hydro_surf": 0.16696084384609597,
+      "vdw_clash": 7.340000000000003,
+      "min_ca_dist": 10.97155795367706
+    },
+    "tmpnn_d_epi_stab": 0.403
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -14.285614442816012,
+    "best_at_16": 10.969999999999956,
+    "best_at_24": 10.969999999999956,
+    "best_muts": [
+      "N52E",
+      "G78A",
+      "T140K",
+      "H153K",
+      "M182T",
+      "V184L",
+      "E197D",
+      "L201P"
+    ],
+    "best_metrics": {
+      "reward": 10.969999999999956,
+      "evoef2_stab": 13.049999999999955,
+      "mpnn_llr": 2.5595175474882126,
+      "hydro_surf": 0.0,
+      "vdw_clash": 6.159999999999997,
+      "min_ca_dist": 5.635961119835817
+    },
+    "tmpnn_d_epi_stab": 1.501
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": -10.215711175371014,
+    "best_at_16": -7.318733353294849,
+    "best_at_24": -5.651977822076178,
+    "best_muts": [
+      "D35E",
+      "N52R",
+      "A79L",
+      "T140K",
+      "N154K",
+      "T200S",
+      "L201D",
+      "A249V"
+    ],
+    "best_metrics": {
+      "reward": -5.651977822076178,
+      "evoef2_stab": 3.4700000000000273,
+      "mpnn_llr": 1.1641192436218262,
+      "hydro_surf": 0.1979852147174683,
+      "vdw_clash": 19.650000000000006,
+      "min_ca_dist": 3.849170440343588
+    },
+    "tmpnn_d_epi_stab": 2.8731
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 0.6349999999998488,
+    "best_at_16": 0.6349999999998488,
+    "best_at_24": 0.6349999999998488,
+    "best_muts": [
+      "D38E",
+      "A79Y",
+      "C123M",
+      "T140R",
+      "N154K",
+      "L201P",
+      "A217T",
+      "T271S"
+    ],
+    "best_metrics": {
+      "reward": 0.6349999999998488,
+      "evoef2_stab": 8.419999999999845,
+      "mpnn_llr": 1.6190349906682968,
+      "hydro_surf": 0.0,
+      "vdw_clash": 17.569999999999993,
+      "min_ca_dist": 11.067832141438238
+    },
+    "tmpnn_d_epi_stab": 2.7323
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 11.694999999999972,
+    "best_at_16": 16.274999999999928,
+    "best_at_24": 16.274999999999928,
+    "best_muts": [
+      "D35Q",
+      "F60Y",
+      "G78A",
+      "T140K",
+      "M182T",
+      "T188E",
+      "L201P",
+      "S258E"
+    ],
+    "best_metrics": {
+      "reward": 16.274999999999928,
+      "evoef2_stab": 18.079999999999927,
+      "mpnn_llr": 2.1815406382083893,
+      "hydro_surf": 0.0,
+      "vdw_clash": 5.609999999999999,
+      "min_ca_dist": 10.363583418044005
+    },
+    "tmpnn_d_epi_stab": 1.6697
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -206.5706843220927,
+    "best_at_16": -93.95257040130342,
+    "best_at_24": -93.95257040130342,
+    "best_muts": [
+      "E48I",
+      "C77V",
+      "A79L",
+      "C123L",
+      "A135V",
+      "A224V",
+      "A249I",
+      "R275I"
+    ],
+    "best_metrics": {
+      "reward": -93.95257040130342,
+      "evoef2_stab": -51.549999999999955,
+      "mpnn_llr": 0.24138613045215607,
+      "hydro_surf": 1.9017136008689801,
+      "vdw_clash": 81.1,
+      "min_ca_dist": 5.379456439381774
+    },
+    "tmpnn_d_epi_stab": 4.2467
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": -56.088423255702665,
+    "best_at_16": 3.432265766800918,
+    "best_at_24": 3.432265766800918,
+    "best_muts": [
+      "N52Q",
+      "G78A",
+      "Q90D",
+      "Y105N",
+      "M155I",
+      "M182T",
+      "A217S",
+      "A237S"
+    ],
+    "best_metrics": {
+      "reward": 3.432265766800918,
+      "evoef2_stab": 3.980000000000018,
+      "mpnn_llr": 2.158078670501709,
+      "hydro_surf": 0.3651561554660667,
+      "vdw_clash": 1.0900000000000034,
+      "min_ca_dist": 10.97155795367706
+    },
+    "tmpnn_d_epi_stab": 0.714
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -14.690614442815914,
+    "best_at_16": 4.653344363567015,
+    "best_at_24": 13.013344363567,
+    "best_muts": [
+      "N52E",
+      "C123M",
+      "T140K",
+      "E197D",
+      "L201P",
+      "I208L",
+      "A217S",
+      "A249I"
+    ],
+    "best_metrics": {
+      "reward": 13.013344363567,
+      "evoef2_stab": 16.339999999999918,
+      "mpnn_llr": 2.0716781467199326,
+      "hydro_surf": 0.10110375762194648,
+      "vdw_clash": 8.349999999999994,
+      "min_ca_dist": 8.380702348365482
+    },
+    "tmpnn_d_epi_stab": 2.8549
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 14.484999999999964,
+    "best_at_16": 14.484999999999964,
+    "best_at_24": 16.629999999999992,
+    "best_muts": [
+      "D35R",
+      "D38K",
+      "G78A",
+      "T140Q",
+      "E197D",
+      "L201E",
+      "A227E",
+      "S258E"
+    ],
+    "best_metrics": {
+      "reward": 16.629999999999992,
+      "evoef2_stab": 17.50999999999999,
+      "mpnn_llr": 1.501098245382309,
+      "hydro_surf": 0.0,
+      "vdw_clash": 3.759999999999998,
+      "min_ca_dist": 5.002317950665398
+    },
+    "tmpnn_d_epi_stab": 1.6683
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 8.099999999999937,
+    "best_at_16": 8.099999999999937,
+    "best_at_24": 8.099999999999937,
+    "best_muts": [
+      "D35K",
+      "G78S",
+      "T114K",
+      "N154Q",
+      "M182T",
+      "V184L",
+      "L201D",
+      "S258E"
+    ],
+    "best_metrics": {
+      "reward": 8.099999999999937,
+      "evoef2_stab": 8.569999999999936,
+      "mpnn_llr": 1.5142854452133179,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.9399999999999977,
+      "min_ca_dist": 5.635961119835817
+    },
+    "tmpnn_d_epi_stab": 0.3419
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 12.712413903644535,
+    "best_at_16": 12.712413903644535,
+    "best_at_24": 12.712413903644535,
+    "best_muts": [
+      "D35E",
+      "S98T",
+      "C123M",
+      "T140K",
+      "H153K",
+      "E197D",
+      "L201P",
+      "A217S"
+    ],
+    "best_metrics": {
+      "reward": 12.712413903644535,
+      "evoef2_stab": 14.419999999999845,
+      "mpnn_llr": 1.9546667337417603,
+      "hydro_surf": 0.02839073090354064,
+      "vdw_clash": 5.329999999999998,
+      "min_ca_dist": 8.380702348365482
+    },
+    "tmpnn_d_epi_stab": 1.9806
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -206.5706843220927,
+    "best_at_16": -110.54836178365109,
+    "best_at_24": -110.54836178365109,
+    "best_muts": [
+      "E48I",
+      "A79L",
+      "C123L",
+      "T140R",
+      "T141L",
+      "A249I",
+      "R275I",
+      "G283F"
+    ],
+    "best_metrics": {
+      "reward": -110.54836178365109,
+      "evoef2_stab": -60.200000000000045,
+      "mpnn_llr": 0.975323811173439,
+      "hydro_surf": 2.5089078557673674,
+      "vdw_clash": 95.16999999999999,
+      "min_ca_dist": 3.8754871589326
+    },
+    "tmpnn_d_epi_stab": 8.2431
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": 5.787265766800908,
+    "best_at_16": 5.787265766800908,
+    "best_at_24": 5.787265766800908,
+    "best_muts": [
+      "Q99E",
+      "T140E",
+      "H153R",
+      "N154D",
+      "M155I",
+      "E197D",
+      "L201D",
+      "A217T"
+    ],
+    "best_metrics": {
+      "reward": 5.787265766800908,
+      "evoef2_stab": 7.990000000000009,
+      "mpnn_llr": 1.5770240277051926,
+      "hydro_surf": 0.3651561554660667,
+      "vdw_clash": 5.310000000000002,
+      "min_ca_dist": 3.7920855220914085
+    },
+    "tmpnn_d_epi_stab": -1.375
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -11.620396898801358,
+    "best_at_16": -0.7237412623685913,
+    "best_at_24": 11.386898571774596,
+    "best_muts": [
+      "T29V",
+      "D35E",
+      "N52E",
+      "G78A",
+      "C123M",
+      "T140K",
+      "L201P",
+      "G283A"
+    ],
+    "best_metrics": {
+      "reward": 11.386898571774596,
+      "evoef2_stab": 15.419999999999845,
+      "mpnn_llr": 2.2985309213399887,
+      "hydro_surf": 0.1554009521501628,
+      "vdw_clash": 9.600000000000009,
+      "min_ca_dist": 8.81676966671555
+    },
+    "tmpnn_d_epi_stab": 3.4002
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": -25.787488106959856,
+    "best_at_16": 10.655217544014393,
+    "best_at_24": 13.455217544014348,
+    "best_muts": [
+      "T29V",
+      "D35Q",
+      "G78S",
+      "Q90D",
+      "Q99E",
+      "H153R",
+      "L201D",
+      "A217S"
+    ],
+    "best_metrics": {
+      "reward": 13.455217544014348,
+      "evoef2_stab": 13.649999999999864,
+      "mpnn_llr": 1.7212412059307098,
+      "hydro_surf": 0.12985497065701074,
+      "vdw_clash": 0.8200000000000003,
+      "min_ca_dist": 9.962632019166113
+    },
+    "tmpnn_d_epi_stab": 0.4178
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 3.905000000000026,
+    "best_at_16": 6.600000000000026,
+    "best_at_24": 9.31999999999988,
+    "best_muts": [
+      "D35R",
+      "D38R",
+      "E63N",
+      "G78A",
+      "T114E",
+      "C123M",
+      "E197D",
+      "L201K"
+    ],
+    "best_metrics": {
+      "reward": 9.31999999999988,
+      "evoef2_stab": 9.879999999999882,
+      "mpnn_llr": 1.6131487935781479,
+      "hydro_surf": 0.0,
+      "vdw_clash": 3.1200000000000045,
+      "min_ca_dist": 5.002317950665398
+    },
+    "tmpnn_d_epi_stab": 1.8187
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 13.804999999999907,
+    "best_at_16": 13.804999999999907,
+    "best_at_24": 17.870000000000037,
+    "best_muts": [
+      "D38K",
+      "G78A",
+      "C123M",
+      "T140R",
+      "L201P",
+      "A217S",
+      "A237T",
+      "S258E"
+    ],
+    "best_metrics": {
+      "reward": 17.870000000000037,
+      "evoef2_stab": 20.960000000000036,
+      "mpnn_llr": 1.950812578201294,
+      "hydro_surf": 0.0,
+      "vdw_clash": 8.18,
+      "min_ca_dist": 9.732072750421512
+    },
+    "tmpnn_d_epi_stab": 3.3254
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 13.02999999999988,
+    "best_at_16": 14.409999999999854,
+    "best_at_24": 14.409999999999854,
+    "best_muts": [
+      "G78A",
+      "A150R",
+      "L201P",
+      "A217S"
+    ],
+    "best_metrics": {
+      "reward": 14.409999999999854,
+      "evoef2_stab": 14.409999999999854,
+      "mpnn_llr": 1.9689907729625702,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.6899999999999977,
+      "min_ca_dist": 12.651381757189872
+    },
+    "tmpnn_d_epi_stab": 1.4809
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 9.349999999999945,
+    "best_at_16": 12.86000000000001,
+    "best_at_24": 15.1099999999999,
+    "best_muts": [
+      "D35E",
+      "T140R",
+      "A217S",
+      "S258E"
+    ],
+    "best_metrics": {
+      "reward": 15.1099999999999,
+      "evoef2_stab": 15.1099999999999,
+      "mpnn_llr": 1.4902534186840057,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.1000000000000014,
+      "min_ca_dist": 20.024051752955035
+    },
+    "tmpnn_d_epi_stab": 1.3804
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 13.215000000000035,
+    "best_at_16": 18.450000000000045,
+    "best_at_24": 18.450000000000045,
+    "best_muts": [
+      "G78A",
+      "T140R",
+      "A150R",
+      "A217S"
+    ],
+    "best_metrics": {
+      "reward": 18.450000000000045,
+      "evoef2_stab": 18.450000000000045,
+      "mpnn_llr": 1.4141871631145477,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.3200000000000003,
+      "min_ca_dist": 13.131577519688207
+    },
+    "tmpnn_d_epi_stab": 2.0476
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 15.049461177580806,
+    "best_at_16": 15.049461177580806,
+    "best_at_24": 19.364461177580935,
+    "best_muts": [
+      "D35E",
+      "G78A",
+      "T140K",
+      "A150R",
+      "V216I",
+      "S258E"
+    ],
+    "best_metrics": {
+      "reward": 19.364461177580935,
+      "evoef2_stab": 19.49000000000001,
+      "mpnn_llr": 1.1734474301338196,
+      "hydro_surf": 0.08369254827938158,
+      "vdw_clash": 1.6200000000000045,
+      "min_ca_dist": 13.131577519688207
+    },
+    "tmpnn_d_epi_stab": 2.1114
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 10.641266646705208,
+    "best_at_16": 13.859384811902874,
+    "best_at_24": 15.666203280947524,
+    "best_muts": [
+      "D38K",
+      "G78A",
+      "T140R",
+      "A150R",
+      "V159I",
+      "A213R"
+    ],
+    "best_metrics": {
+      "reward": 15.666203280947524,
+      "evoef2_stab": 16.339999999999918,
+      "mpnn_llr": 0.5071932276089987,
+      "hydro_surf": 0.07586447936826017,
+      "vdw_clash": 3.1200000000000045,
+      "min_ca_dist": 11.202586013940957
+    },
+    "tmpnn_d_epi_stab": 2.5946
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 15.299999999999844,
+    "best_at_16": 15.299999999999844,
+    "best_at_24": 16.30446117758099,
+    "best_muts": [
+      "D35Q",
+      "S124E",
+      "T140R",
+      "A150R",
+      "V216I",
+      "S258E"
+    ],
+    "best_metrics": {
+      "reward": 16.30446117758099,
+      "evoef2_stab": 16.430000000000064,
+      "mpnn_llr": 0.8307356834411621,
+      "hydro_surf": 0.08369254827938158,
+      "vdw_clash": 1.4100000000000037,
+      "min_ca_dist": 12.746538146728627
+    },
+    "tmpnn_d_epi_stab": 1.8946
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 10.86818153095543,
+    "best_at_16": 11.434461177580951,
+    "best_at_24": 11.434461177580951,
+    "best_muts": [
+      "D35Q",
+      "G78A",
+      "T140K",
+      "H153K",
+      "L201P",
+      "D209Q",
+      "V216I",
+      "A227E"
+    ],
+    "best_metrics": {
+      "reward": 11.434461177580951,
+      "evoef2_stab": 12.720000000000027,
+      "mpnn_llr": 1.6455334424972534,
+      "hydro_surf": 0.08369254827938158,
+      "vdw_clash": 4.320000000000007,
+      "min_ca_dist": 12.356211337049693
+    },
+    "tmpnn_d_epi_stab": 2.3701
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 19.45000000000001,
+    "best_at_16": 20.259999999999945,
+    "best_at_24": 21.49120328094747,
+    "best_muts": [
+      "D35Q",
+      "G78A",
+      "T140R",
+      "A150R",
+      "V159I",
+      "E197D",
+      "L201P",
+      "A213R"
+    ],
+    "best_metrics": {
+      "reward": 21.49120328094747,
+      "evoef2_stab": 22.899999999999864,
+      "mpnn_llr": 1.023315206170082,
+      "hydro_surf": 0.07586447936826017,
+      "vdw_clash": 4.590000000000003,
+      "min_ca_dist": 8.380702348365482
+    },
+    "tmpnn_d_epi_stab": 2.3728
+  },
+  {
+    "pdb": "1BTL_A",
+    "name": "TEM1_BetaLactamase",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 11.954461177580852,
+    "best_at_16": 22.404461177580792,
+    "best_at_24": 23.39066445852841,
+    "best_muts": [
+      "D35E",
+      "G78A",
+      "T140R",
+      "A150R",
+      "V159I",
+      "L201P",
+      "V216I",
+      "S258E"
+    ],
+    "best_metrics": {
+      "reward": 23.39066445852841,
+      "evoef2_stab": 24.139999999999873,
+      "mpnn_llr": 1.1666557788848877,
+      "hydro_surf": 0.15955702764764174,
+      "vdw_clash": 3.020000000000003,
+      "min_ca_dist": 11.202586013940957
+    },
+    "tmpnn_d_epi_stab": 2.4473
+  }
+]

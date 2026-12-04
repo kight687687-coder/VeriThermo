@@ -1,4 +1,3 @@
-import os
 """Generate and strictly audit Fig. 7 (v3, Nature / BiB restrained editorial edition):
 Atomic-Level Steric-Clash Attribution and Single-Step `lock 3, fix 1` Repair on RNase A (1RTB_A, Mode B).
 
@@ -20,6 +19,8 @@ Atomic-Level Steric-Clash Attribution and Single-Step `lock 3, fix 1` Repair on 
 """
 from __future__ import annotations
 
+import os
+
 import csv
 import json
 import sys
@@ -34,7 +35,7 @@ import numpy as np
 from PIL import Image
 from matplotlib.transforms import ScaledTranslation
 
-SKILL_SCRIPTS = Path(r"C:\Users\26518\.gemini\config\plugins\nature-skills\skills\nature-figure\scripts")
+SKILL_SCRIPTS = Path(r"")
 if str(SKILL_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SKILL_SCRIPTS))
 

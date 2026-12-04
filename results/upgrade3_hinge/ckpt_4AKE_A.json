@@ -1,0 +1,314 @@
+[
+  {
+    "pdb": "4AKE_A",
+    "name": "Adenylate_Kinase",
+    "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 2.9827990397415993,
+    "best_at_16": 2.9827990397415993,
+    "best_at_24": 9.06278892107872,
+    "best_muts": [
+      "A17V",
+      "E98R",
+      "G180E",
+      "S183M"
+    ],
+    "best_metrics": {
+      "reward": 9.06278892107872,
+      "evoef2_stab": 10.830000000000155,
+      "mpnn_llr": 0.7140368223190308,
+      "hydro_surf": 0.6681407192809563,
+      "vdw_clash": 3.530000000000001,
+      "min_ca_dist": 5.127294019879729
+    },
+    "tmpnn_d_epi_stab": 2.5141
+  },
+  {
+    "pdb": "4AKE_A",
+    "name": "Adenylate_Kinase",
+    "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 7.160000000000082,
+    "best_at_16": 10.5,
+    "best_at_24": 10.5,
+    "best_muts": [
+      "V64L",
+      "P91E",
+      "V169Q",
+      "G180Q"
+    ],
+    "best_metrics": {
+      "reward": 10.5,
+      "evoef2_stab": 10.5,
+      "mpnn_llr": 1.5738340020179749,
+      "hydro_surf": 0.0,
+      "vdw_clash": -5.780000000000001,
+      "min_ca_dist": 11.938245209766986
+    },
+    "tmpnn_d_epi_stab": 1.0128
+  },
+  {
+    "pdb": "4AKE_A",
+    "name": "Adenylate_Kinase",
+    "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 8.061775755195493,
+    "best_at_16": 10.230000000000018,
+    "best_at_24": 10.720630470737639,
+    "best_muts": [
+      "P91E",
+      "V169R",
+      "G180E",
+      "V205I"
+    ],
+    "best_metrics": {
+      "reward": 10.720630470737639,
+      "evoef2_stab": 10.730000000000018,
+      "mpnn_llr": 1.6408236622810364,
+      "hydro_surf": 0.006246352841585771,
+      "vdw_clash": -2.3400000000000034,
+      "min_ca_dist": 13.01504438087835
+    },
+    "tmpnn_d_epi_stab": 1.4652
+  },
+  {
+    "pdb": "4AKE_A",
+    "name": "Adenylate_Kinase",
+    "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 13.420000000000073,
+    "best_at_16": 13.730000000000018,
+    "best_at_24": 16.309999999999945,
+    "best_muts": [
+      "D94Q",
+      "T163E",
+      "V169A",
+      "S183R"
+    ],
+    "best_metrics": {
+      "reward": 16.309999999999945,
+      "evoef2_stab": 16.309999999999945,
+      "mpnn_llr": 1.6408568620681763,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.539999999999992,
+      "min_ca_dist": 10.2628707490551
+    },
+    "tmpnn_d_epi_stab": 2.2035
+  },
+  {
+    "pdb": "4AKE_A",
+    "name": "Adenylate_Kinase",
+    "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 2.9827990397415993,
+    "best_at_16": 2.9827990397415993,
+    "best_at_24": 7.826295183781891,
+    "best_muts": [
+      "D94R",
+      "H172R",
+      "G180E",
+      "S183M"
+    ],
+    "best_metrics": {
+      "reward": 7.826295183781891,
+      "evoef2_stab": 8.660000000000082,
+      "mpnn_llr": 1.1647506058216095,
+      "hydro_surf": 0.5558032108121269,
+      "vdw_clash": 1.7099999999999795,
+      "min_ca_dist": 5.127294019879729
+    },
+    "tmpnn_d_epi_stab": 2.5193
+  },
+  {
+    "pdb": "4AKE_A",
+    "name": "Adenylate_Kinase",
+    "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 6.38047612936552,
+    "best_at_16": 12.0,
+    "best_at_24": 13.309999999999945,
+    "best_muts": [
+      "P91K",
+      "P128K",
+      "V169E",
+      "S183Q"
+    ],
+    "best_metrics": {
+      "reward": 13.309999999999945,
+      "evoef2_stab": 13.309999999999945,
+      "mpnn_llr": 2.0854877829551697,
+      "hydro_surf": 0.0,
+      "vdw_clash": -9.670000000000016,
+      "min_ca_dist": 15.511707269851632
+    },
+    "tmpnn_d_epi_stab": 1.8483
+  },
+  {
+    "pdb": "4AKE_A",
+    "name": "Adenylate_Kinase",
+    "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 13.430000000000064,
+    "best_at_16": 13.430000000000064,
+    "best_at_24": 13.430000000000064,
+    "best_muts": [
+      "S41E",
+      "L58R",
+      "P91K",
+      "G180R"
+    ],
+    "best_metrics": {
+      "reward": 13.430000000000064,
+      "evoef2_stab": 13.430000000000064,
+      "mpnn_llr": 1.3284085094928741,
+      "hydro_surf": 0.0,
+      "vdw_clash": -3.9099999999999966,
+      "min_ca_dist": 13.01504438087835
+    },
+    "tmpnn_d_epi_stab": 0.7768
+  },
+  {
+    "pdb": "4AKE_A",
+    "name": "Adenylate_Kinase",
+    "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 5.8631377650544545,
+    "best_at_16": 13.009999999999991,
+    "best_at_24": 13.009999999999991,
+    "best_muts": [
+      "L58K",
+      "D94Q",
+      "V169E",
+      "G180E"
+    ],
+    "best_metrics": {
+      "reward": 13.009999999999991,
+      "evoef2_stab": 13.009999999999991,
+      "mpnn_llr": 1.99672532081604,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.12999999999999545,
+      "min_ca_dist": 12.624203979090263
+    },
+    "tmpnn_d_epi_stab": 1.7042
+  },
+  {
+    "pdb": "4AKE_A",
+    "name": "Adenylate_Kinase",
+    "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 2.9827990397415993,
+    "best_at_16": 2.9827990397415993,
+    "best_at_24": 2.9827990397415993,
+    "best_muts": [
+      "T31I",
+      "D94R",
+      "G180E",
+      "S183M"
+    ],
+    "best_metrics": {
+      "reward": 2.9827990397415993,
+      "evoef2_stab": 6.509999999999991,
+      "mpnn_llr": 1.6298221349716187,
+      "hydro_surf": 1.281467306838925,
+      "vdw_clash": 5.210000000000008,
+      "min_ca_dist": 5.127294019879729
+    },
+    "tmpnn_d_epi_stab": 3.2524
+  },
+  {
+    "pdb": "4AKE_A",
+    "name": "Adenylate_Kinase",
+    "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 5.5200000000000955,
+    "best_at_16": 8.909999999999954,
+    "best_at_24": 9.30000000000011,
+    "best_muts": [
+      "A37E",
+      "D94N",
+      "G180Q",
+      "S183E"
+    ],
+    "best_metrics": {
+      "reward": 9.30000000000011,
+      "evoef2_stab": 9.620000000000118,
+      "mpnn_llr": 1.3766453862190247,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.640000000000015,
+      "min_ca_dist": 5.127294019879729
+    },
+    "tmpnn_d_epi_stab": 1.1414
+  },
+  {
+    "pdb": "4AKE_A",
+    "name": "Adenylate_Kinase",
+    "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 7.220000000000027,
+    "best_at_16": 7.220000000000027,
+    "best_at_24": 9.11649373729688,
+    "best_muts": [
+      "A17V",
+      "D94E",
+      "H172K",
+      "S183K"
+    ],
+    "best_metrics": {
+      "reward": 9.11649373729688,
+      "evoef2_stab": 9.860000000000127,
+      "mpnn_llr": 1.5560111999511719,
+      "hydro_surf": 0.11233750846882944,
+      "vdw_clash": 3.1500000000000057,
+      "min_ca_dist": 13.348589465710285
+    },
+    "tmpnn_d_epi_stab": 2.2743
+  },
+  {
+    "pdb": "4AKE_A",
+    "name": "Adenylate_Kinase",
+    "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 7.2999999999999545,
+    "best_at_16": 13.5,
+    "best_at_24": 17.730000000000018,
+    "best_muts": [
+      "L58K",
+      "D94Q",
+      "T163E",
+      "G180E"
+    ],
+    "best_metrics": {
+      "reward": 17.730000000000018,
+      "evoef2_stab": 17.730000000000018,
+      "mpnn_llr": 1.7815334796905518,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.3100000000000023,
+      "min_ca_dist": 12.624203979090263
+    },
+    "tmpnn_d_epi_stab": 1.8462
+  }
+]

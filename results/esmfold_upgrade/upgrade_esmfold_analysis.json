@@ -1,0 +1,1165 @@
+{
+  "main15_summary": {
+    "WT": {
+      "n": 15,
+      "plddt_mean": 92.75,
+      "plddt_sd": 2.58,
+      "rmsd_wt_mean": 0.0,
+      "rmsd_wt_sd": 0.0,
+      "rmsd_wt_median": 0.0,
+      "rmsd_wt_max": 0.0,
+      "rmsd_crys_mean": 1.541,
+      "pass_1p5A": "15/15"
+    },
+    "VeriThermo_Exact_ModeB": {
+      "n": 15,
+      "plddt_mean": 92.56,
+      "plddt_sd": 2.88,
+      "rmsd_wt_mean": 0.613,
+      "rmsd_wt_sd": 1.627,
+      "rmsd_wt_median": 0.155,
+      "rmsd_wt_max": 6.483,
+      "rmsd_crys_mean": 1.2,
+      "pass_1p5A": "14/15"
+    },
+    "VeriThermo_Exact_ModeA": {
+      "n": 15,
+      "plddt_mean": 92.91,
+      "plddt_sd": 2.59,
+      "rmsd_wt_mean": 0.346,
+      "rmsd_wt_sd": 0.659,
+      "rmsd_wt_median": 0.175,
+      "rmsd_wt_max": 2.717,
+      "rmsd_crys_mean": 1.608,
+      "pass_1p5A": "14/15"
+    },
+    "TopK_Stacking_ModeB": {
+      "n": 15,
+      "plddt_mean": 92.63,
+      "plddt_sd": 2.5,
+      "rmsd_wt_mean": 0.373,
+      "rmsd_wt_sd": 0.638,
+      "rmsd_wt_median": 0.196,
+      "rmsd_wt_max": 2.65,
+      "rmsd_crys_mean": 1.614,
+      "pass_1p5A": "14/15"
+    },
+    "Evo_GA_ModeB": {
+      "n": 15,
+      "plddt_mean": 92.6,
+      "plddt_sd": 2.59,
+      "rmsd_wt_mean": 0.709,
+      "rmsd_wt_sd": 2.124,
+      "rmsd_wt_median": 0.132,
+      "rmsd_wt_max": 8.373,
+      "rmsd_crys_mean": 1.075,
+      "pass_1p5A": "14/15"
+    }
+  },
+  "main15_records": [
+    {
+      "pdb": "4LYZ_A",
+      "group": "WT",
+      "plddt": 95.1,
+      "rmsd_wt": 0.0,
+      "rmsd_crys": 0.496
+    },
+    {
+      "pdb": "1BVC_A",
+      "group": "WT",
+      "plddt": 93.48,
+      "rmsd_wt": 0.0,
+      "rmsd_crys": 0.552
+    },
+    {
+      "pdb": "1SNC_A",
+      "group": "WT",
+      "plddt": 94.29,
+      "rmsd_wt": 0.0,
+      "rmsd_crys": 0.53
+    },
+    {
+      "pdb": "1UBQ_A",
+      "group": "WT",
+      "plddt": 90.53,
+      "rmsd_wt": 0.0,
+      "rmsd_crys": 0.837
+    },
+    {
+      "pdb": "2AFG_A",
+      "group": "WT",
+      "plddt": 94.77,
+      "rmsd_wt": 0.0,
+      "rmsd_crys": 0.539
+    },
+    {
+      "pdb": "1CEY_A",
+      "group": "WT",
+      "plddt": 91.1,
+      "rmsd_wt": 0.0,
+      "rmsd_crys": 1.649
+    },
+    {
+      "pdb": "2IFB_A",
+      "group": "WT",
+      "plddt": 92.14,
+      "rmsd_wt": 0.0,
+      "rmsd_crys": 0.387
+    },
+    {
+      "pdb": "1TEN_A",
+      "group": "WT",
+      "plddt": 92.91,
+      "rmsd_wt": 0.0,
+      "rmsd_crys": 0.522
+    },
+    {
+      "pdb": "1RTB_A",
+      "group": "WT",
+      "plddt": 91.57,
+      "rmsd_wt": 0.0,
+      "rmsd_crys": 0.955
+    },
+    {
+      "pdb": "1FKB_A",
+      "group": "WT",
+      "plddt": 94.7,
+      "rmsd_wt": 0.0,
+      "rmsd_crys": 0.508
+    },
+    {
+      "pdb": "2ABD_A",
+      "group": "WT",
+      "plddt": 94.91,
+      "rmsd_wt": 0.0,
+      "rmsd_crys": 2.119
+    },
+    {
+      "pdb": "1XNB_A",
+      "group": "WT",
+      "plddt": 92.68,
+      "rmsd_wt": 0.0,
+      "rmsd_crys": 0.62
+    },
+    {
+      "pdb": "1BTL_A",
+      "group": "WT",
+      "plddt": 94.28,
+      "rmsd_wt": 0.0,
+      "rmsd_crys": 0.626
+    },
+    {
+      "pdb": "1CA2_A",
+      "group": "WT",
+      "plddt": 93.82,
+      "rmsd_wt": 0.0,
+      "rmsd_crys": 0.743
+    },
+    {
+      "pdb": "1PIN_A",
+      "group": "WT",
+      "plddt": 85.05,
+      "rmsd_wt": 0.0,
+      "rmsd_crys": 12.033
+    },
+    {
+      "pdb": "4LYZ_A",
+      "group": "VeriThermo_Exact_ModeB",
+      "plddt": 95.1,
+      "rmsd_wt": 0.114,
+      "rmsd_crys": 0.494
+    },
+    {
+      "pdb": "1BVC_A",
+      "group": "VeriThermo_Exact_ModeB",
+      "plddt": 93.47,
+      "rmsd_wt": 0.097,
+      "rmsd_crys": 0.562
+    },
+    {
+      "pdb": "1SNC_A",
+      "group": "VeriThermo_Exact_ModeB",
+      "plddt": 94.41,
+      "rmsd_wt": 0.325,
+      "rmsd_crys": 0.623
+    },
+    {
+      "pdb": "1UBQ_A",
+      "group": "VeriThermo_Exact_ModeB",
+      "plddt": 90.36,
+      "rmsd_wt": 0.189,
+      "rmsd_crys": 0.935
+    },
+    {
+      "pdb": "2AFG_A",
+      "group": "VeriThermo_Exact_ModeB",
+      "plddt": 94.78,
+      "rmsd_wt": 0.148,
+      "rmsd_crys": 0.558
+    },
+    {
+      "pdb": "1CEY_A",
+      "group": "VeriThermo_Exact_ModeB",
+      "plddt": 88.48,
+      "rmsd_wt": 0.489,
+      "rmsd_crys": 1.542
+    },
+    {
+      "pdb": "2IFB_A",
+      "group": "VeriThermo_Exact_ModeB",
+      "plddt": 92.02,
+      "rmsd_wt": 0.073,
+      "rmsd_crys": 0.398
+    },
+    {
+      "pdb": "1TEN_A",
+      "group": "VeriThermo_Exact_ModeB",
+      "plddt": 93.22,
+      "rmsd_wt": 0.13,
+      "rmsd_crys": 0.513
+    },
+    {
+      "pdb": "1RTB_A",
+      "group": "VeriThermo_Exact_ModeB",
+      "plddt": 91.31,
+      "rmsd_wt": 0.133,
+      "rmsd_crys": 0.939
+    },
+    {
+      "pdb": "1FKB_A",
+      "group": "VeriThermo_Exact_ModeB",
+      "plddt": 94.37,
+      "rmsd_wt": 0.214,
+      "rmsd_crys": 0.508
+    },
+    {
+      "pdb": "2ABD_A",
+      "group": "VeriThermo_Exact_ModeB",
+      "plddt": 94.81,
+      "rmsd_wt": 0.151,
+      "rmsd_crys": 2.146
+    },
+    {
+      "pdb": "1XNB_A",
+      "group": "VeriThermo_Exact_ModeB",
+      "plddt": 93.06,
+      "rmsd_wt": 0.323,
+      "rmsd_crys": 0.537
+    },
+    {
+      "pdb": "1BTL_A",
+      "group": "VeriThermo_Exact_ModeB",
+      "plddt": 94.55,
+      "rmsd_wt": 0.174,
+      "rmsd_crys": 0.586
+    },
+    {
+      "pdb": "1CA2_A",
+      "group": "VeriThermo_Exact_ModeB",
+      "plddt": 93.73,
+      "rmsd_wt": 0.155,
+      "rmsd_crys": 0.743
+    },
+    {
+      "pdb": "1PIN_A",
+      "group": "VeriThermo_Exact_ModeB",
+      "plddt": 84.65,
+      "rmsd_wt": 6.483,
+      "rmsd_crys": 6.915
+    },
+    {
+      "pdb": "4LYZ_A",
+      "group": "VeriThermo_Exact_ModeA",
+      "plddt": 95.15,
+      "rmsd_wt": 0.123,
+      "rmsd_crys": 0.498
+    },
+    {
+      "pdb": "1BVC_A",
+      "group": "VeriThermo_Exact_ModeA",
+      "plddt": 93.74,
+      "rmsd_wt": 0.074,
+      "rmsd_crys": 0.569
+    },
+    {
+      "pdb": "1SNC_A",
+      "group": "VeriThermo_Exact_ModeA",
+      "plddt": 94.42,
+      "rmsd_wt": 0.245,
+      "rmsd_crys": 0.584
+    },
+    {
+      "pdb": "1UBQ_A",
+      "group": "VeriThermo_Exact_ModeA",
+      "plddt": 90.41,
+      "rmsd_wt": 0.175,
+      "rmsd_crys": 0.924
+    },
+    {
+      "pdb": "2AFG_A",
+      "group": "VeriThermo_Exact_ModeA",
+      "plddt": 94.87,
+      "rmsd_wt": 0.19,
+      "rmsd_crys": 0.531
+    },
+    {
+      "pdb": "1CEY_A",
+      "group": "VeriThermo_Exact_ModeA",
+      "plddt": 91.71,
+      "rmsd_wt": 0.211,
+      "rmsd_crys": 1.705
+    },
+    {
+      "pdb": "2IFB_A",
+      "group": "VeriThermo_Exact_ModeA",
+      "plddt": 92.34,
+      "rmsd_wt": 0.315,
+      "rmsd_crys": 0.5
+    },
+    {
+      "pdb": "1TEN_A",
+      "group": "VeriThermo_Exact_ModeA",
+      "plddt": 93.39,
+      "rmsd_wt": 0.127,
+      "rmsd_crys": 0.521
+    },
+    {
+      "pdb": "1RTB_A",
+      "group": "VeriThermo_Exact_ModeA",
+      "plddt": 91.56,
+      "rmsd_wt": 0.144,
+      "rmsd_crys": 0.935
+    },
+    {
+      "pdb": "1FKB_A",
+      "group": "VeriThermo_Exact_ModeA",
+      "plddt": 94.64,
+      "rmsd_wt": 0.178,
+      "rmsd_crys": 0.486
+    },
+    {
+      "pdb": "2ABD_A",
+      "group": "VeriThermo_Exact_ModeA",
+      "plddt": 94.5,
+      "rmsd_wt": 0.103,
+      "rmsd_crys": 2.132
+    },
+    {
+      "pdb": "1XNB_A",
+      "group": "VeriThermo_Exact_ModeA",
+      "plddt": 93.64,
+      "rmsd_wt": 0.28,
+      "rmsd_crys": 0.698
+    },
+    {
+      "pdb": "1BTL_A",
+      "group": "VeriThermo_Exact_ModeA",
+      "plddt": 94.57,
+      "rmsd_wt": 0.166,
+      "rmsd_crys": 0.586
+    },
+    {
+      "pdb": "1CA2_A",
+      "group": "VeriThermo_Exact_ModeA",
+      "plddt": 93.65,
+      "rmsd_wt": 0.137,
+      "rmsd_crys": 0.761
+    },
+    {
+      "pdb": "1PIN_A",
+      "group": "VeriThermo_Exact_ModeA",
+      "plddt": 84.99,
+      "rmsd_wt": 2.717,
+      "rmsd_crys": 12.692
+    },
+    {
+      "pdb": "4LYZ_A",
+      "group": "TopK_Stacking_ModeB",
+      "plddt": 95.12,
+      "rmsd_wt": 0.101,
+      "rmsd_crys": 0.499
+    },
+    {
+      "pdb": "1BVC_A",
+      "group": "TopK_Stacking_ModeB",
+      "plddt": 93.41,
+      "rmsd_wt": 0.149,
+      "rmsd_crys": 0.589
+    },
+    {
+      "pdb": "1SNC_A",
+      "group": "TopK_Stacking_ModeB",
+      "plddt": 94.45,
+      "rmsd_wt": 0.246,
+      "rmsd_crys": 0.591
+    },
+    {
+      "pdb": "1UBQ_A",
+      "group": "TopK_Stacking_ModeB",
+      "plddt": 90.17,
+      "rmsd_wt": 0.528,
+      "rmsd_crys": 1.152
+    },
+    {
+      "pdb": "2AFG_A",
+      "group": "TopK_Stacking_ModeB",
+      "plddt": 94.69,
+      "rmsd_wt": 0.115,
+      "rmsd_crys": 0.512
+    },
+    {
+      "pdb": "1CEY_A",
+      "group": "TopK_Stacking_ModeB",
+      "plddt": 91.07,
+      "rmsd_wt": 0.2,
+      "rmsd_crys": 1.687
+    },
+    {
+      "pdb": "2IFB_A",
+      "group": "TopK_Stacking_ModeB",
+      "plddt": 92.02,
+      "rmsd_wt": 0.156,
+      "rmsd_crys": 0.393
+    },
+    {
+      "pdb": "1TEN_A",
+      "group": "TopK_Stacking_ModeB",
+      "plddt": 93.07,
+      "rmsd_wt": 0.152,
+      "rmsd_crys": 0.545
+    },
+    {
+      "pdb": "1RTB_A",
+      "group": "TopK_Stacking_ModeB",
+      "plddt": 91.34,
+      "rmsd_wt": 0.195,
+      "rmsd_crys": 0.94
+    },
+    {
+      "pdb": "1FKB_A",
+      "group": "TopK_Stacking_ModeB",
+      "plddt": 94.38,
+      "rmsd_wt": 0.196,
+      "rmsd_crys": 0.494
+    },
+    {
+      "pdb": "2ABD_A",
+      "group": "TopK_Stacking_ModeB",
+      "plddt": 93.84,
+      "rmsd_wt": 0.207,
+      "rmsd_crys": 2.191
+    },
+    {
+      "pdb": "1XNB_A",
+      "group": "TopK_Stacking_ModeB",
+      "plddt": 93.03,
+      "rmsd_wt": 0.322,
+      "rmsd_crys": 0.593
+    },
+    {
+      "pdb": "1BTL_A",
+      "group": "TopK_Stacking_ModeB",
+      "plddt": 93.67,
+      "rmsd_wt": 0.223,
+      "rmsd_crys": 0.636
+    },
+    {
+      "pdb": "1CA2_A",
+      "group": "TopK_Stacking_ModeB",
+      "plddt": 93.93,
+      "rmsd_wt": 0.163,
+      "rmsd_crys": 0.72
+    },
+    {
+      "pdb": "1PIN_A",
+      "group": "TopK_Stacking_ModeB",
+      "plddt": 85.2,
+      "rmsd_wt": 2.65,
+      "rmsd_crys": 12.669
+    },
+    {
+      "pdb": "4LYZ_A",
+      "group": "Evo_GA_ModeB",
+      "plddt": 94.95,
+      "rmsd_wt": 0.176,
+      "rmsd_crys": 0.502
+    },
+    {
+      "pdb": "1BVC_A",
+      "group": "Evo_GA_ModeB",
+      "plddt": 93.53,
+      "rmsd_wt": 0.069,
+      "rmsd_crys": 0.572
+    },
+    {
+      "pdb": "1SNC_A",
+      "group": "Evo_GA_ModeB",
+      "plddt": 94.18,
+      "rmsd_wt": 0.278,
+      "rmsd_crys": 0.573
+    },
+    {
+      "pdb": "1UBQ_A",
+      "group": "Evo_GA_ModeB",
+      "plddt": 90.42,
+      "rmsd_wt": 0.076,
+      "rmsd_crys": 0.843
+    },
+    {
+      "pdb": "2AFG_A",
+      "group": "Evo_GA_ModeB",
+      "plddt": 94.74,
+      "rmsd_wt": 0.062,
+      "rmsd_crys": 0.539
+    },
+    {
+      "pdb": "1CEY_A",
+      "group": "Evo_GA_ModeB",
+      "plddt": 90.75,
+      "rmsd_wt": 0.132,
+      "rmsd_crys": 1.667
+    },
+    {
+      "pdb": "2IFB_A",
+      "group": "Evo_GA_ModeB",
+      "plddt": 91.33,
+      "rmsd_wt": 0.138,
+      "rmsd_crys": 0.432
+    },
+    {
+      "pdb": "1TEN_A",
+      "group": "Evo_GA_ModeB",
+      "plddt": 92.64,
+      "rmsd_wt": 0.07,
+      "rmsd_crys": 0.528
+    },
+    {
+      "pdb": "1RTB_A",
+      "group": "Evo_GA_ModeB",
+      "plddt": 91.86,
+      "rmsd_wt": 0.105,
+      "rmsd_crys": 0.992
+    },
+    {
+      "pdb": "1FKB_A",
+      "group": "Evo_GA_ModeB",
+      "plddt": 94.3,
+      "rmsd_wt": 0.09,
+      "rmsd_crys": 0.532
+    },
+    {
+      "pdb": "2ABD_A",
+      "group": "Evo_GA_ModeB",
+      "plddt": 94.34,
+      "rmsd_wt": 0.179,
+      "rmsd_crys": 2.169
+    },
+    {
+      "pdb": "1XNB_A",
+      "group": "Evo_GA_ModeB",
+      "plddt": 92.86,
+      "rmsd_wt": 0.216,
+      "rmsd_crys": 0.647
+    },
+    {
+      "pdb": "1BTL_A",
+      "group": "Evo_GA_ModeB",
+      "plddt": 94.36,
+      "rmsd_wt": 0.123,
+      "rmsd_crys": 0.593
+    },
+    {
+      "pdb": "1CA2_A",
+      "group": "Evo_GA_ModeB",
+      "plddt": 93.85,
+      "rmsd_wt": 0.547,
+      "rmsd_crys": 0.514
+    },
+    {
+      "pdb": "1PIN_A",
+      "group": "Evo_GA_ModeB",
+      "plddt": 84.86,
+      "rmsd_wt": 8.373,
+      "rmsd_crys": 5.016
+    }
+  ],
+  "hinge_summary": {
+    "WT": {
+      "n": 8,
+      "plddt_mean": 88.82,
+      "rmsd_global_mean": 0.0,
+      "rmsd_global_median": 0.0,
+      "rmsd_global_max": 0.0,
+      "centroid_shift_mean": 0.0,
+      "centroid_shift_max": 0.0,
+      "pass_1p5A": "8/8",
+      "pass_2p0A": "8/8"
+    },
+    "M1_TopK_Stacking": {
+      "n": 8,
+      "plddt_mean": 89.16,
+      "rmsd_global_mean": 0.644,
+      "rmsd_global_median": 0.403,
+      "rmsd_global_max": 2.406,
+      "centroid_shift_mean": 1.645,
+      "centroid_shift_max": 7.509,
+      "pass_1p5A": "7/8",
+      "pass_2p0A": "7/8"
+    },
+    "M3_Evo_GA": {
+      "n": 8,
+      "plddt_mean": 89.17,
+      "rmsd_global_mean": 0.811,
+      "rmsd_global_median": 0.238,
+      "rmsd_global_max": 4.055,
+      "centroid_shift_mean": 1.921,
+      "centroid_shift_max": 10.484,
+      "pass_1p5A": "7/8",
+      "pass_2p0A": "7/8"
+    },
+    "M6_PLM_MCMC": {
+      "n": 8,
+      "plddt_mean": 89.31,
+      "rmsd_global_mean": 0.539,
+      "rmsd_global_median": 0.208,
+      "rmsd_global_max": 2.355,
+      "centroid_shift_mean": 1.465,
+      "centroid_shift_max": 6.943,
+      "pass_1p5A": "7/8",
+      "pass_2p0A": "7/8"
+    },
+    "M5_VeriThermo_Exact": {
+      "n": 8,
+      "plddt_mean": 88.55,
+      "rmsd_global_mean": 1.032,
+      "rmsd_global_median": 0.44,
+      "rmsd_global_max": 5.527,
+      "centroid_shift_mean": 2.499,
+      "centroid_shift_max": 14.674,
+      "pass_1p5A": "7/8",
+      "pass_2p0A": "7/8"
+    }
+  },
+  "hinge_records": [
+    {
+      "pdb": "1PIN_A",
+      "name": "Pin1_PPIase",
+      "cath": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "group": "WT",
+      "plddt": 85.05,
+      "d_plddt": 0.0,
+      "rmsd_global": 0.0,
+      "rmsd_anchor_dom": 0.0,
+      "rmsd_mobile_dom": 0.0,
+      "centroid_shift_A": 0.0,
+      "peak_mobile_disp_A": 0.0
+    },
+    {
+      "pdb": "1PIN_A",
+      "name": "Pin1_PPIase",
+      "cath": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "group": "M1_TopK_Stacking",
+      "plddt": 84.38,
+      "d_plddt": -0.67,
+      "rmsd_global": 2.406,
+      "rmsd_anchor_dom": 0.166,
+      "rmsd_mobile_dom": 0.133,
+      "centroid_shift_A": 7.509,
+      "peak_mobile_disp_A": 14.836
+    },
+    {
+      "pdb": "1PIN_A",
+      "name": "Pin1_PPIase",
+      "cath": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "group": "M3_Evo_GA",
+      "plddt": 84.96,
+      "d_plddt": -0.08,
+      "rmsd_global": 4.055,
+      "rmsd_anchor_dom": 0.589,
+      "rmsd_mobile_dom": 0.149,
+      "centroid_shift_A": 10.484,
+      "peak_mobile_disp_A": 23.512
+    },
+    {
+      "pdb": "1PIN_A",
+      "name": "Pin1_PPIase",
+      "cath": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "group": "M6_PLM_MCMC",
+      "plddt": 85.1,
+      "d_plddt": 0.06,
+      "rmsd_global": 2.355,
+      "rmsd_anchor_dom": 0.195,
+      "rmsd_mobile_dom": 0.109,
+      "centroid_shift_A": 6.943,
+      "peak_mobile_disp_A": 14.254
+    },
+    {
+      "pdb": "1PIN_A",
+      "name": "Pin1_PPIase",
+      "cath": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "group": "M5_VeriThermo_Exact",
+      "plddt": 84.39,
+      "d_plddt": -0.66,
+      "rmsd_global": 5.527,
+      "rmsd_anchor_dom": 0.556,
+      "rmsd_mobile_dom": 0.494,
+      "centroid_shift_A": 14.674,
+      "peak_mobile_disp_A": 30.321
+    },
+    {
+      "pdb": "1CLL_A",
+      "name": "Calmodulin",
+      "cath": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "group": "WT",
+      "plddt": 76.43,
+      "d_plddt": 0.0,
+      "rmsd_global": 0.0,
+      "rmsd_anchor_dom": 0.0,
+      "rmsd_mobile_dom": 0.0,
+      "centroid_shift_A": 0.0,
+      "peak_mobile_disp_A": 0.0
+    },
+    {
+      "pdb": "1CLL_A",
+      "name": "Calmodulin",
+      "cath": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "group": "M1_TopK_Stacking",
+      "plddt": 81.86,
+      "d_plddt": 5.43,
+      "rmsd_global": 0.56,
+      "rmsd_anchor_dom": 0.159,
+      "rmsd_mobile_dom": 0.115,
+      "centroid_shift_A": 1.597,
+      "peak_mobile_disp_A": 2.806
+    },
+    {
+      "pdb": "1CLL_A",
+      "name": "Calmodulin",
+      "cath": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "group": "M3_Evo_GA",
+      "plddt": 80.17,
+      "d_plddt": 3.74,
+      "rmsd_global": 1.251,
+      "rmsd_anchor_dom": 0.253,
+      "rmsd_mobile_dom": 0.198,
+      "centroid_shift_A": 3.14,
+      "peak_mobile_disp_A": 5.387
+    },
+    {
+      "pdb": "1CLL_A",
+      "name": "Calmodulin",
+      "cath": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "group": "M6_PLM_MCMC",
+      "plddt": 81.69,
+      "d_plddt": 5.26,
+      "rmsd_global": 0.975,
+      "rmsd_anchor_dom": 0.334,
+      "rmsd_mobile_dom": 0.167,
+      "centroid_shift_A": 3.505,
+      "peak_mobile_disp_A": 4.846
+    },
+    {
+      "pdb": "1CLL_A",
+      "name": "Calmodulin",
+      "cath": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "group": "M5_VeriThermo_Exact",
+      "plddt": 78.67,
+      "d_plddt": 2.24,
+      "rmsd_global": 0.959,
+      "rmsd_anchor_dom": 0.149,
+      "rmsd_mobile_dom": 0.13,
+      "centroid_shift_A": 2.734,
+      "peak_mobile_disp_A": 5.065
+    },
+    {
+      "pdb": "4AKE_A",
+      "name": "Adenylate_Kinase",
+      "cath": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "group": "WT",
+      "plddt": 90.01,
+      "d_plddt": 0.0,
+      "rmsd_global": 0.0,
+      "rmsd_anchor_dom": 0.0,
+      "rmsd_mobile_dom": 0.0,
+      "centroid_shift_A": 0.0,
+      "peak_mobile_disp_A": 0.0
+    },
+    {
+      "pdb": "4AKE_A",
+      "name": "Adenylate_Kinase",
+      "cath": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "group": "M1_TopK_Stacking",
+      "plddt": 88.93,
+      "d_plddt": -1.09,
+      "rmsd_global": 0.746,
+      "rmsd_anchor_dom": 0.465,
+      "rmsd_mobile_dom": 0.063,
+      "centroid_shift_A": 1.759,
+      "peak_mobile_disp_A": 3.011
+    },
+    {
+      "pdb": "4AKE_A",
+      "name": "Adenylate_Kinase",
+      "cath": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "group": "M3_Evo_GA",
+      "plddt": 89.9,
+      "d_plddt": -0.12,
+      "rmsd_global": 0.191,
+      "rmsd_anchor_dom": 0.093,
+      "rmsd_mobile_dom": 0.111,
+      "centroid_shift_A": 0.405,
+      "peak_mobile_disp_A": 0.856
+    },
+    {
+      "pdb": "4AKE_A",
+      "name": "Adenylate_Kinase",
+      "cath": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "group": "M6_PLM_MCMC",
+      "plddt": 88.9,
+      "d_plddt": -1.12,
+      "rmsd_global": 0.181,
+      "rmsd_anchor_dom": 0.091,
+      "rmsd_mobile_dom": 0.02,
+      "centroid_shift_A": 0.188,
+      "peak_mobile_disp_A": 0.293
+    },
+    {
+      "pdb": "4AKE_A",
+      "name": "Adenylate_Kinase",
+      "cath": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "group": "M5_VeriThermo_Exact",
+      "plddt": 86.09,
+      "d_plddt": -3.92,
+      "rmsd_global": 0.529,
+      "rmsd_anchor_dom": 0.238,
+      "rmsd_mobile_dom": 0.074,
+      "centroid_shift_A": 0.771,
+      "peak_mobile_disp_A": 1.416
+    },
+    {
+      "pdb": "2LAO_A",
+      "name": "LAO_Binding_Protein",
+      "cath": "PBP_VenusFlytrap(3.40.190.10)",
+      "group": "WT",
+      "plddt": 89.27,
+      "d_plddt": 0.0,
+      "rmsd_global": 0.0,
+      "rmsd_anchor_dom": 0.0,
+      "rmsd_mobile_dom": 0.0,
+      "centroid_shift_A": 0.0,
+      "peak_mobile_disp_A": 0.0
+    },
+    {
+      "pdb": "2LAO_A",
+      "name": "LAO_Binding_Protein",
+      "cath": "PBP_VenusFlytrap(3.40.190.10)",
+      "group": "M1_TopK_Stacking",
+      "plddt": 89.72,
+      "d_plddt": 0.45,
+      "rmsd_global": 0.321,
+      "rmsd_anchor_dom": 0.08,
+      "rmsd_mobile_dom": 0.059,
+      "centroid_shift_A": 0.864,
+      "peak_mobile_disp_A": 1.53
+    },
+    {
+      "pdb": "2LAO_A",
+      "name": "LAO_Binding_Protein",
+      "cath": "PBP_VenusFlytrap(3.40.190.10)",
+      "group": "M3_Evo_GA",
+      "plddt": 89.33,
+      "d_plddt": 0.06,
+      "rmsd_global": 0.286,
+      "rmsd_anchor_dom": 0.039,
+      "rmsd_mobile_dom": 0.094,
+      "centroid_shift_A": 0.589,
+      "peak_mobile_disp_A": 1.115
+    },
+    {
+      "pdb": "2LAO_A",
+      "name": "LAO_Binding_Protein",
+      "cath": "PBP_VenusFlytrap(3.40.190.10)",
+      "group": "M6_PLM_MCMC",
+      "plddt": 89.39,
+      "d_plddt": 0.12,
+      "rmsd_global": 0.267,
+      "rmsd_anchor_dom": 0.047,
+      "rmsd_mobile_dom": 0.073,
+      "centroid_shift_A": 0.538,
+      "peak_mobile_disp_A": 1.161
+    },
+    {
+      "pdb": "2LAO_A",
+      "name": "LAO_Binding_Protein",
+      "cath": "PBP_VenusFlytrap(3.40.190.10)",
+      "group": "M5_VeriThermo_Exact",
+      "plddt": 89.42,
+      "d_plddt": 0.16,
+      "rmsd_global": 0.51,
+      "rmsd_anchor_dom": 0.056,
+      "rmsd_mobile_dom": 0.178,
+      "centroid_shift_A": 0.854,
+      "peak_mobile_disp_A": 2.465
+    },
+    {
+      "pdb": "1G6N_A",
+      "name": "cAMP_Receptor_CRP",
+      "cath": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "group": "WT",
+      "plddt": 89.89,
+      "d_plddt": 0.0,
+      "rmsd_global": 0.0,
+      "rmsd_anchor_dom": 0.0,
+      "rmsd_mobile_dom": 0.0,
+      "centroid_shift_A": 0.0,
+      "peak_mobile_disp_A": 0.0
+    },
+    {
+      "pdb": "1G6N_A",
+      "name": "cAMP_Receptor_CRP",
+      "cath": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "group": "M1_TopK_Stacking",
+      "plddt": 88.93,
+      "d_plddt": -0.96,
+      "rmsd_global": 0.32,
+      "rmsd_anchor_dom": 0.106,
+      "rmsd_mobile_dom": 0.292,
+      "centroid_shift_A": 0.49,
+      "peak_mobile_disp_A": 1.981
+    },
+    {
+      "pdb": "1G6N_A",
+      "name": "cAMP_Receptor_CRP",
+      "cath": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "group": "M3_Evo_GA",
+      "plddt": 89.19,
+      "d_plddt": -0.7,
+      "rmsd_global": 0.189,
+      "rmsd_anchor_dom": 0.136,
+      "rmsd_mobile_dom": 0.159,
+      "centroid_shift_A": 0.191,
+      "peak_mobile_disp_A": 1.176
+    },
+    {
+      "pdb": "1G6N_A",
+      "name": "cAMP_Receptor_CRP",
+      "cath": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "group": "M6_PLM_MCMC",
+      "plddt": 89.04,
+      "d_plddt": -0.86,
+      "rmsd_global": 0.235,
+      "rmsd_anchor_dom": 0.138,
+      "rmsd_mobile_dom": 0.099,
+      "centroid_shift_A": 0.358,
+      "peak_mobile_disp_A": 0.732
+    },
+    {
+      "pdb": "1G6N_A",
+      "name": "cAMP_Receptor_CRP",
+      "cath": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "group": "M5_VeriThermo_Exact",
+      "plddt": 89.34,
+      "d_plddt": -0.55,
+      "rmsd_global": 0.37,
+      "rmsd_anchor_dom": 0.144,
+      "rmsd_mobile_dom": 0.41,
+      "centroid_shift_A": 0.686,
+      "peak_mobile_disp_A": 1.949
+    },
+    {
+      "pdb": "9PAP_A",
+      "name": "Papain_Protease",
+      "cath": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "group": "WT",
+      "plddt": 94.66,
+      "d_plddt": 0.0,
+      "rmsd_global": 0.0,
+      "rmsd_anchor_dom": 0.0,
+      "rmsd_mobile_dom": 0.0,
+      "centroid_shift_A": 0.0,
+      "peak_mobile_disp_A": 0.0
+    },
+    {
+      "pdb": "9PAP_A",
+      "name": "Papain_Protease",
+      "cath": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "group": "M1_TopK_Stacking",
+      "plddt": 94.4,
+      "d_plddt": -0.26,
+      "rmsd_global": 0.125,
+      "rmsd_anchor_dom": 0.127,
+      "rmsd_mobile_dom": 0.12,
+      "centroid_shift_A": 0.034,
+      "peak_mobile_disp_A": 0.557
+    },
+    {
+      "pdb": "9PAP_A",
+      "name": "Papain_Protease",
+      "cath": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "group": "M3_Evo_GA",
+      "plddt": 94.82,
+      "d_plddt": 0.17,
+      "rmsd_global": 0.054,
+      "rmsd_anchor_dom": 0.044,
+      "rmsd_mobile_dom": 0.055,
+      "centroid_shift_A": 0.049,
+      "peak_mobile_disp_A": 0.282
+    },
+    {
+      "pdb": "9PAP_A",
+      "name": "Papain_Protease",
+      "cath": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "group": "M6_PLM_MCMC",
+      "plddt": 94.86,
+      "d_plddt": 0.2,
+      "rmsd_global": 0.096,
+      "rmsd_anchor_dom": 0.093,
+      "rmsd_mobile_dom": 0.091,
+      "centroid_shift_A": 0.027,
+      "peak_mobile_disp_A": 0.343
+    },
+    {
+      "pdb": "9PAP_A",
+      "name": "Papain_Protease",
+      "cath": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "group": "M5_VeriThermo_Exact",
+      "plddt": 95.2,
+      "d_plddt": 0.54,
+      "rmsd_global": 0.094,
+      "rmsd_anchor_dom": 0.113,
+      "rmsd_mobile_dom": 0.054,
+      "centroid_shift_A": 0.089,
+      "peak_mobile_disp_A": 0.348
+    },
+    {
+      "pdb": "4GCR_A",
+      "name": "GammaB_Crystallin",
+      "cath": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "group": "WT",
+      "plddt": 92.77,
+      "d_plddt": 0.0,
+      "rmsd_global": 0.0,
+      "rmsd_anchor_dom": 0.0,
+      "rmsd_mobile_dom": 0.0,
+      "centroid_shift_A": 0.0,
+      "peak_mobile_disp_A": 0.0
+    },
+    {
+      "pdb": "4GCR_A",
+      "name": "GammaB_Crystallin",
+      "cath": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "group": "M1_TopK_Stacking",
+      "plddt": 92.67,
+      "d_plddt": -0.1,
+      "rmsd_global": 0.188,
+      "rmsd_anchor_dom": 0.115,
+      "rmsd_mobile_dom": 0.071,
+      "centroid_shift_A": 0.445,
+      "peak_mobile_disp_A": 0.948
+    },
+    {
+      "pdb": "4GCR_A",
+      "name": "GammaB_Crystallin",
+      "cath": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "group": "M3_Evo_GA",
+      "plddt": 92.78,
+      "d_plddt": 0.01,
+      "rmsd_global": 0.087,
+      "rmsd_anchor_dom": 0.114,
+      "rmsd_mobile_dom": 0.01,
+      "centroid_shift_A": 0.068,
+      "peak_mobile_disp_A": 0.16
+    },
+    {
+      "pdb": "4GCR_A",
+      "name": "GammaB_Crystallin",
+      "cath": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "group": "M6_PLM_MCMC",
+      "plddt": 92.94,
+      "d_plddt": 0.17,
+      "rmsd_global": 0.102,
+      "rmsd_anchor_dom": 0.118,
+      "rmsd_mobile_dom": 0.064,
+      "centroid_shift_A": 0.096,
+      "peak_mobile_disp_A": 0.242
+    },
+    {
+      "pdb": "4GCR_A",
+      "name": "GammaB_Crystallin",
+      "cath": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "group": "M5_VeriThermo_Exact",
+      "plddt": 92.67,
+      "d_plddt": -0.1,
+      "rmsd_global": 0.079,
+      "rmsd_anchor_dom": 0.08,
+      "rmsd_mobile_dom": 0.066,
+      "centroid_shift_A": 0.055,
+      "peak_mobile_disp_A": 0.33
+    },
+    {
+      "pdb": "1MZP_A",
+      "name": "Ribosomal_L1",
+      "cath": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "group": "WT",
+      "plddt": 92.47,
+      "d_plddt": 0.0,
+      "rmsd_global": 0.0,
+      "rmsd_anchor_dom": 0.0,
+      "rmsd_mobile_dom": 0.0,
+      "centroid_shift_A": 0.0,
+      "peak_mobile_disp_A": 0.0
+    },
+    {
+      "pdb": "1MZP_A",
+      "name": "Ribosomal_L1",
+      "cath": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "group": "M1_TopK_Stacking",
+      "plddt": 92.36,
+      "d_plddt": -0.11,
+      "rmsd_global": 0.485,
+      "rmsd_anchor_dom": 0.513,
+      "rmsd_mobile_dom": 0.262,
+      "centroid_shift_A": 0.46,
+      "peak_mobile_disp_A": 1.421
+    },
+    {
+      "pdb": "1MZP_A",
+      "name": "Ribosomal_L1",
+      "cath": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "group": "M3_Evo_GA",
+      "plddt": 92.19,
+      "d_plddt": -0.28,
+      "rmsd_global": 0.372,
+      "rmsd_anchor_dom": 0.451,
+      "rmsd_mobile_dom": 0.069,
+      "centroid_shift_A": 0.438,
+      "peak_mobile_disp_A": 0.802
+    },
+    {
+      "pdb": "1MZP_A",
+      "name": "Ribosomal_L1",
+      "cath": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "group": "M6_PLM_MCMC",
+      "plddt": 92.52,
+      "d_plddt": 0.05,
+      "rmsd_global": 0.102,
+      "rmsd_anchor_dom": 0.106,
+      "rmsd_mobile_dom": 0.083,
+      "centroid_shift_A": 0.067,
+      "peak_mobile_disp_A": 0.395
+    },
+    {
+      "pdb": "1MZP_A",
+      "name": "Ribosomal_L1",
+      "cath": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "group": "M5_VeriThermo_Exact",
+      "plddt": 92.58,
+      "d_plddt": 0.11,
+      "rmsd_global": 0.187,
+      "rmsd_anchor_dom": 0.208,
+      "rmsd_mobile_dom": 0.129,
+      "centroid_shift_A": 0.129,
+      "peak_mobile_disp_A": 0.475
+    }
+  ]
+}

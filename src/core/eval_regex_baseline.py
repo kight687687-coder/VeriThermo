@@ -1,6 +1,7 @@
-import os
 """Point 2 Audit: Serious Rule/Regex baseline (designed solely from train.json rules) blind-tested on 160 unseen test.json tasks."""
 from __future__ import annotations
+
+import os
 
 import json
 import re

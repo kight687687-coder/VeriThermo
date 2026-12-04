@@ -1,4 +1,3 @@
-import os
 """Phase 4.2: Upgraded Neuro-Symbolic Contract Compiler (1,800 Train + 160 Unseen-Template + 100 Adversarial Free-Form Stress Test).
 
 Compares 4 parsers on BOTH test suites:
@@ -8,6 +7,8 @@ Compares 4 parsers on BOTH test suites:
   4. LoRA-SFT Qwen3-1.7B + Deterministic Python Safety Compiler (saved for end-to-end Phase 4.4!)
 """
 from __future__ import annotations
+
+import os
 
 import json
 import math

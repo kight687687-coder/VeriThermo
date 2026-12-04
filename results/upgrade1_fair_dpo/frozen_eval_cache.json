@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "n": 240,
+    "wall_sec": 372.03,
+    "valid_json_rate": 0.0542,
+    "top1_acc": 0.0,
+    "top2_acc": 0.0125,
+    "mean_reward": -14.624,
+    "mean_delta_reward": -0.294,
+    "mean_regret_vs_oracle": 16.527,
+    "protein_means": {
+      "1BTLA": -29.973,
+      "1BVCA": -14.607,
+      "1CA2A": -16.709,
+      "1CEYA": -6.73,
+      "1FKBA": -10.513,
+      "1PINA": -0.56,
+      "1RTBA": -34.794,
+      "1SNCA": -15.905,
+      "1TENA": -1.027,
+      "1UBQA": 0.154,
+      "1XNBA": -47.837,
+      "2ABDA": -15.474,
+      "2AFGA": -15.647,
+      "2IFBA": -0.831,
+      "4LYZA": -8.906
+    }
+  },
+  "hyb": {
+    "n": 240,
+    "wall_sec": 372.03,
+    "valid_json_rate": 0.0542,
+    "top1_acc": 0.3333,
+    "top2_acc": 0.5833,
+    "mean_reward": -12.899,
+    "mean_delta_reward": 1.431,
+    "mean_regret_vs_oracle": 14.802,
+    "protein_means": {
+      "1BTLA": -7.745,
+      "1BVCA": -9.844,
+      "1CA2A": -7.922,
+      "1CEYA": -4.27,
+      "1FKBA": -5.615,
+      "1PINA": -1.891,
+      "1RTBA": -88.872,
+      "1SNCA": -10.548,
+      "1TENA": -0.775,
+      "1UBQA": 1.663,
+      "1XNBA": -38.673,
+      "2ABDA": -3.899,
+      "2AFGA": -3.894,
+      "2IFBA": 3.048,
+      "4LYZA": -14.244
+    }
+  }
+}

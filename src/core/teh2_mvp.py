@@ -1,6 +1,7 @@
-import os
 """Experiment 1 (MVP): TEH 2.0 vs Strong Baselines on Multi-Point Combinatorial Thermostability Editing (K=4, B=24)."""
 from __future__ import annotations
+
+import os
 
 import json
 import math
@@ -19,7 +20,7 @@ from sklearn.linear_model import BayesianRidge
 ROOT = Path(os.environ.get("VERITHERMO_ROOT", Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(ROOT / "src" / "core"))
 
-from evoef2_wrapper import EvoEF2Oracle, EvoEF2Result
+from evoef2_wrapper import PER_RES_CHANNELS, EvoEF2Oracle, EvoEF2Result
 from neural_priors import (
     AA20,
     AA_VOL,
@@ -34,8 +35,8 @@ from neural_priors import (
 )
 
 PDB_DIR = ROOT / "数据" / "v4_multi" / "pdbs"
-OUT_DIR = ROOT / "results" / "ptmul_calibration"
-CACHE_DIR = ROOT / "results" / "ptmul_calibration" / "evoef2_cache"
+OUT_DIR = ROOT / "结果" / "v4_mvp"
+CACHE_DIR = ROOT / "结果" / "v4_mvp" / "evoef2_cache"
 
 # 5 diverse full-size benchmark proteins (>100 aa, NOT in MegaScale) with canonical catalytic/binding cores
 BENCHMARK_PROTEINS = [
@@ -154,6 +155,60 @@ def valid_k_combo(muts: Sequence[str], k: int) -> bool:
     return len(set(positions)) == k
 
 
+def compute_shell_credit(
+    ctx: ProteinContext,
+    muts: Sequence[str],
+    per_residue_ddg: Optional[Dict[str, Dict[str, float]]],
+    shell_A: float = 5.0,
+    eps_A: float = 0.5,
+) -> Dict[str, Dict[str, float]]:
+    """Exact local 5.0 A heavy-atom contact-shell physical credit assignment.
+
+    Each mutated site i_k receives 100% of its own exact per-residue energy shift
+    Delta E_{i_k}^{(c)} plus inverse-distance-normalized shares of every non-mutated
+    neighbor residue r within d_heavy(i_k, r) <= shell_A. Shared neighbors sum to
+    weight 1 across covering mutated sites (zero double-counting).
+    """
+    credit: Dict[str, Dict[str, float]] = {
+        m: {ch: 0.0 for ch in PER_RES_CHANNELS} for m in muts
+    }
+    if not per_residue_ddg or not muts:
+        return credit
+
+    mut_pos_to_m = {int(m[1:-1]): m for m in muts}
+    mut_idxs = {m: ctx.resnum_to_idx[int(m[1:-1])] for m in muts if int(m[1:-1]) in ctx.resnum_to_idx}
+
+    for r_str, d_map in per_residue_ddg.items():
+        rnum = int(r_str)
+        if rnum in mut_pos_to_m:
+            m_self = mut_pos_to_m[rnum]
+            for ch in PER_RES_CHANNELS:
+                credit[m_self][ch] += float(d_map.get(ch, 0.0))
+            continue
+        r_idx = ctx.resnum_to_idx.get(rnum)
+        if r_idx is None:
+            continue
+        # Find mutated sites whose local heavy-atom contact shell covers residue r
+        cover_inv: List[Tuple[str, float]] = []
+        inv_sum = 0.0
+        for m, m_idx in mut_idxs.items():
+            d_h = float(ctx.heavy_dmat[r_idx, m_idx])
+            if d_h <= shell_A:
+                w_raw = 1.0 / max(d_h, eps_A)
+                cover_inv.append((m, w_raw))
+                inv_sum += w_raw
+        if inv_sum > 0.0:
+            for m, w_raw in cover_inv:
+                w = w_raw / inv_sum
+                for ch in PER_RES_CHANNELS:
+                    credit[m][ch] += w * float(d_map.get(ch, 0.0))
+
+    for m in credit:
+        for ch in PER_RES_CHANNELS:
+            credit[m][ch] = round(credit[m][ch], 5)
+    return credit
+
+
 def eval_batch(
     ctx: ProteinContext,
     oracle: EvoEF2Oracle,
@@ -162,6 +217,7 @@ def eval_batch(
     seen: Set[Tuple[str, ...]],
     history: List[dict],
     budget: int,
+    require_per_residue: bool = True,
 ) -> List[dict]:
     to_eval: List[Tuple[str, ...]] = []
     for muts in candidates:
@@ -174,10 +230,20 @@ def eval_batch(
         to_eval.append(ck)
     if not to_eval:
         return []
-    evo_results = oracle.evaluate_many([list(ck) for ck in to_eval], max_workers=4, use_cache=True)
+    evo_results = oracle.evaluate_many(
+        [list(ck) for ck in to_eval],
+        max_workers=4,
+        use_cache=True,
+        require_per_residue=require_per_residue,
+    )
     new_records = []
     for ck, evo in zip(to_eval, evo_results):
         metrics = compute_objective(ctx, evo, mode)
+        shell_cr = (
+            compute_shell_credit(ctx, list(ck), evo.per_residue_ddg, shell_A=5.0)
+            if (require_per_residue and evo.ok and evo.per_residue_ddg is not None)
+            else None
+        )
         rec = {
             "step": len(history) + 1,
             "muts": list(ck),
@@ -193,6 +259,7 @@ def eval_batch(
                 "ok": evo.ok,
             },
             "metrics": metrics,
+            "shell_credit": shell_cr,
             "tmpnn_add_stab": -mutation_additive_tmpnn_ddg(ctx, list(ck)),
         }
         history.append(rec)
@@ -260,18 +327,19 @@ def _prior_score(it: CandidateItem, mode: str) -> float:
 def run_m2_greedy_local(ctx, oracle, catalog, k, budget, mode, rng):
     """Greedy single-site coordinate ascent (4 neighbors per round) from a strong prior-seeded K-mutant."""
     ranked = sorted(catalog, key=lambda x: -_prior_score(x, mode))
-    top_muts = ranked[:80]
+    top_muts = ranked[: (80 if k <= 4 else max(120, k * 20))]
     seen, history = set(), []
 
     # Round 1: 4 top-prior diverse seeds
     r1 = []
+    seed_pool_len = 24 if k <= 4 else max(60, k * 12)
     for offset in range(4):
-        seed_pool = ranked[:24]
+        seed_pool = ranked[:seed_pool_len]
         order = list(range(len(seed_pool)))
         if offset > 0:
-            head = order[:10]
+            head = order[: max(10, k * 3)]
             rng.shuffle(head)
-            order = head + order[10:]
+            order = head + order[max(10, k * 3) :]
         init_muts, used_pos = [], set()
         for idx_o in order:
             it = seed_pool[idx_o]
@@ -395,17 +463,18 @@ def run_m4_bo_ucb(ctx, oracle, catalog, k, budget, mode, rng):
     """Online BayesianRidge UCB over a 600-candidate combinatorial pool."""
     mut_map = {it.mut: it for it in catalog}
     ranked = sorted(catalog, key=lambda x: -_prior_score(x, mode))
-    top_single = ranked[:70]
+    top_single = ranked[: (70 if k <= 4 else max(120, k * 18))]
 
     # Build candidate pool of 600 distinct K-point combos
     pool_keys = set()
     pool_muts: List[List[str]] = []
     weights = [max(0.05, math.exp(0.5 * _prior_score(it, mode))) for it in top_single]
     tries = 0
+    max_draws = 40 if k <= 4 else max(100, k * 20)
     while len(pool_muts) < 600 and tries < 6000:
         tries += 1
         chosen, used = [], set()
-        for _ in range(40):
+        for _ in range(max_draws):
             it = rng.choices(top_single, weights=weights, k=1)[0]
             if it.pos not in used:
                 chosen.append(it.mut)
@@ -451,24 +520,37 @@ def run_m4_bo_ucb(ctx, oracle, catalog, k, budget, mode, rng):
 # TEH 2.0: Biophysical Microenvironment + Epistasis + Physics Repair
 # ------------------------------------------------------------------
 
+# Optional global multiplier dict for prior-weight sensitivity ablation (default all 1.0)
+PRIOR_WEIGHT_SCALES: Dict[str, float] = {
+    "nat": 1.0,
+    "hydro": 1.0,
+    "bio_pen": 1.0,
+    "epi": 1.0,
+}
+
+
 def _teh2_site_quality(it: CandidateItem, mode: str) -> float:
     """Biophysics-informed single-mutation score inside a microenvironment."""
+    w_bio = PRIOR_WEIGHT_SCALES.get("bio_pen", 1.0)
+    w_nat = PRIOR_WEIGHT_SCALES.get("nat", 1.0)
+    w_hyd = PRIOR_WEIGHT_SCALES.get("hydro", 1.0)
+
     # Never reward breaking a buried polar H-bond anchor with a hydrophobic swap!
     penalty = 0.0
     if it.microenv == "E0_BURIED_POLAR_ANCHOR" and it.mt not in POLAR_AA:
-        penalty += 2.5
+        penalty += 2.5 * w_bio
     if it.breaks_polar:
-        penalty += 1.2
+        penalty += 1.2 * w_bio
     # Penalize huge steric volume jumps in buried core (prone to EvoEF2 vdW clash)
     if it.rasa < 0.20 and it.dvol > 55.0:
-        penalty += 0.025 * (it.dvol - 55.0)
+        penalty += 0.025 * w_bio * (it.dvol - 55.0)
     # Naturalness floor
-    nat_bonus = 0.45 * it.mpnn_llr - 0.8 * max(0.0, -1.0 - it.mpnn_llr)
+    nat_bonus = w_nat * (0.45 * it.mpnn_llr - 0.8 * max(0.0, -1.0 - it.mpnn_llr))
     stab = -it.single_ddg
     if mode == "solubility_preserving":
         # Strongly suppress exposed hydrophobic additions
-        return stab + nat_bonus - 1.8 * it.hydro_surf - penalty
-    return stab + nat_bonus - 0.15 * it.hydro_surf - penalty
+        return stab + nat_bonus - (1.8 * w_hyd) * it.hydro_surf - penalty
+    return stab + nat_bonus - (0.15 * w_hyd) * it.hydro_surf - penalty
 
 
 def _select_microenv_pools(catalog: List[CandidateItem], mode: str) -> Dict[str, List[CandidateItem]]:
@@ -558,13 +640,14 @@ def _assemble_epistasis_safe_hypothesis(
         if close_pairs:
             dpreds = eng.predict_doubles(ctx.pdb_id, ctx.chain, close_pairs)
             epi_adj = defaultdict(float)
+            w_epi = PRIOR_WEIGHT_SCALES.get("epi", 1.0)
             for (c_idx, cm, it), pred_ij in zip(close_map, dpreds):
                 s_cm = mutation_additive_tmpnn_ddg(ctx, [cm])
                 s_it = it.single_ddg
                 # epistasis: pred_ij - (s_cm + s_it); negative = synergistic stabilization, positive = clash/anti-synergy!
                 epi = float(pred_ij) - (s_cm + s_it)
                 # Penalize negative epistasis (positive ddG shift) heavily, reward synergy!
-                epi_adj[c_idx] += -1.5 * epi - 0.6  # slight distance caution
+                epi_adj[c_idx] += w_epi * (-1.5 * epi - 0.6)  # slight distance caution
             for c_idx, adj in epi_adj.items():
                 scored[c_idx][0] += adj
 
@@ -631,11 +714,12 @@ def _diagnose_and_repair(
     mode: str,
     rng: random.Random,
 ) -> Tuple[Optional[List[str]], str]:
-    """Physics-attributed failure diagnosis & targeted single-site repair on parent_rec."""
+    """Exact local 5.0 A contact-shell physical credit assignment & targeted lock-(K-1)-fix-1 repair."""
     evo = parent_rec["evo"]
     met = parent_rec["metrics"]
     muts = list(parent_rec["muts"])
     its = [mut_map[m] for m in muts]
+    sc = parent_rec.get("shell_credit")
 
     # Identify dominant physical failure mode from EvoEF2 energy decomposition + mode constraints
     clash = evo["vdw_clash_ddg"]
@@ -653,22 +737,14 @@ def _diagnose_and_repair(
         target_env = ["E3_SURFACE_POLAR", "E1_CORE_PACKING"]
     elif clash > 1.5:
         diagnosis = "STERIC_CLASH_REPAIR"
-        # Culprit = bulky volume increase (especially in core) or tightest spatial neighbor
-        def clash_suspicion(i):
-            it = its[i]
-            min_d = min(
-                (float(ctx.dmat[it.idx, its[j].idx]) for j in range(k) if j != i),
-                default=99.0,
-            )
-            return max(0.0, it.dvol) * (1.5 - it.rasa) + max(0.0, 9.0 - min_d) * 15.0
-        culprit_idx = max(range(k), key=clash_suspicion)
+        # Exact 3D local contact-shell vdW clash attribution (zero hand-tuned weights)
+        assert sc is not None, "shell_credit must be populated for exact physical attribution"
+        culprit_idx = max(range(k), key=lambda i: sc[muts[i]]["vdw_clash"])
         target_env = ["E2_LOOP_FLEXIBLE", "E3_SURFACE_POLAR", "E4_BOUNDARY_SHELL"]
     elif hb_el > 1.0:
         diagnosis = "HBOND_ELECTRO_REPAIR"
-        def polar_suspicion(i):
-            it = its[i]
-            return (2.0 if it.breaks_polar else 0.0) + (1.0 if it.wt in POLAR_AA else 0.0) - it.rasa
-        culprit_idx = max(range(k), key=polar_suspicion)
+        assert sc is not None, "shell_credit must be populated for exact physical attribution"
+        culprit_idx = max(range(k), key=lambda i: sc[muts[i]]["hbond"] + sc[muts[i]]["electr"])
         target_env = ["E1_CORE_PACKING", "E3_SURFACE_POLAR", "E4_BOUNDARY_SHELL"]
     elif llr < -0.6:
         diagnosis = "NATURALNESS_REPAIR"
@@ -676,24 +752,24 @@ def _diagnose_and_repair(
         target_env = ["ALL_SAFE"]
     elif rot > 1.5:
         diagnosis = "ROTAMER_STRAIN_REPAIR"
-        culprit_idx = max(range(k), key=lambda i: its[i].dvol)
+        assert sc is not None, "shell_credit must be populated for exact physical attribution"
+        culprit_idx = max(range(k), key=lambda i: sc[muts[i]]["rotamer"])
         target_env = ["E3_SURFACE_POLAR", "E2_LOOP_FLEXIBLE"]
     else:
-        # No severe physical defect -> lock the (k-1) strongest-evidence anchor mutations and upgrade the weakest link!
+        # No severe physical defect -> lock the (K-1) strongest-evidence anchors combining exact local 3D stabilization
+        # (-Delta E_shell^total) and structural prior quality (prevents rigid-backbone EvoEF2 overfitting), upgrading the weakest link
         diagnosis = "ANCHOR_LOCK_UPGRADE"
-        def empirical_strength(i):
-            m = muts[i]
-            hist_vals = mut_credit.get(m, [])
-            emp = float(np.mean(hist_vals)) if hist_vals else 0.0
-            return 0.6 * emp + 0.4 * _teh2_site_quality(its[i], mode)
-        culprit_idx = min(range(k), key=empirical_strength)
+        assert sc is not None, "shell_credit must be populated for exact physical attribution"
+        culprit_idx = min(
+            range(k),
+            key=lambda i: (-sc[muts[i]]["total"]) + _teh2_site_quality(its[i], mode),
+        )
         target_env = ["ALL_SAFE", "E1_CORE_PACKING", "E4_BOUNDARY_SHELL", "E3_SURFACE_POLAR"]
 
     locked = [muts[i] for i in range(k) if i != culprit_idx]
     culprit_mut = muts[culprit_idx]
     local_excl = set(bad_muts) | {culprit_mut}
 
-    # For STERIC_CLASH_REPAIR, also try smaller-volume alternative at the same or different site
     cand = _assemble_epistasis_safe_hypothesis(
         ctx, eng, pools, target_env, k, mode, rng,
         min_sep_A=8.5 if diagnosis == "STERIC_CLASH_REPAIR" else 8.0,

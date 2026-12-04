@@ -1,0 +1,308 @@
+diff --git a/src/Main.cpp b/src/Main.cpp
+index 8cc2521..08511cc 100644
+--- a/src/Main.cpp
++++ b/src/Main.cpp
+@@ -111,6 +111,7 @@ int TOT_SEQ_LEN=1;
+ //user specified rotamer library
+ BOOL FLAG_USER_ROTLIB=FALSE;
+ char USER_ROTLIB_NAME[MAX_LENGTH_FILE_NAME+1]="";
++BOOL FLAG_PER_RESIDUE=FALSE;
+ 
+ //options supported in EvoDesign
+ const char* short_opts = "hv";
+@@ -135,6 +136,7 @@ struct option long_opts[] = {
+   {"wwrite",       required_argument,  NULL, 22},
+   {"wildtype_only", required_argument, NULL, 23},
+   {"rotlib",       required_argument,  NULL, 24},
++  {"per_residue",  no_argument,        NULL, 25},
+   {NULL,            no_argument,       NULL, 0}
+ };
+ 
+@@ -371,6 +373,9 @@ int main(int argc, char* argv[]){
+         FLAG_USER_ROTLIB=TRUE;
+         strcpy(USER_ROTLIB_NAME,optarg);
+         break;
++      case 25:
++        FLAG_PER_RESIDUE=TRUE;
++        break;
+       default:
+         char errMsg[MAX_LENGTH_ERR_MSG+1];
+         sprintf(errMsg, "in file %s function %s() line %d, unknown option, EVOEF exits", __FILE__, __FUNCTION__, __LINE__);
+diff --git a/src/ProgramFunction.cpp b/src/ProgramFunction.cpp
+index f76d0cf..7422ee5 100644
+--- a/src/ProgramFunction.cpp
++++ b/src/ProgramFunction.cpp
+@@ -21,6 +21,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ #include "RotamerOptimizer.h"
+ #include <string.h>
+ #include <ctype.h>
++#include <stdlib.h>
+ 
+ extern BOOL FLAG_MONOMER;
+ extern BOOL FLAG_PPI;
+@@ -29,6 +30,44 @@ extern BOOL FLAG_PROT_LIG;
+ 
+ extern BOOL FLAG_ADD_CRYSTAL_ROT;
+ extern BOOL FLAG_EXPAND_HYDROXYL_ROT;
++extern BOOL FLAG_PER_RESIDUE;
++
++static void PrintPerResidueEnergies(Structure *pStructure, double *resTermsFlat, int *chainOffsets, const double *globalWeighted){
++  auto sum_channels = [](const double *e, double &tot, double &clash, double &pack, double &hb, double &el, double &dp, double &dh, double &rot){
++    tot = e[0];
++    clash = e[22] + e[32] + e[52];
++    pack  = e[21] + e[31] + e[51];
++    hb = e[26] + e[27] + e[28]
++       + e[41] + e[42] + e[43] + e[44] + e[45] + e[46] + e[47] + e[48] + e[49]
++       + e[61] + e[62] + e[63] + e[64] + e[65] + e[66] + e[67] + e[68] + e[69];
++    el = e[23] + e[33] + e[53];
++    dp = e[24] + e[34] + e[54];
++    dh = e[25] + e[35] + e[55];
++    rot = e[92] + e[93];
++  };
++  double g_tot, g_clash, g_pack, g_hb, g_el, g_dp, g_dh, g_rot;
++  sum_channels(globalWeighted, g_tot, g_clash, g_pack, g_hb, g_el, g_dp, g_dh, g_rot);
++  printf("PER_RESIDUE_ENERGY_START\n");
++  printf("GLOBAL_EXACT total=%.6f vdw_clash=%.6f vdw_pack=%.6f hbond=%.6f electr=%.6f desolv_polar=%.6f desolv_hydro=%.6f rotamer=%.6f\n",
++         g_tot, g_clash, g_pack, g_hb, g_el, g_dp, g_dh, g_rot);
++  for(int i = 0; i < StructureGetChainCount(pStructure); i++){
++    Chain *pChainI = StructureGetChain(pStructure, i);
++    const char *cname = ChainGetName(pChainI);
++    for(int ir = 0; ir < ChainGetResidueCount(pChainI); ir++){
++      Residue *pResIR = ChainGetResidue(pChainI, ir);
++      int gid = chainOffsets[i] + ir;
++      double *e = resTermsFlat + (size_t)gid * MAX_EVOEF_ENERGY_TERM_NUM;
++      e[0] = 0.0;
++      EnergyTermWeighting(e);
++      double tot, clash, pack, hb, el, dp, dh, rot;
++      sum_channels(e, tot, clash, pack, hb, el, dp, dh, rot);
++      printf("RES %s %d %s total=%.6f vdw_clash=%.6f vdw_pack=%.6f hbond=%.6f electr=%.6f desolv_polar=%.6f desolv_hydro=%.6f rotamer=%.6f\n",
++             cname, ResidueGetPosInChain(pResIR), ResidueGetName(pResIR),
++             tot, clash, pack, hb, el, dp, dh, rot);
++    }
++  }
++  printf("PER_RESIDUE_ENERGY_END\n");
++}
+ 
+ 
+ int EVOEF_help(){
+@@ -168,29 +207,76 @@ int EVOEF_ComputeChainStability(Structure *pStructure, int chainIndex, double *e
+ int EVOEF_ComputeStability(Structure *pStructure,AAppTable* pAAppTable,RamaTable* pRama,double energyTerms[MAX_EVOEF_ENERGY_TERM_NUM]){
+   //EnergyTermInitialize(energyTerms);
+   int aas[20]={0}; //ACDEFGHIKLMNPQRSTVWY, only for regular amino acid
+-  //StructureGetAminoAcidComposition(pStructure, aas);
+-  // if the structure is composed of several chains, the residue position could be different in the whole structure from that in the separate chain
+-  //StructureComputeResiduePosition(pStructure);
+-  for(int i = 0; i < StructureGetChainCount(pStructure); i++){
++  int nChains = StructureGetChainCount(pStructure);
++  int *chainOffsets = NULL;
++  double *resTermsFlat = NULL;
++  if(FLAG_PER_RESIDUE == TRUE){
++    chainOffsets = (int*)calloc((size_t)(nChains + 1), sizeof(int));
++    int totalRes = 0;
++    for(int ci = 0; ci < nChains; ci++){
++      chainOffsets[ci] = totalRes;
++      totalRes += ChainGetResidueCount(StructureGetChain(pStructure, ci));
++    }
++    resTermsFlat = (double*)calloc((size_t)totalRes * MAX_EVOEF_ENERGY_TERM_NUM, sizeof(double));
++  }
++  for(int i = 0; i < nChains; i++){
+     Chain *pChainI = StructureGetChain(pStructure,i);
+     for(int ir = 0; ir < ChainGetResidueCount(pChainI); ir++){
+       Residue *pResIR = ChainGetResidue(pChainI,ir);
+-      double refer=0.0;
+-      EVOEF_AminoAcidReferenceEnergy(pResIR->name, energyTerms);
+-      EVOEF_EnergyResidueIntraEnergy(pResIR,energyTerms);
+-      //amino acid propensity and ramachandran energy
+-      //backbone independent, no dunbrack energy
+-      AminoAcidPropensityAndRamachandranEnergy(pResIR,pAAppTable,pRama,energyTerms);
+-      for(int is = ir+1; is < ChainGetResidueCount(pChainI); is++){
+-        Residue *pResIS = ChainGetResidue(pChainI,is);
+-        if(is==ir+1) EVOEF_EnergyResidueAndNextResidue(pResIR,pResIS,energyTerms);
+-        else EVOEF_EnergyResidueAndOtherResidueSameChain(pResIR,pResIS,energyTerms);
+-      }
+-      for(int k = i+1; k < StructureGetChainCount(pStructure); k++){
+-        Chain *pChainK = StructureGetChain(pStructure,k);
+-        for(int ks = 0; ks < ChainGetResidueCount(pChainK); ks++){
+-          Residue *pResKS = ChainGetResidue(pChainK,ks);
+-          EVOEF_EnergyResidueAndOtherResidueDifferentChain(pResIR,pResKS,energyTerms);
++      if(FLAG_PER_RESIDUE == TRUE){
++        int gidI = chainOffsets[i] + ir;
++        double *eI = resTermsFlat + (size_t)gidI * MAX_EVOEF_ENERGY_TERM_NUM;
++        double selfT[MAX_EVOEF_ENERGY_TERM_NUM] = {0};
++        EVOEF_AminoAcidReferenceEnergy(pResIR->name, selfT);
++        EVOEF_EnergyResidueIntraEnergy(pResIR, selfT);
++        AminoAcidPropensityAndRamachandranEnergy(pResIR, pAAppTable, pRama, selfT);
++        for(int t = 1; t < MAX_EVOEF_ENERGY_TERM_NUM; t++){
++          energyTerms[t] += selfT[t];
++          eI[t] += selfT[t];
++        }
++        for(int is = ir+1; is < ChainGetResidueCount(pChainI); is++){
++          Residue *pResIS = ChainGetResidue(pChainI,is);
++          double pairT[MAX_EVOEF_ENERGY_TERM_NUM] = {0};
++          if(is==ir+1) EVOEF_EnergyResidueAndNextResidue(pResIR, pResIS, pairT);
++          else EVOEF_EnergyResidueAndOtherResidueSameChain(pResIR, pResIS, pairT);
++          int gidS = chainOffsets[i] + is;
++          double *eS = resTermsFlat + (size_t)gidS * MAX_EVOEF_ENERGY_TERM_NUM;
++          for(int t = 1; t < MAX_EVOEF_ENERGY_TERM_NUM; t++){
++            energyTerms[t] += pairT[t];
++            eI[t] += 0.5 * pairT[t];
++            eS[t] += 0.5 * pairT[t];
++          }
++        }
++        for(int k = i+1; k < nChains; k++){
++          Chain *pChainK = StructureGetChain(pStructure,k);
++          for(int ks = 0; ks < ChainGetResidueCount(pChainK); ks++){
++            Residue *pResKS = ChainGetResidue(pChainK,ks);
++            double pairT[MAX_EVOEF_ENERGY_TERM_NUM] = {0};
++            EVOEF_EnergyResidueAndOtherResidueDifferentChain(pResIR, pResKS, pairT);
++            int gidK = chainOffsets[k] + ks;
++            double *eK = resTermsFlat + (size_t)gidK * MAX_EVOEF_ENERGY_TERM_NUM;
++            for(int t = 1; t < MAX_EVOEF_ENERGY_TERM_NUM; t++){
++              energyTerms[t] += pairT[t];
++              eI[t] += 0.5 * pairT[t];
++              eK[t] += 0.5 * pairT[t];
++            }
++          }
++        }
++      } else {
++        EVOEF_AminoAcidReferenceEnergy(pResIR->name, energyTerms);
++        EVOEF_EnergyResidueIntraEnergy(pResIR,energyTerms);
++        AminoAcidPropensityAndRamachandranEnergy(pResIR,pAAppTable,pRama,energyTerms);
++        for(int is = ir+1; is < ChainGetResidueCount(pChainI); is++){
++          Residue *pResIS = ChainGetResidue(pChainI,is);
++          if(is==ir+1) EVOEF_EnergyResidueAndNextResidue(pResIR,pResIS,energyTerms);
++          else EVOEF_EnergyResidueAndOtherResidueSameChain(pResIR,pResIS,energyTerms);
++        }
++        for(int k = i+1; k < nChains; k++){
++          Chain *pChainK = StructureGetChain(pStructure,k);
++          for(int ks = 0; ks < ChainGetResidueCount(pChainK); ks++){
++            Residue *pResKS = ChainGetResidue(pChainK,ks);
++            EVOEF_EnergyResidueAndOtherResidueDifferentChain(pResIR,pResKS,energyTerms);
++          }
+         }
+       }
+     }
+@@ -264,6 +350,11 @@ int EVOEF_ComputeStability(Structure *pStructure,AAppTable* pAAppTable,RamaTable
+   printf("interD_hbscsc_phi     =            %8.2f\n", energyTerms[69]);
+   printf("----------------------------------------------------\n");
+   printf("Total                 =            %8.2f\n\n", energyTerms[0]);
++  if(FLAG_PER_RESIDUE == TRUE){
++    PrintPerResidueEnergies(pStructure, resTermsFlat, chainOffsets, energyTerms);
++    free(resTermsFlat);
++    free(chainOffsets);
++  }
+   return Success;
+ }
+ 
+@@ -271,30 +362,78 @@ int EVOEF_ComputeStability(Structure *pStructure,AAppTable* pAAppTable,RamaTable
+ int EVOEF_ComputeStabilityWithBBdepRotLib(Structure *pStructure,AAppTable* pAAppTable,RamaTable* pRama,BBdepRotamerLib* pRotLib,double energyTerms[MAX_EVOEF_ENERGY_TERM_NUM]){
+   //EnergyTermInitialize(energyTerms);
+   int aas[20]={0}; //ACDEFGHIKLMNPQRSTVWY, only for regular amino acid
+-  //StructureGetAminoAcidComposition(pStructure, aas);
+-  // if the structure is composed of several chains, the residue position could be different in the whole structure from that in the separate chain
+-  //StructureComputeResiduePosition(pStructure);
+-  for(int i = 0; i < StructureGetChainCount(pStructure); i++){
++  int nChains = StructureGetChainCount(pStructure);
++  int *chainOffsets = NULL;
++  double *resTermsFlat = NULL;
++  if(FLAG_PER_RESIDUE == TRUE){
++    chainOffsets = (int*)calloc((size_t)(nChains + 1), sizeof(int));
++    int totalRes = 0;
++    for(int ci = 0; ci < nChains; ci++){
++      chainOffsets[ci] = totalRes;
++      totalRes += ChainGetResidueCount(StructureGetChain(pStructure, ci));
++    }
++    resTermsFlat = (double*)calloc((size_t)totalRes * MAX_EVOEF_ENERGY_TERM_NUM, sizeof(double));
++  }
++  for(int i = 0; i < nChains; i++){
+     Chain *pChainI = StructureGetChain(pStructure,i);
+     for(int ir = 0; ir < ChainGetResidueCount(pChainI); ir++){
+       Residue *pResIR = ChainGetResidue(pChainI,ir);
+-      double refer=0.0;
+-      EVOEF_AminoAcidReferenceEnergy(pResIR->name, energyTerms);
+-      EVOEF_EnergyResidueIntraEnergy(pResIR,energyTerms);
+-      //amino acid propensity and ramachandran energy
+-      AminoAcidPropensityAndRamachandranEnergy(pResIR,pAAppTable,pRama,energyTerms);
+-      //dunbrack energy
+-      AminoAcidDunbrackEnergy(pResIR,pRotLib,energyTerms);
+-      for(int is = ir+1; is < ChainGetResidueCount(pChainI); is++){
+-        Residue *pResIS = ChainGetResidue(pChainI,is);
+-        if(is==ir+1) EVOEF_EnergyResidueAndNextResidue(pResIR,pResIS,energyTerms);
+-        else EVOEF_EnergyResidueAndOtherResidueSameChain(pResIR,pResIS,energyTerms);
+-      }
+-      for(int k = i+1; k < StructureGetChainCount(pStructure); k++){
+-        Chain *pChainK = StructureGetChain(pStructure,k);
+-        for(int ks = 0; ks < ChainGetResidueCount(pChainK); ks++){
+-          Residue *pResKS = ChainGetResidue(pChainK,ks);
+-          EVOEF_EnergyResidueAndOtherResidueDifferentChain(pResIR,pResKS,energyTerms);
++      if(FLAG_PER_RESIDUE == TRUE){
++        int gidI = chainOffsets[i] + ir;
++        double *eI = resTermsFlat + (size_t)gidI * MAX_EVOEF_ENERGY_TERM_NUM;
++        double selfT[MAX_EVOEF_ENERGY_TERM_NUM] = {0};
++        EVOEF_AminoAcidReferenceEnergy(pResIR->name, selfT);
++        EVOEF_EnergyResidueIntraEnergy(pResIR, selfT);
++        AminoAcidPropensityAndRamachandranEnergy(pResIR, pAAppTable, pRama, selfT);
++        AminoAcidDunbrackEnergy(pResIR, pRotLib, selfT);
++        for(int t = 1; t < MAX_EVOEF_ENERGY_TERM_NUM; t++){
++          energyTerms[t] += selfT[t];
++          eI[t] += selfT[t];
++        }
++        for(int is = ir+1; is < ChainGetResidueCount(pChainI); is++){
++          Residue *pResIS = ChainGetResidue(pChainI,is);
++          double pairT[MAX_EVOEF_ENERGY_TERM_NUM] = {0};
++          if(is==ir+1) EVOEF_EnergyResidueAndNextResidue(pResIR, pResIS, pairT);
++          else EVOEF_EnergyResidueAndOtherResidueSameChain(pResIR, pResIS, pairT);
++          int gidS = chainOffsets[i] + is;
++          double *eS = resTermsFlat + (size_t)gidS * MAX_EVOEF_ENERGY_TERM_NUM;
++          for(int t = 1; t < MAX_EVOEF_ENERGY_TERM_NUM; t++){
++            energyTerms[t] += pairT[t];
++            eI[t] += 0.5 * pairT[t];
++            eS[t] += 0.5 * pairT[t];
++          }
++        }
++        for(int k = i+1; k < nChains; k++){
++          Chain *pChainK = StructureGetChain(pStructure,k);
++          for(int ks = 0; ks < ChainGetResidueCount(pChainK); ks++){
++            Residue *pResKS = ChainGetResidue(pChainK,ks);
++            double pairT[MAX_EVOEF_ENERGY_TERM_NUM] = {0};
++            EVOEF_EnergyResidueAndOtherResidueDifferentChain(pResIR, pResKS, pairT);
++            int gidK = chainOffsets[k] + ks;
++            double *eK = resTermsFlat + (size_t)gidK * MAX_EVOEF_ENERGY_TERM_NUM;
++            for(int t = 1; t < MAX_EVOEF_ENERGY_TERM_NUM; t++){
++              energyTerms[t] += pairT[t];
++              eI[t] += 0.5 * pairT[t];
++              eK[t] += 0.5 * pairT[t];
++            }
++          }
++        }
++      } else {
++        EVOEF_AminoAcidReferenceEnergy(pResIR->name, energyTerms);
++        EVOEF_EnergyResidueIntraEnergy(pResIR,energyTerms);
++        AminoAcidPropensityAndRamachandranEnergy(pResIR,pAAppTable,pRama,energyTerms);
++        AminoAcidDunbrackEnergy(pResIR,pRotLib,energyTerms);
++        for(int is = ir+1; is < ChainGetResidueCount(pChainI); is++){
++          Residue *pResIS = ChainGetResidue(pChainI,is);
++          if(is==ir+1) EVOEF_EnergyResidueAndNextResidue(pResIR,pResIS,energyTerms);
++          else EVOEF_EnergyResidueAndOtherResidueSameChain(pResIR,pResIS,energyTerms);
++        }
++        for(int k = i+1; k < nChains; k++){
++          Chain *pChainK = StructureGetChain(pStructure,k);
++          for(int ks = 0; ks < ChainGetResidueCount(pChainK); ks++){
++            Residue *pResKS = ChainGetResidue(pChainK,ks);
++            EVOEF_EnergyResidueAndOtherResidueDifferentChain(pResIR,pResKS,energyTerms);
++          }
+         }
+       }
+     }
+@@ -368,6 +507,11 @@ int EVOEF_ComputeStabilityWithBBdepRotLib(Structure *pStructure,AAppTable* pAApp
+   printf("interD_hbscsc_phi     =            %8.2f\n", energyTerms[69]);
+   printf("----------------------------------------------------\n");
+   printf("Total                 =            %8.2f\n\n", energyTerms[0]);
++  if(FLAG_PER_RESIDUE == TRUE){
++    PrintPerResidueEnergies(pStructure, resTermsFlat, chainOffsets, energyTerms);
++    free(resTermsFlat);
++    free(chainOffsets);
++  }
+   return Success;
+ }
+ 

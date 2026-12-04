@@ -1,0 +1,314 @@
+[
+  {
+    "pdb": "1MZP_A",
+    "name": "Ribosomal_L1",
+    "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 0.4163860228529028,
+    "best_at_16": 48.67507321747112,
+    "best_at_24": 48.67507321747112,
+    "best_muts": [
+      "E31W",
+      "K82A",
+      "G121W",
+      "N202D"
+    ],
+    "best_metrics": {
+      "reward": 48.67507321747112,
+      "evoef2_stab": 53.08000000000004,
+      "mpnn_llr": 0.8652627468109131,
+      "hydro_surf": 2.936617855019276,
+      "vdw_clash": -52.78,
+      "min_ca_dist": 13.494687408797809
+    },
+    "tmpnn_d_epi_stab": 2.8354
+  },
+  {
+    "pdb": "1MZP_A",
+    "name": "Ribosomal_L1",
+    "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 58.14999999999998,
+    "best_at_16": 60.757382988787626,
+    "best_at_24": 61.870000000000005,
+    "best_muts": [
+      "T18E",
+      "V22G",
+      "Q106D",
+      "N202D"
+    ],
+    "best_metrics": {
+      "reward": 61.870000000000005,
+      "evoef2_stab": 61.870000000000005,
+      "mpnn_llr": 0.9023203253746033,
+      "hydro_surf": 0.0,
+      "vdw_clash": -48.22999999999999,
+      "min_ca_dist": 5.165545055706341
+    },
+    "tmpnn_d_epi_stab": 0.6575
+  },
+  {
+    "pdb": "1MZP_A",
+    "name": "Ribosomal_L1",
+    "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 55.22000000000003,
+    "best_at_16": 55.50999999999999,
+    "best_at_24": 58.200000000000045,
+    "best_muts": [
+      "T18P",
+      "V22D",
+      "G121S",
+      "N202D"
+    ],
+    "best_metrics": {
+      "reward": 58.200000000000045,
+      "evoef2_stab": 58.200000000000045,
+      "mpnn_llr": 1.0592678785324097,
+      "hydro_surf": 0.0,
+      "vdw_clash": -48.879999999999995,
+      "min_ca_dist": 5.165545055706341
+    },
+    "tmpnn_d_epi_stab": 0.8637
+  },
+  {
+    "pdb": "1MZP_A",
+    "name": "Ribosomal_L1",
+    "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 12.031312805381853,
+    "best_at_16": 55.73000000000002,
+    "best_at_24": 60.05131280538183,
+    "best_muts": [
+      "L14R",
+      "G38D",
+      "K101E",
+      "N202D"
+    ],
+    "best_metrics": {
+      "reward": 60.05131280538183,
+      "evoef2_stab": 60.25,
+      "mpnn_llr": 1.2194508016109467,
+      "hydro_surf": 0.13245812974544327,
+      "vdw_clash": -45.71000000000001,
+      "min_ca_dist": 13.126382850028808
+    },
+    "tmpnn_d_epi_stab": 0.8743
+  },
+  {
+    "pdb": "1MZP_A",
+    "name": "Ribosomal_L1",
+    "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 0.4163860228529028,
+    "best_at_16": 48.67507321747112,
+    "best_at_24": 51.7309023697972,
+    "best_muts": [
+      "K101E",
+      "G121W",
+      "E191M",
+      "N202D"
+    ],
+    "best_metrics": {
+      "reward": 51.7309023697972,
+      "evoef2_stab": 54.139999999999986,
+      "mpnn_llr": 0.14177629351615906,
+      "hydro_surf": 1.6060650868018567,
+      "vdw_clash": -46.69,
+      "min_ca_dist": 13.373862847266551
+    },
+    "tmpnn_d_epi_stab": 2.2509
+  },
+  {
+    "pdb": "1MZP_A",
+    "name": "Ribosomal_L1",
+    "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 7.149999999999977,
+    "best_at_16": 7.290000000000077,
+    "best_at_24": 58.13949100214112,
+    "best_muts": [
+      "V22P",
+      "S145T",
+      "N192K",
+      "N202D"
+    ],
+    "best_metrics": {
+      "reward": 58.13949100214112,
+      "evoef2_stab": 58.15999999999997,
+      "mpnn_llr": 1.9663363993167877,
+      "hydro_surf": 0.013672665239232083,
+      "vdw_clash": -48.47,
+      "min_ca_dist": 18.50867164888196
+    },
+    "tmpnn_d_epi_stab": 1.1922
+  },
+  {
+    "pdb": "1MZP_A",
+    "name": "Ribosomal_L1",
+    "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 2.8976295550455338,
+    "best_at_16": 7.680000000000064,
+    "best_at_24": 7.680000000000064,
+    "best_muts": [
+      "T18S",
+      "V22E",
+      "G121Y",
+      "N149R"
+    ],
+    "best_metrics": {
+      "reward": 7.680000000000064,
+      "evoef2_stab": 7.680000000000064,
+      "mpnn_llr": 0.8809394240379333,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.549999999999983,
+      "min_ca_dist": 5.165545055706341
+    },
+    "tmpnn_d_epi_stab": 0.6471
+  },
+  {
+    "pdb": "1MZP_A",
+    "name": "Ribosomal_L1",
+    "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 10.06869579416945,
+    "best_at_16": 58.08000000000004,
+    "best_at_24": 61.03131280538185,
+    "best_muts": [
+      "L14K",
+      "K101E",
+      "I112V",
+      "N202D"
+    ],
+    "best_metrics": {
+      "reward": 61.03131280538185,
+      "evoef2_stab": 61.23000000000002,
+      "mpnn_llr": 1.4201560020446777,
+      "hydro_surf": 0.13245812974544327,
+      "vdw_clash": -49.66999999999999,
+      "min_ca_dist": 16.102713517593386
+    },
+    "tmpnn_d_epi_stab": 0.5506
+  },
+  {
+    "pdb": "1MZP_A",
+    "name": "Ribosomal_L1",
+    "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 0.4163860228529028,
+    "best_at_16": 48.67507321747112,
+    "best_at_24": 48.67507321747112,
+    "best_muts": [
+      "E31W",
+      "K82A",
+      "G121W",
+      "N202D"
+    ],
+    "best_metrics": {
+      "reward": 48.67507321747112,
+      "evoef2_stab": 53.08000000000004,
+      "mpnn_llr": 0.8652627468109131,
+      "hydro_surf": 2.936617855019276,
+      "vdw_clash": -52.78,
+      "min_ca_dist": 13.494687408797809
+    },
+    "tmpnn_d_epi_stab": 2.8354
+  },
+  {
+    "pdb": "1MZP_A",
+    "name": "Ribosomal_L1",
+    "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 7.39500000000001,
+    "best_at_16": 59.65999999999997,
+    "best_at_24": 59.65999999999997,
+    "best_muts": [
+      "V22P",
+      "S80Q",
+      "G129E",
+      "N202D"
+    ],
+    "best_metrics": {
+      "reward": 59.65999999999997,
+      "evoef2_stab": 59.65999999999997,
+      "mpnn_llr": 2.16792631149292,
+      "hydro_surf": 0.0,
+      "vdw_clash": -47.68000000000001,
+      "min_ca_dist": 23.213966146940884
+    },
+    "tmpnn_d_epi_stab": 1.0539
+  },
+  {
+    "pdb": "1MZP_A",
+    "name": "Ribosomal_L1",
+    "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 20.470000000000027,
+    "best_at_16": 22.550000000000068,
+    "best_at_24": 57.83000000000004,
+    "best_muts": [
+      "V22D",
+      "S80R",
+      "Q106E",
+      "N202D"
+    ],
+    "best_metrics": {
+      "reward": 57.83000000000004,
+      "evoef2_stab": 57.83000000000004,
+      "mpnn_llr": 1.0855849385261536,
+      "hydro_surf": 0.0,
+      "vdw_clash": -48.30000000000001,
+      "min_ca_dist": 15.646338118103342
+    },
+    "tmpnn_d_epi_stab": 0.8125
+  },
+  {
+    "pdb": "1MZP_A",
+    "name": "Ribosomal_L1",
+    "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 10.85369579416949,
+    "best_at_16": 57.90738298878772,
+    "best_at_24": 61.057382988787694,
+    "best_muts": [
+      "L12I",
+      "V22P",
+      "G121Q",
+      "N202D"
+    ],
+    "best_metrics": {
+      "reward": 61.057382988787694,
+      "evoef2_stab": 61.07000000000005,
+      "mpnn_llr": 2.7879300117492676,
+      "hydro_surf": 0.008411340808238226,
+      "vdw_clash": -49.349999999999994,
+      "min_ca_dist": 14.254358582378314
+    },
+    "tmpnn_d_epi_stab": 1.2021
+  }
+]

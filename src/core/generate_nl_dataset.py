@@ -1,6 +1,7 @@
-import os
 """Generate strictly template-disjoint bilingual (ZH/EN) NL-to-Intent-IR datasets for Qwen3-1.7B LoRA SFT."""
 from __future__ import annotations
+
+import os
 
 import json
 import random

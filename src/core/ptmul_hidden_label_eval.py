@@ -1,4 +1,3 @@
-import os
 """Task A: Real Wet-Lab Multi-Point Hidden-Label Screening Benchmark on 7 PTMUL Proteins (N=285 real multi-mutants).
 
 During screening/selection, NO method sees experimental ddG.
@@ -6,6 +5,8 @@ All budget-matched methods get strictly equal B=8 EvoEF2 physical evaluations pe
 Final submission is judged strictly by HIDDEN real wet-lab experimental ddG (kcal/mol, positive = stabilizing).
 """
 from __future__ import annotations
+
+import os
 
 import csv
 import json

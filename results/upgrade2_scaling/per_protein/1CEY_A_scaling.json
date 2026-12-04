@@ -1,0 +1,1766 @@
+[
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -32.18412737906412,
+    "best_at_16": 1.638409155274327,
+    "best_at_24": 1.638409155274327,
+    "best_muts": [
+      "V21I",
+      "E27R",
+      "G52Q",
+      "T115Q"
+    ],
+    "best_metrics": {
+      "reward": 1.638409155274327,
+      "evoef2_stab": 2.4000000000000057,
+      "mpnn_llr": 1.5645039975643158,
+      "hydro_surf": 0.0043938964837793755,
+      "vdw_clash": 3.5100000000000193,
+      "min_ca_dist": 9.481504427163058
+    },
+    "tmpnn_d_epi_stab": 2.2476
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": 6.312340244629507,
+    "best_at_16": 8.409999999999997,
+    "best_at_24": 31.819999999999993,
+    "best_muts": [
+      "G39P",
+      "M63G",
+      "I96D",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 31.819999999999993,
+      "evoef2_stab": 31.819999999999993,
+      "mpnn_llr": 2.7551010251045227,
+      "hydro_surf": 0.0,
+      "vdw_clash": -16.680000000000007,
+      "min_ca_dist": 8.473909504475573
+    },
+    "tmpnn_d_epi_stab": 1.0158
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 4.1069274956585895,
+    "best_at_16": 26.65340915527433,
+    "best_at_24": 29.053409155274334,
+    "best_muts": [
+      "V21I",
+      "G39P",
+      "N94E",
+      "T115Q"
+    ],
+    "best_metrics": {
+      "reward": 29.053409155274334,
+      "evoef2_stab": 29.060000000000002,
+      "mpnn_llr": 1.8640605211257935,
+      "hydro_surf": 0.0043938964837793755,
+      "vdw_clash": -12.439999999999998,
+      "min_ca_dist": 12.274523765761423
+    },
+    "tmpnn_d_epi_stab": 1.856
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 30.32472616279246,
+    "best_at_16": 30.32472616279246,
+    "best_at_24": 30.32472616279246,
+    "best_muts": [
+      "V40K",
+      "G52Q",
+      "M60R",
+      "G65A"
+    ],
+    "best_metrics": {
+      "reward": 30.32472616279246,
+      "evoef2_stab": 30.389999999999986,
+      "mpnn_llr": 1.948542594909668,
+      "hydro_surf": 0.04351589147168569,
+      "vdw_clash": -9.269999999999982,
+      "min_ca_dist": 9.227775769132307
+    },
+    "tmpnn_d_epi_stab": 0.8121
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 30.870000000000005,
+    "best_at_16": 30.97999999999999,
+    "best_at_24": 30.97999999999999,
+    "best_muts": [
+      "V40Q",
+      "M63R",
+      "M78H",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 30.97999999999999,
+      "evoef2_stab": 30.97999999999999,
+      "mpnn_llr": 1.92216956615448,
+      "hydro_surf": 0.0,
+      "vdw_clash": -14.639999999999986,
+      "min_ca_dist": 10.512385007083346
+    },
+    "tmpnn_d_epi_stab": 0.6102
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 12.321689194145202,
+    "best_at_16": 12.321689194145202,
+    "best_at_24": 12.321689194145202,
+    "best_muts": [
+      "R18K",
+      "G52D",
+      "I96E",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 12.321689194145202,
+      "evoef2_stab": 15.049999999999983,
+      "mpnn_llr": 2.254401594400406,
+      "hydro_surf": 0.17220720390318786,
+      "vdw_clash": 6.939999999999998,
+      "min_ca_dist": 16.934386822283304
+    },
+    "tmpnn_d_epi_stab": 0.671
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -32.18412737906412,
+    "best_at_16": -3.892993831303893,
+    "best_at_24": -3.011526207610273,
+    "best_muts": [
+      "G52Q",
+      "A113V",
+      "T115Q",
+      "K119W"
+    ],
+    "best_metrics": {
+      "reward": -3.011526207610273,
+      "evoef2_stab": 0.9000000000000057,
+      "mpnn_llr": 1.4763550162315369,
+      "hydro_surf": 1.3443508050735218,
+      "vdw_clash": 5.789999999999992,
+      "min_ca_dist": 5.413731092594651
+    },
+    "tmpnn_d_epi_stab": 1.9034
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": 8.134726162792475,
+    "best_at_16": 11.097340244629489,
+    "best_at_24": 22.444617362583234,
+    "best_muts": [
+      "V40E",
+      "G52D",
+      "G65I",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 22.444617362583234,
+      "evoef2_stab": 22.590000000000003,
+      "mpnn_llr": 2.735614538192749,
+      "hydro_surf": 0.09692175827784541,
+      "vdw_clash": -1.3999999999999773,
+      "min_ca_dist": 10.065007058065323
+    },
+    "tmpnn_d_epi_stab": 0.9775
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -3.131481659615746,
+    "best_at_16": 33.20668714945959,
+    "best_at_24": 33.20668714945959,
+    "best_muts": [
+      "V40E",
+      "M63G",
+      "L69I",
+      "T115Q"
+    ],
+    "best_metrics": {
+      "reward": 33.20668714945959,
+      "evoef2_stab": 33.22,
+      "mpnn_llr": 2.5820356607437134,
+      "hydro_surf": 0.00887523369360412,
+      "vdw_clash": -22.419999999999987,
+      "min_ca_dist": 10.512385007083346
+    },
+    "tmpnn_d_epi_stab": 1.1258
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 9.574999999999989,
+    "best_at_16": 25.859999999999985,
+    "best_at_24": 27.959991866672564,
+    "best_muts": [
+      "V40A",
+      "M60R",
+      "M78S",
+      "L81I"
+    ],
+    "best_metrics": {
+      "reward": 27.959991866672564,
+      "evoef2_stab": 28.019999999999982,
+      "mpnn_llr": 1.533138930797577,
+      "hydro_surf": 0.04000542221827883,
+      "vdw_clash": -17.909999999999968,
+      "min_ca_dist": 6.03026630168164
+    },
+    "tmpnn_d_epi_stab": -0.0368
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 19.889999999999986,
+    "best_at_16": 19.889999999999986,
+    "best_at_24": 19.889999999999986,
+    "best_muts": [
+      "V21L",
+      "V40E",
+      "N94E",
+      "G128N"
+    ],
+    "best_metrics": {
+      "reward": 19.889999999999986,
+      "evoef2_stab": 19.889999999999986,
+      "mpnn_llr": 1.8439443707466125,
+      "hydro_surf": 0.0,
+      "vdw_clash": -4.050000000000011,
+      "min_ca_dist": 21.099805302113914
+    },
+    "tmpnn_d_epi_stab": 0.7626
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 10.613409155274336,
+    "best_at_16": 10.613409155274336,
+    "best_at_24": 10.613409155274336,
+    "best_muts": [
+      "V21I",
+      "M63G",
+      "S79K",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 10.613409155274336,
+      "evoef2_stab": 10.620000000000005,
+      "mpnn_llr": 2.322717547416687,
+      "hydro_surf": 0.0043938964837793755,
+      "vdw_clash": -2.210000000000008,
+      "min_ca_dist": 12.274523765761423
+    },
+    "tmpnn_d_epi_stab": 1.3476
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -32.18412737906412,
+    "best_at_16": -0.11412737906412929,
+    "best_at_24": -0.11412737906412929,
+    "best_muts": [
+      "V21I",
+      "T115Q",
+      "E117L",
+      "N121R"
+    ],
+    "best_metrics": {
+      "reward": -0.11412737906412929,
+      "evoef2_stab": 2.6699999999999875,
+      "mpnn_llr": 1.020827054977417,
+      "hydro_surf": 1.856084919376078,
+      "vdw_clash": 0.28999999999999204,
+      "min_ca_dist": 5.255937087573066
+    },
+    "tmpnn_d_epi_stab": 1.654
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": 8.408409155274324,
+    "best_at_16": 8.408409155274324,
+    "best_at_24": 8.408409155274324,
+    "best_muts": [
+      "V21I",
+      "G52Q",
+      "I96E",
+      "T115Q"
+    ],
+    "best_metrics": {
+      "reward": 8.408409155274324,
+      "evoef2_stab": 8.439999999999998,
+      "mpnn_llr": 2.4281620383262634,
+      "hydro_surf": 0.0043938964837793755,
+      "vdw_clash": 2.0500000000000114,
+      "min_ca_dist": 12.274523765761423
+    },
+    "tmpnn_d_epi_stab": 1.9491
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -28.406590844725674,
+    "best_at_16": 26.65340915527433,
+    "best_at_24": 27.97,
+    "best_muts": [
+      "V40E",
+      "N44R",
+      "M63G",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 27.97,
+      "evoef2_stab": 27.97,
+      "mpnn_llr": 2.854389250278473,
+      "hydro_surf": 0.0,
+      "vdw_clash": -12.639999999999986,
+      "min_ca_dist": 6.276002452743833
+    },
+    "tmpnn_d_epi_stab": 0.7542
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 16.5,
+    "best_at_16": 16.5,
+    "best_at_24": 20.129999999999995,
+    "best_muts": [
+      "D38N",
+      "M63G",
+      "G65T",
+      "E117R"
+    ],
+    "best_metrics": {
+      "reward": 20.129999999999995,
+      "evoef2_stab": 20.129999999999995,
+      "mpnn_llr": 1.422930121421814,
+      "hydro_surf": 0.0,
+      "vdw_clash": -9.950000000000017,
+      "min_ca_dist": 7.16452099870871
+    },
+    "tmpnn_d_epi_stab": 2.4089
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 20.23999999999998,
+    "best_at_16": 20.23999999999998,
+    "best_at_24": 34.107340244629505,
+    "best_muts": [
+      "G39P",
+      "M60R",
+      "I96D",
+      "A113V"
+    ],
+    "best_metrics": {
+      "reward": 34.107340244629505,
+      "evoef2_stab": 34.71000000000001,
+      "mpnn_llr": 1.6675540804862976,
+      "hydro_surf": 0.40177317024699977,
+      "vdw_clash": -13.159999999999997,
+      "min_ca_dist": 10.734609162202698
+    },
+    "tmpnn_d_epi_stab": 0.8896
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 4.959999999999994,
+    "best_at_16": 4.959999999999994,
+    "best_at_24": 4.959999999999994,
+    "best_muts": [
+      "N44R",
+      "G52D",
+      "I96E",
+      "E117R"
+    ],
+    "best_metrics": {
+      "reward": 4.959999999999994,
+      "evoef2_stab": 5.1299999999999955,
+      "mpnn_llr": 1.8752255141735077,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.3400000000000034,
+      "min_ca_dist": 15.993183661752775
+    },
+    "tmpnn_d_epi_stab": 0.942
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -36.36065358667443,
+    "best_at_16": -34.99839672485812,
+    "best_at_24": -14.016669578667056,
+    "best_muts": [
+      "V21I",
+      "N44R",
+      "A101I",
+      "T115Q",
+      "E117L",
+      "K119W"
+    ],
+    "best_metrics": {
+      "reward": -14.016669578667056,
+      "evoef2_stab": -1.9099999999999966,
+      "mpnn_llr": 0.6866666873296102,
+      "hydro_surf": 3.121113052444698,
+      "vdw_clash": 16.850000000000023,
+      "min_ca_dist": 5.255937087573066
+    },
+    "tmpnn_d_epi_stab": 3.4045
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": 28.68351834038425,
+    "best_at_16": 28.68351834038425,
+    "best_at_24": 28.68351834038425,
+    "best_muts": [
+      "D38N",
+      "G52Q",
+      "M63G",
+      "G65V",
+      "A99E",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 28.68351834038425,
+      "evoef2_stab": 28.819999999999993,
+      "mpnn_llr": 2.319467564423879,
+      "hydro_surf": 0.090987773077161,
+      "vdw_clash": -8.22999999999999,
+      "min_ca_dist": 7.16452099870871
+    },
+    "tmpnn_d_epi_stab": 3.1468
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -13.866864681933214,
+    "best_at_16": 29.2654755626963,
+    "best_at_24": 30.370749399903822,
+    "best_muts": [
+      "V21I",
+      "V40A",
+      "N44E",
+      "M78K",
+      "A113V",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 30.370749399903822,
+      "evoef2_stab": 30.97999999999999,
+      "mpnn_llr": 2.2503824631373086,
+      "hydro_surf": 0.4061670667307791,
+      "vdw_clash": -15.139999999999986,
+      "min_ca_dist": 5.413731092594651
+    },
+    "tmpnn_d_epi_stab": 1.5547
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 13.269991866672566,
+    "best_at_16": 21.560000000000002,
+    "best_at_24": 21.560000000000002,
+    "best_muts": [
+      "T16D",
+      "G39P",
+      "F53M",
+      "M60A",
+      "M63S",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 21.560000000000002,
+      "evoef2_stab": 21.560000000000002,
+      "mpnn_llr": 1.8089954853057861,
+      "hydro_surf": 0.0,
+      "vdw_clash": -6.889999999999986,
+      "min_ca_dist": 7.893904697767858
+    },
+    "tmpnn_d_epi_stab": 0.747
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 8.563518340384247,
+    "best_at_16": 29.900000000000006,
+    "best_at_24": 32.329999999999984,
+    "best_muts": [
+      "V40E",
+      "N44Q",
+      "M63N",
+      "M78N",
+      "N94E",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 32.329999999999984,
+      "evoef2_stab": 32.329999999999984,
+      "mpnn_llr": 1.934730092684428,
+      "hydro_surf": 0.0,
+      "vdw_clash": -12.889999999999986,
+      "min_ca_dist": 6.276002452743833
+    },
+    "tmpnn_d_epi_stab": 0.7315
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 5.784999999999997,
+    "best_at_16": 13.077286285143082,
+    "best_at_24": 13.077286285143082,
+    "best_muts": [
+      "V21I",
+      "G39P",
+      "F53V",
+      "M63G",
+      "L69V",
+      "K119E"
+    ],
+    "best_metrics": {
+      "reward": 13.077286285143082,
+      "evoef2_stab": 13.280000000000001,
+      "mpnn_llr": 1.6745246251424153,
+      "hydro_surf": 0.1351424765712799,
+      "vdw_clash": -6.260000000000019,
+      "min_ca_dist": 8.236911597770321
+    },
+    "tmpnn_d_epi_stab": 1.5538
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -36.36065358667443,
+    "best_at_16": -34.99839672485812,
+    "best_at_24": -13.702072472221262,
+    "best_muts": [
+      "V21I",
+      "G39I",
+      "A101I",
+      "A113V",
+      "T115Q",
+      "K119W"
+    ],
+    "best_metrics": {
+      "reward": -13.702072472221262,
+      "evoef2_stab": 2.039999999999992,
+      "mpnn_llr": 1.0012751420338948,
+      "hydro_surf": 2.231381648147496,
+      "vdw_clash": 26.79000000000002,
+      "min_ca_dist": 5.413731092594651
+    },
+    "tmpnn_d_epi_stab": 3.1172
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": -4.585000000000022,
+    "best_at_16": 31.014726162792456,
+    "best_at_24": 31.014726162792456,
+    "best_muts": [
+      "G39P",
+      "Y51P",
+      "M63H",
+      "G65A",
+      "I96E",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 31.014726162792456,
+      "evoef2_stab": 31.079999999999984,
+      "mpnn_llr": 2.2723721663157144,
+      "hydro_surf": 0.04351589147168569,
+      "vdw_clash": -7.97999999999999,
+      "min_ca_dist": 6.44493344092959
+    },
+    "tmpnn_d_epi_stab": 2.2776
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 0.7349999999999852,
+    "best_at_16": 10.789999999999992,
+    "best_at_24": 10.789999999999992,
+    "best_muts": [
+      "F8V",
+      "F53L",
+      "M60R",
+      "M63G",
+      "N94E",
+      "T115Q"
+    ],
+    "best_metrics": {
+      "reward": 10.789999999999992,
+      "evoef2_stab": 10.789999999999992,
+      "mpnn_llr": 2.586183190345764,
+      "hydro_surf": 0.0,
+      "vdw_clash": -1.329999999999984,
+      "min_ca_dist": 4.650920288377663
+    },
+    "tmpnn_d_epi_stab": 1.264
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 19.044726162792458,
+    "best_at_16": 23.180000000000007,
+    "best_at_24": 34.900000000000006,
+    "best_muts": [
+      "N23E",
+      "V40R",
+      "N44Q",
+      "M63G",
+      "M78R",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 34.900000000000006,
+      "evoef2_stab": 34.900000000000006,
+      "mpnn_llr": 2.1491044561068215,
+      "hydro_surf": 0.0,
+      "vdw_clash": -17.27000000000001,
+      "min_ca_dist": 6.276002452743833
+    },
+    "tmpnn_d_epi_stab": 0.9791
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 29.623409155274327,
+    "best_at_16": 30.333409155274335,
+    "best_at_24": 33.903409155274325,
+    "best_muts": [
+      "V21I",
+      "V40K",
+      "N44E",
+      "M60S",
+      "M63G",
+      "T115Q"
+    ],
+    "best_metrics": {
+      "reward": 33.903409155274325,
+      "evoef2_stab": 33.91,
+      "mpnn_llr": 2.295536994934082,
+      "hydro_surf": 0.0043938964837793755,
+      "vdw_clash": -17.269999999999982,
+      "min_ca_dist": 6.276002452743833
+    },
+    "tmpnn_d_epi_stab": 1.3007
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": -5.838665679014583,
+    "best_at_16": 6.773409155274332,
+    "best_at_24": 6.773409155274332,
+    "best_muts": [
+      "V21I",
+      "G52D",
+      "M63G",
+      "I96A",
+      "E117R",
+      "M129P"
+    ],
+    "best_metrics": {
+      "reward": 6.773409155274332,
+      "evoef2_stab": 6.780000000000001,
+      "mpnn_llr": 2.412038584550222,
+      "hydro_surf": 0.0043938964837793755,
+      "vdw_clash": -1.0900000000000034,
+      "min_ca_dist": 11.831595341064144
+    },
+    "tmpnn_d_epi_stab": 1.4279
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -36.36065358667443,
+    "best_at_16": -34.99839672485812,
+    "best_at_24": -3.448396724858119,
+    "best_muts": [
+      "V21I",
+      "G39I",
+      "G52Q",
+      "A113V",
+      "T115Q",
+      "K119W"
+    ],
+    "best_metrics": {
+      "reward": -3.448396724858119,
+      "evoef2_stab": 6.739999999999981,
+      "mpnn_llr": 1.3870041370391846,
+      "hydro_surf": 1.9089311499053978,
+      "vdw_clash": 16.650000000000006,
+      "min_ca_dist": 5.413731092594651
+    },
+    "tmpnn_d_epi_stab": 3.1269
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": 4.369999999999976,
+    "best_at_16": 9.542340244629496,
+    "best_at_24": 9.542340244629496,
+    "best_muts": [
+      "V21L",
+      "M63G",
+      "A80D",
+      "I96A",
+      "A99E",
+      "A113V"
+    ],
+    "best_metrics": {
+      "reward": 9.542340244629496,
+      "evoef2_stab": 10.280000000000001,
+      "mpnn_llr": 2.2457194328308105,
+      "hydro_surf": 0.40177317024699977,
+      "vdw_clash": 2.2700000000000102,
+      "min_ca_dist": 5.337587453751627
+    },
+    "tmpnn_d_epi_stab": 0.9908
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 8.134726162792461,
+    "best_at_16": 23.304726162792477,
+    "best_at_24": 23.304726162792477,
+    "best_muts": [
+      "E5N",
+      "V40E",
+      "G52D",
+      "M63K",
+      "G65A",
+      "M78K"
+    ],
+    "best_metrics": {
+      "reward": 23.304726162792477,
+      "evoef2_stab": 23.370000000000005,
+      "mpnn_llr": 2.3843623797098794,
+      "hydro_surf": 0.04351589147168569,
+      "vdw_clash": -8.150000000000006,
+      "min_ca_dist": 7.16452099870871
+    },
+    "tmpnn_d_epi_stab": 1.57
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 36.68785317117348,
+    "best_at_16": 36.68785317117348,
+    "best_at_24": 36.68785317117348,
+    "best_muts": [
+      "G39V",
+      "N44K",
+      "G52D",
+      "M63K",
+      "L69I",
+      "I96E"
+    ],
+    "best_metrics": {
+      "reward": 36.68785317117348,
+      "evoef2_stab": 37.48999999999998,
+      "mpnn_llr": 1.9198196530342102,
+      "hydro_surf": 0.5347645525510011,
+      "vdw_clash": -15.359999999999985,
+      "min_ca_dist": 8.236911597770321
+    },
+    "tmpnn_d_epi_stab": 2.0627
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 11.400000000000006,
+    "best_at_16": 24.710000000000008,
+    "best_at_24": 30.889999999999986,
+    "best_muts": [
+      "V40A",
+      "N44R",
+      "M63G",
+      "M78A",
+      "T115E",
+      "M129P"
+    ],
+    "best_metrics": {
+      "reward": 30.889999999999986,
+      "evoef2_stab": 30.889999999999986,
+      "mpnn_llr": 2.553624471028646,
+      "hydro_surf": 0.0,
+      "vdw_clash": -18.080000000000013,
+      "min_ca_dist": 6.276002452743833
+    },
+    "tmpnn_d_epi_stab": 0.8266
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 20.01621063582715,
+    "best_at_16": 21.156687149459582,
+    "best_at_24": 21.156687149459582,
+    "best_muts": [
+      "G52D",
+      "M63G",
+      "L69I",
+      "M78R",
+      "N94E",
+      "M129P"
+    ],
+    "best_metrics": {
+      "reward": 21.156687149459582,
+      "evoef2_stab": 21.169999999999987,
+      "mpnn_llr": 2.368038614590963,
+      "hydro_surf": 0.00887523369360412,
+      "vdw_clash": -8.659999999999997,
+      "min_ca_dist": 9.606827249799174
+    },
+    "tmpnn_d_epi_stab": 1.1321
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -40.28093325919653,
+    "best_at_16": -40.28093325919653,
+    "best_at_24": -40.28093325919653,
+    "best_muts": [
+      "V21I",
+      "G39I",
+      "G52Q",
+      "F53I",
+      "A113V",
+      "T115Q",
+      "E117L",
+      "K119W"
+    ],
+    "best_metrics": {
+      "reward": -40.28093325919653,
+      "evoef2_stab": -17.22,
+      "mpnn_llr": 1.1895480751991272,
+      "hydro_surf": 3.7606221727976967,
+      "vdw_clash": 36.839999999999975,
+      "min_ca_dist": 3.810418956146031
+    },
+    "tmpnn_d_epi_stab": 4.1371
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": 34.54668714945959,
+    "best_at_16": 34.54668714945959,
+    "best_at_24": 34.54668714945959,
+    "best_muts": [
+      "T16D",
+      "D38N",
+      "N44K",
+      "Y51P",
+      "L69I",
+      "M78E",
+      "A113K",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 34.54668714945959,
+      "evoef2_stab": 34.56,
+      "mpnn_llr": 1.5003797858953476,
+      "hydro_surf": 0.00887523369360412,
+      "vdw_clash": -17.340000000000003,
+      "min_ca_dist": 5.413731092594651
+    },
+    "tmpnn_d_epi_stab": 0.8519
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 25.023409155274333,
+    "best_at_16": 26.733409155274312,
+    "best_at_24": 36.61340915527433,
+    "best_muts": [
+      "F8V",
+      "V21I",
+      "G39P",
+      "N44R",
+      "G52Q",
+      "M60R",
+      "N94E",
+      "I96E"
+    ],
+    "best_metrics": {
+      "reward": 36.61340915527433,
+      "evoef2_stab": 36.620000000000005,
+      "mpnn_llr": 1.8403648734092712,
+      "hydro_surf": 0.0043938964837793755,
+      "vdw_clash": -7.989999999999981,
+      "min_ca_dist": 5.253205601089732
+    },
+    "tmpnn_d_epi_stab": 1.8899
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 28.734726162792455,
+    "best_at_16": 28.83692749565858,
+    "best_at_24": 34.04340915527431,
+    "best_muts": [
+      "E5D",
+      "V21I",
+      "V40A",
+      "G52D",
+      "M60R",
+      "M63A",
+      "N94Q",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 34.04340915527431,
+      "evoef2_stab": 34.04999999999998,
+      "mpnn_llr": 1.9938753247261047,
+      "hydro_surf": 0.0043938964837793755,
+      "vdw_clash": -5.929999999999978,
+      "min_ca_dist": 7.893904697767858
+    },
+    "tmpnn_d_epi_stab": 1.321
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": -3.3003156379018375,
+    "best_at_16": -3.0219064826275233,
+    "best_at_24": 19.618093517372476,
+    "best_muts": [
+      "F8V",
+      "V21I",
+      "G39V",
+      "V40Q",
+      "F53L",
+      "M60T",
+      "G65V",
+      "M78N"
+    ],
+    "best_metrics": {
+      "reward": 19.618093517372476,
+      "evoef2_stab": 20.549999999999983,
+      "mpnn_llr": 2.0403659492731094,
+      "hydro_surf": 0.6212709884183374,
+      "vdw_clash": 0.03999999999999204,
+      "min_ca_dist": 3.8148052319666865
+    },
+    "tmpnn_d_epi_stab": 3.6
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 17.42009630473392,
+    "best_at_16": 26.130317822545152,
+    "best_at_24": 26.130317822545152,
+    "best_muts": [
+      "V40E",
+      "G52D",
+      "M63G",
+      "L69V",
+      "S79R",
+      "N94E",
+      "Y106W",
+      "E117R"
+    ],
+    "best_metrics": {
+      "reward": 26.130317822545152,
+      "evoef2_stab": 26.289999999999992,
+      "mpnn_llr": 1.3615558296442032,
+      "hydro_surf": 0.10645478496989288,
+      "vdw_clash": -9.019999999999982,
+      "min_ca_dist": 9.491289844272169
+    },
+    "tmpnn_d_epi_stab": 0.1785
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -40.28093325919653,
+    "best_at_16": -38.38334048806906,
+    "best_at_24": -18.3696090065597,
+    "best_muts": [
+      "V21I",
+      "G39I",
+      "A101I",
+      "A113V",
+      "T115Q",
+      "E117L",
+      "K119W",
+      "N121R"
+    ],
+    "best_metrics": {
+      "reward": -18.3696090065597,
+      "evoef2_stab": 0.3599999999999852,
+      "mpnn_llr": 0.6623516082763672,
+      "hydro_surf": 4.083072671039795,
+      "vdw_clash": 27.20999999999998,
+      "min_ca_dist": 5.255937087573066
+    },
+    "tmpnn_d_epi_stab": 3.4127
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": 36.27239265683406,
+    "best_at_16": 36.27239265683406,
+    "best_at_24": 36.27239265683406,
+    "best_muts": [
+      "G39P",
+      "V40A",
+      "N44E",
+      "M63G",
+      "L69V",
+      "M78A",
+      "A80D",
+      "I96A"
+    ],
+    "best_metrics": {
+      "reward": 36.27239265683406,
+      "evoef2_stab": 36.28,
+      "mpnn_llr": 1.944952666759491,
+      "hydro_surf": 0.005071562110630929,
+      "vdw_clash": -26.580000000000013,
+      "min_ca_dist": 3.8148052319666865
+    },
+    "tmpnn_d_epi_stab": -0.4198
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -15.018072504341411,
+    "best_at_16": 15.618518340384266,
+    "best_at_24": 15.618518340384266,
+    "best_muts": [
+      "V40A",
+      "N44R",
+      "G52Q",
+      "F53V",
+      "M63K",
+      "G65V",
+      "I96E",
+      "M129P"
+    ],
+    "best_metrics": {
+      "reward": 15.618518340384266,
+      "evoef2_stab": 17.680000000000007,
+      "mpnn_llr": 2.06960728764534,
+      "hydro_surf": 0.090987773077161,
+      "vdw_clash": 5.849999999999994,
+      "min_ca_dist": 3.810418956146031
+    },
+    "tmpnn_d_epi_stab": 2.7782
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 38.107340244629505,
+    "best_at_16": 38.107340244629505,
+    "best_at_24": 42.52340915527433,
+    "best_muts": [
+      "V21I",
+      "N23E",
+      "V40K",
+      "M60R",
+      "G65S",
+      "M78K",
+      "I96Q",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 42.52340915527433,
+      "evoef2_stab": 42.53,
+      "mpnn_llr": 1.7543975859880447,
+      "hydro_surf": 0.0043938964837793755,
+      "vdw_clash": -14.810000000000002,
+      "min_ca_dist": 5.367331985649982
+    },
+    "tmpnn_d_epi_stab": 1.7056
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 21.0,
+    "best_at_16": 22.960000000000008,
+    "best_at_24": 28.73999999999998,
+    "best_muts": [
+      "V40A",
+      "N44Q",
+      "Y51P",
+      "M63S",
+      "M78Q",
+      "A80D",
+      "I96R",
+      "T115D"
+    ],
+    "best_metrics": {
+      "reward": 28.73999999999998,
+      "evoef2_stab": 28.73999999999998,
+      "mpnn_llr": 1.613454520702362,
+      "hydro_surf": 0.0,
+      "vdw_clash": -13.47999999999999,
+      "min_ca_dist": 5.129688180143179
+    },
+    "tmpnn_d_epi_stab": -0.5187
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 7.079999999999998,
+    "best_at_16": 22.52529690384098,
+    "best_at_24": 22.52529690384098,
+    "best_muts": [
+      "F8V",
+      "V21I",
+      "V40E",
+      "M63G",
+      "S79K",
+      "I96E",
+      "Y106T",
+      "T115Q"
+    ],
+    "best_metrics": {
+      "reward": 22.52529690384098,
+      "evoef2_stab": 22.75999999999999,
+      "mpnn_llr": 2.0037919878959656,
+      "hydro_surf": 0.15646873077267234,
+      "vdw_clash": -16.72,
+      "min_ca_dist": 10.191570299954986
+    },
+    "tmpnn_d_epi_stab": 1.4114
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -40.28093325919653,
+    "best_at_16": -17.499329334037565,
+    "best_at_24": -17.499329334037565,
+    "best_muts": [
+      "V21I",
+      "G52Q",
+      "A101I",
+      "A113V",
+      "T115Q",
+      "E117L",
+      "K119W",
+      "N121R"
+    ],
+    "best_metrics": {
+      "reward": -17.499329334037565,
+      "evoef2_stab": -3.1100000000000136,
+      "mpnn_llr": 0.8990165591239929,
+      "hydro_surf": 3.5228862226916977,
+      "vdw_clash": 20.210000000000008,
+      "min_ca_dist": 5.255937087573066
+    },
+    "tmpnn_d_epi_stab": 3.3909
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": 21.328506266343403,
+    "best_at_16": 37.76181083901458,
+    "best_at_24": 37.76181083901458,
+    "best_muts": [
+      "D38S",
+      "N44E",
+      "M60E",
+      "M63G",
+      "M78R",
+      "A80N",
+      "N94K",
+      "T115Q"
+    ],
+    "best_metrics": {
+      "reward": 37.76181083901458,
+      "evoef2_stab": 38.25,
+      "mpnn_llr": 1.9165750443935394,
+      "hydro_surf": 0.32545944065694815,
+      "vdw_clash": -18.360000000000014,
+      "min_ca_dist": 5.129688180143179
+    },
+    "tmpnn_d_epi_stab": -0.4417
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": -6.773312850540425,
+    "best_at_16": 17.726687149459575,
+    "best_at_24": 33.70668714945959,
+    "best_muts": [
+      "G39P",
+      "N44E",
+      "G52Q",
+      "F53M",
+      "M63G",
+      "L69I",
+      "T115E",
+      "M129P"
+    ],
+    "best_metrics": {
+      "reward": 33.70668714945959,
+      "evoef2_stab": 33.72,
+      "mpnn_llr": 2.396464914083481,
+      "hydro_surf": 0.00887523369360412,
+      "vdw_clash": -18.189999999999998,
+      "min_ca_dist": 3.810418956146031
+    },
+    "tmpnn_d_epi_stab": 2.2988
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 28.751413312252048,
+    "best_at_16": 30.58141331225206,
+    "best_at_24": 30.58141331225206,
+    "best_muts": [
+      "V21L",
+      "N23E",
+      "G39P",
+      "N44Q",
+      "M60T",
+      "G65A",
+      "L69I",
+      "I96A"
+    ],
+    "best_metrics": {
+      "reward": 30.58141331225206,
+      "evoef2_stab": 30.659999999999997,
+      "mpnn_llr": 1.8224184662103653,
+      "hydro_surf": 0.05239112516528981,
+      "vdw_clash": -12.409999999999997,
+      "min_ca_dist": 5.367331985649982
+    },
+    "tmpnn_d_epi_stab": 2.8506
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 6.414999999999992,
+    "best_at_16": 22.699991866672573,
+    "best_at_24": 22.699991866672573,
+    "best_muts": [
+      "T16S",
+      "V40K",
+      "G52E",
+      "M63K",
+      "G65T",
+      "L81I",
+      "N94R",
+      "I96K"
+    ],
+    "best_metrics": {
+      "reward": 22.699991866672573,
+      "evoef2_stab": 22.75999999999999,
+      "mpnn_llr": 1.3092517256736755,
+      "hydro_surf": 0.04000542221827883,
+      "vdw_clash": -5.439999999999998,
+      "min_ca_dist": 5.253205601089732
+    },
+    "tmpnn_d_epi_stab": 1.2117
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": -12.549999999999997,
+    "best_at_16": 24.359999999999985,
+    "best_at_24": 24.359999999999985,
+    "best_muts": [
+      "V21L",
+      "V40E",
+      "G52D",
+      "M63G",
+      "M78N",
+      "N94E",
+      "E117R",
+      "M129P"
+    ],
+    "best_metrics": {
+      "reward": 24.359999999999985,
+      "evoef2_stab": 24.359999999999985,
+      "mpnn_llr": 2.300293043255806,
+      "hydro_surf": 0.0,
+      "vdw_clash": -4.349999999999994,
+      "min_ca_dist": 9.606827249799174
+    },
+    "tmpnn_d_epi_stab": 1.8344
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 7.714726162792473,
+    "best_at_16": 7.714726162792473,
+    "best_at_24": 10.958135318066804,
+    "best_muts": [
+      "V21I",
+      "G65A",
+      "N94E",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 10.958135318066804,
+      "evoef2_stab": 11.030000000000001,
+      "mpnn_llr": 2.4808216094970703,
+      "hydro_surf": 0.047909787955465064,
+      "vdw_clash": 1.7700000000000102,
+      "min_ca_dist": 11.200291746281389
+    },
+    "tmpnn_d_epi_stab": 1.666
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 18.370000000000005,
+    "best_at_16": 29.25999999999999,
+    "best_at_24": 30.47,
+    "best_muts": [
+      "G39P",
+      "N44R",
+      "M63G",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 30.47,
+      "evoef2_stab": 30.47,
+      "mpnn_llr": 2.661798357963562,
+      "hydro_surf": 0.0,
+      "vdw_clash": -14.0,
+      "min_ca_dist": 8.406761085612308
+    },
+    "tmpnn_d_epi_stab": 1.2749
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 8.439999999999998,
+    "best_at_16": 11.16340915527432,
+    "best_at_24": 14.083409155274335,
+    "best_muts": [
+      "V21I",
+      "M63G",
+      "N94E",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 14.083409155274335,
+      "evoef2_stab": 14.090000000000003,
+      "mpnn_llr": 2.7023035287857056,
+      "hydro_surf": 0.0043938964837793755,
+      "vdw_clash": -2.1200000000000045,
+      "min_ca_dist": 12.274523765761423
+    },
+    "tmpnn_d_epi_stab": 1.594
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 0.46972616279246804,
+    "best_at_16": 37.05340915527433,
+    "best_at_24": 39.77340915527433,
+    "best_muts": [
+      "T16E",
+      "V21I",
+      "G39P",
+      "N44E",
+      "M60R",
+      "N94E"
+    ],
+    "best_metrics": {
+      "reward": 39.77340915527433,
+      "evoef2_stab": 39.78,
+      "mpnn_llr": 1.5205006798108418,
+      "hydro_surf": 0.0043938964837793755,
+      "vdw_clash": -11.819999999999993,
+      "min_ca_dist": 8.406761085612308
+    },
+    "tmpnn_d_epi_stab": 1.3425
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 11.33499999999998,
+    "best_at_16": 15.478135318066785,
+    "best_at_24": 22.284726162792452,
+    "best_muts": [
+      "T16E",
+      "V33W",
+      "M60R",
+      "G65A",
+      "I96E",
+      "T115E"
+    ],
+    "best_metrics": {
+      "reward": 22.284726162792452,
+      "evoef2_stab": 25.019999999999982,
+      "mpnn_llr": 1.8996202945709229,
+      "hydro_surf": 0.04351589147168569,
+      "vdw_clash": 7.340000000000003,
+      "min_ca_dist": 9.227775769132307
+    },
+    "tmpnn_d_epi_stab": 1.129
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 1.454999999999984,
+    "best_at_16": 28.811689194145213,
+    "best_at_24": 40.491689194145216,
+    "best_muts": [
+      "R18K",
+      "G39P",
+      "N44R",
+      "M63K",
+      "N94E",
+      "T115Q"
+    ],
+    "best_metrics": {
+      "reward": 40.491689194145216,
+      "evoef2_stab": 40.75,
+      "mpnn_llr": 1.3392884135246277,
+      "hydro_surf": 0.17220720390318786,
+      "vdw_clash": -5.710000000000008,
+      "min_ca_dist": 8.406761085612308
+    },
+    "tmpnn_d_epi_stab": 1.3831
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 26.731887748566667,
+    "best_at_16": 35.153409155274325,
+    "best_at_24": 40.56340915527432,
+    "best_muts": [
+      "V21I",
+      "G39P",
+      "N44E",
+      "M63G",
+      "A80N",
+      "I96E",
+      "T115E",
+      "I123L"
+    ],
+    "best_metrics": {
+      "reward": 40.56340915527432,
+      "evoef2_stab": 40.56999999999999,
+      "mpnn_llr": 2.2931419610977173,
+      "hydro_surf": 0.0043938964837793755,
+      "vdw_clash": -16.53,
+      "min_ca_dist": 8.406761085612308
+    },
+    "tmpnn_d_epi_stab": 1.8962
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 21.574280405400717,
+    "best_at_16": 43.04668714945959,
+    "best_at_24": 51.056687149459584,
+    "best_muts": [
+      "V21L",
+      "V33W",
+      "G39P",
+      "M60R",
+      "L69I",
+      "I96A",
+      "T115E",
+      "I123L"
+    ],
+    "best_metrics": {
+      "reward": 51.056687149459584,
+      "evoef2_stab": 51.06999999999999,
+      "mpnn_llr": 1.7848382145166397,
+      "hydro_surf": 0.00887523369360412,
+      "vdw_clash": -12.649999999999977,
+      "min_ca_dist": 8.236911597770321
+    },
+    "tmpnn_d_epi_stab": 2.2966
+  },
+  {
+    "pdb": "1CEY_A",
+    "name": "CheY_Regulator",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": -2.766864681933205,
+    "best_at_16": 28.5,
+    "best_at_24": 41.972392656834046,
+    "best_muts": [
+      "V33W",
+      "V40A",
+      "G52Q",
+      "M60R",
+      "L69V",
+      "S79R",
+      "I96E",
+      "T115Q"
+    ],
+    "best_metrics": {
+      "reward": 41.972392656834046,
+      "evoef2_stab": 41.97999999999999,
+      "mpnn_llr": 1.3943878561258316,
+      "hydro_surf": 0.005071562110630929,
+      "vdw_clash": -23.57000000000002,
+      "min_ca_dist": 9.491289844272169
+    },
+    "tmpnn_d_epi_stab": 1.0091
+  }
+]

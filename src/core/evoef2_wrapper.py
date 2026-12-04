@@ -1,6 +1,7 @@
-import os
 """Clean Python wrapper for EvoEF2 multi-point stability and physical energy decomposition."""
 from __future__ import annotations
+
+import os
 
 import hashlib
 import json
@@ -35,9 +36,48 @@ class EvoEF2Result:
     raw_terms: Dict[str, float]
     ok: bool = True
     error: str = ""
+    per_residue_ddg: Optional[Dict[str, Dict[str, float]]] = None
 
     def to_dict(self) -> dict:
         return asdict(self)
+
+
+PER_RES_CHANNELS = (
+    "total",
+    "vdw_clash",
+    "vdw_pack",
+    "hbond",
+    "electr",
+    "desolv_polar",
+    "desolv_hydro",
+    "rotamer",
+)
+
+
+def parse_per_residue_output(text: str) -> Tuple[Dict[str, float], Dict[str, Dict[str, float]]]:
+    """Parse PER_RESIDUE_ENERGY_START..END block emitted by EvoEF2 --per_residue."""
+    global_exact: Dict[str, float] = {}
+    per_res: Dict[str, Dict[str, float]] = {}
+    in_block = False
+    for line in text.splitlines():
+        s = line.strip()
+        if s == "PER_RESIDUE_ENERGY_START":
+            in_block = True
+            continue
+        if s == "PER_RESIDUE_ENERGY_END":
+            in_block = False
+            continue
+        if not in_block:
+            continue
+        if s.startswith("GLOBAL_EXACT"):
+            for k, v in re.findall(r"([a-z_]+)=([+-]?\d+\.\d+)", s):
+                global_exact[k] = float(v)
+        elif s.startswith("RES "):
+            parts = s.split()
+            rnum_str = parts[2]
+            vals = {k: float(v) for k, v in re.findall(r"([a-z_]+)=([+-]?\d+\.\d+)", s)}
+            per_res[rnum_str] = vals
+    return global_exact, per_res
 
 
 def parse_stability_output(text: str) -> Dict[str, float]:
@@ -118,9 +158,14 @@ class EvoEF2Oracle:
 
         self.repaired_pdb = self.cache_dir / f"{self.pdb_path.stem}_{chain}_Repair.pdb"
         self.wt_energy_path = self.cache_dir / f"{self.pdb_path.stem}_{chain}_wt_energy.json"
+        self.wt_per_res_path = self.cache_dir / f"{self.pdb_path.stem}_{chain}_wt_per_res.json"
         self._ensure_repaired()
         self.wt_terms = json.loads(self.wt_energy_path.read_text(encoding="utf-8"))
         self.wt_summary = summarize_energy(self.wt_terms)
+        self._ensure_wt_per_res()
+        self.wt_per_res: Dict[str, Dict[str, float]] = json.loads(
+            self.wt_per_res_path.read_text(encoding="utf-8")
+        )
         self.mut_cache_dir = self.cache_dir / "mut_cache"
         self.mut_cache_dir.mkdir(exist_ok=True)
 
@@ -132,11 +177,32 @@ class EvoEF2Oracle:
             cwd=str(EVOEF_DIR),
             capture_output=True,
             text=True,
+            errors="replace",
             timeout=timeout,
         )
         if proc.returncode != 0:
             raise RuntimeError(f"EvoEF2 failed ({proc.returncode}): {proc.stderr[:500]}")
         return proc.stdout
+
+    def _ensure_wt_per_res(self) -> None:
+        if self.wt_per_res_path.exists():
+            return
+        tag = f"tmp_wtpr_{hashlib.md5(str(self.repaired_pdb).encode()).hexdigest()[:10]}"
+        tmp_pdb = EVOEF_DIR / f"{tag}.pdb"
+        try:
+            shutil.copy2(self.repaired_pdb, tmp_pdb)
+            out = self._run_evoef2(
+                ["--command=ComputeStability", f"--pdb={tmp_pdb.name}", "--per_residue"],
+                EVOEF_DIR,
+                timeout=120,
+            )
+            _, per_res = parse_per_residue_output(out)
+            if not per_res:
+                raise RuntimeError(f"Failed to parse WT per-residue energies for {self.repaired_pdb}")
+            self.wt_per_res_path.write_text(json.dumps(per_res), encoding="utf-8")
+        finally:
+            if tmp_pdb.exists():
+                tmp_pdb.unlink()
 
     def _ensure_repaired(self) -> None:
         if self.repaired_pdb.exists() and self.wt_energy_path.exists():
@@ -184,14 +250,17 @@ class EvoEF2Oracle:
             parts.append(f"{wt}{self.chain}{pos}{mt}")
         return ",".join(parts) + ";"
 
-    def evaluate(self, mutations: List[str], use_cache: bool = True) -> EvoEF2Result:
+    def evaluate(
+        self, mutations: List[str], use_cache: bool = True, require_per_residue: bool = True
+    ) -> EvoEF2Result:
         canon = sorted(mutations, key=lambda x: (int(x[1:-1]), x))
         key = "_".join(canon) if canon else "WT"
         h = hashlib.sha256(f"{self.repaired_pdb.name}|{self.num_runs}|{key}".encode()).hexdigest()[:16]
         cache_file = self.mut_cache_dir / f"{h}.json"
         if use_cache and cache_file.exists():
             d = json.loads(cache_file.read_text(encoding="utf-8"))
-            return EvoEF2Result(**d)
+            if (not require_per_residue) or (d.get("per_residue_ddg") is not None):
+                return EvoEF2Result(**d)
 
         if not canon:
             return EvoEF2Result(
@@ -208,6 +277,7 @@ class EvoEF2Oracle:
                 wall_sec=0.0,
                 raw_terms=self.wt_terms,
                 ok=True,
+                per_residue_ddg={},
             )
 
         t0 = time.time()
@@ -229,16 +299,28 @@ class EvoEF2Oracle:
             )
             if not tmp_model.exists():
                 raise RuntimeError(f"BuildMutant did not produce {tmp_model.name}")
-            stab_out = self._run_evoef2(
-                ["--command=ComputeStability", f"--pdb={tmp_model.name}"],
-                EVOEF_DIR,
-                timeout=60,
-            )
+            stab_args = ["--command=ComputeStability", f"--pdb={tmp_model.name}"]
+            if require_per_residue:
+                stab_args.append("--per_residue")
+            stab_out = self._run_evoef2(stab_args, EVOEF_DIR, timeout=60)
             terms = parse_stability_output(stab_out)
             if "Total" not in terms:
                 raise RuntimeError("Failed to parse mutant Total energy")
             ms = summarize_energy(terms)
             ws = self.wt_summary
+
+            per_res_ddg: Optional[Dict[str, Dict[str, float]]] = None
+            if require_per_residue:
+                _, mut_pr = parse_per_residue_output(stab_out)
+                per_res_ddg = {}
+                for r_str, m_vals in mut_pr.items():
+                    w_vals = self.wt_per_res.get(r_str)
+                    if w_vals is None:
+                        continue
+                    deltas = {ch: round(m_vals[ch] - w_vals[ch], 5) for ch in PER_RES_CHANNELS}
+                    if any(abs(v) >= 1e-4 for v in deltas.values()):
+                        per_res_ddg[r_str] = deltas
+
             res = EvoEF2Result(
                 mutations=canon,
                 total_energy=ms["total"],
@@ -253,6 +335,7 @@ class EvoEF2Oracle:
                 wall_sec=time.time() - t0,
                 raw_terms=terms,
                 ok=True,
+                per_residue_ddg=per_res_ddg,
             )
             if use_cache:
                 cache_file.write_text(json.dumps(res.to_dict(), indent=2), encoding="utf-8")
@@ -273,14 +356,31 @@ class EvoEF2Oracle:
                 raw_terms={},
                 ok=False,
                 error=str(exc),
+                per_residue_ddg=None,
             )
         finally:
             for p in (tmp_pdb, tmp_list, tmp_model):
                 if p.exists():
                     p.unlink()
 
-    def evaluate_many(self, muts_list: List[List[str]], max_workers: int = 4, use_cache: bool = True) -> List[EvoEF2Result]:
+    def evaluate_many(
+        self,
+        muts_list: List[List[str]],
+        max_workers: int = 4,
+        use_cache: bool = True,
+        require_per_residue: bool = True,
+    ) -> List[EvoEF2Result]:
         if len(muts_list) <= 1 or max_workers <= 1:
-            return [self.evaluate(m, use_cache=use_cache) for m in muts_list]
+            return [
+                self.evaluate(m, use_cache=use_cache, require_per_residue=require_per_residue)
+                for m in muts_list
+            ]
         with ThreadPoolExecutor(max_workers=max_workers) as ex:
-            return list(ex.map(lambda m: self.evaluate(m, use_cache=use_cache), muts_list))
+            return list(
+                ex.map(
+                    lambda m: self.evaluate(
+                        m, use_cache=use_cache, require_per_residue=require_per_residue
+                    ),
+                    muts_list,
+                )
+            )

@@ -1,4 +1,3 @@
-import os
 """Generate and strictly audit Supplementary Fig. S1 (v3, Nature / BiB restrained editorial edition):
 De Novo ESMFold v1 3D Structural Fidelity Gallery Across All 15 Unseen Non-Homologous Protein Families (<20% Identity).
 
@@ -12,6 +11,8 @@ De Novo ESMFold v1 3D Structural Fidelity Gallery Across All 15 Unseen Non-Homol
 100% real ESMFold v1 predicted PDBs + ChimeraX 1.12 renders; passes all 4 strict QA gates.
 """
 from __future__ import annotations
+
+import os
 
 import csv
 import json
@@ -28,7 +29,7 @@ import numpy as np
 from PIL import Image
 from matplotlib.transforms import ScaledTranslation
 
-SKILL_SCRIPTS = Path(r"C:\Users\26518\.gemini\config\plugins\nature-skills\skills\nature-figure\scripts")
+SKILL_SCRIPTS = Path(r"")
 if str(SKILL_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SKILL_SCRIPTS))
 

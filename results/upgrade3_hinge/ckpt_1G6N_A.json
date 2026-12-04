@@ -1,0 +1,314 @@
+[
+  {
+    "pdb": "1G6N_A",
+    "name": "cAMP_Receptor_CRP",
+    "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 6.098761183950296,
+    "best_at_16": 6.434133737516529,
+    "best_at_24": 6.434133737516529,
+    "best_muts": [
+      "S117M",
+      "G132W",
+      "N133W",
+      "A198I"
+    ],
+    "best_metrics": {
+      "reward": 6.434133737516529,
+      "evoef2_stab": 10.5,
+      "mpnn_llr": 1.3202314376831055,
+      "hydro_surf": 2.230577508322315,
+      "vdw_clash": 3.4399999999999977,
+      "min_ca_dist": 3.7995462834831595
+    },
+    "tmpnn_d_epi_stab": 3.3023
+  },
+  {
+    "pdb": "1G6N_A",
+    "name": "cAMP_Receptor_CRP",
+    "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 8.720000000000027,
+    "best_at_16": 9.315749084663508,
+    "best_at_24": 11.769999999999982,
+    "best_muts": [
+      "H19R",
+      "S117Q",
+      "G132R",
+      "S197R"
+    ],
+    "best_metrics": {
+      "reward": 11.769999999999982,
+      "evoef2_stab": 11.769999999999982,
+      "mpnn_llr": 1.27499720454216,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.6400000000000006,
+      "min_ca_dist": 21.926795419533303
+    },
+    "tmpnn_d_epi_stab": 1.3916
+  },
+  {
+    "pdb": "1G6N_A",
+    "name": "cAMP_Receptor_CRP",
+    "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 7.759999999999991,
+    "best_at_16": 10.129999999999995,
+    "best_at_24": 12.539999999999964,
+    "best_muts": [
+      "S117R",
+      "G132R",
+      "A144R",
+      "S197R"
+    ],
+    "best_metrics": {
+      "reward": 12.539999999999964,
+      "evoef2_stab": 12.539999999999964,
+      "mpnn_llr": 1.162832349538803,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.8700000000000045,
+      "min_ca_dist": 12.585688992511791
+    },
+    "tmpnn_d_epi_stab": 1.5737
+  },
+  {
+    "pdb": "1G6N_A",
+    "name": "cAMP_Receptor_CRP",
+    "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 9.184999999999938,
+    "best_at_16": 11.249999999999964,
+    "best_at_24": 11.249999999999964,
+    "best_muts": [
+      "N133R",
+      "A144R",
+      "G184S",
+      "A198R"
+    ],
+    "best_metrics": {
+      "reward": 11.249999999999964,
+      "evoef2_stab": 11.789999999999964,
+      "mpnn_llr": 2.793148636817932,
+      "hydro_surf": 0.0,
+      "vdw_clash": 3.0799999999999983,
+      "min_ca_dist": 10.332539525231445
+    },
+    "tmpnn_d_epi_stab": 1.9378
+  },
+  {
+    "pdb": "1G6N_A",
+    "name": "cAMP_Receptor_CRP",
+    "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 6.098761183950296,
+    "best_at_16": 6.434133737516529,
+    "best_at_24": 7.568761183950274,
+    "best_muts": [
+      "S117M",
+      "G132W",
+      "S197R",
+      "A198I"
+    ],
+    "best_metrics": {
+      "reward": 7.568761183950274,
+      "evoef2_stab": 11.079999999999927,
+      "mpnn_llr": 0.972730964422226,
+      "hydro_surf": 1.7474925440331022,
+      "vdw_clash": 3.780000000000001,
+      "min_ca_dist": 3.8073493867506403
+    },
+    "tmpnn_d_epi_stab": 2.0597
+  },
+  {
+    "pdb": "1G6N_A",
+    "name": "cAMP_Receptor_CRP",
+    "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 8.58574908466349,
+    "best_at_16": 11.210749084663512,
+    "best_at_24": 13.39574908466355,
+    "best_muts": [
+      "H19K",
+      "S117R",
+      "S197R",
+      "A198V"
+    ],
+    "best_metrics": {
+      "reward": 13.39574908466355,
+      "evoef2_stab": 14.720000000000027,
+      "mpnn_llr": 1.5474623143672943,
+      "hydro_surf": 0.882833943557652,
+      "vdw_clash": 0.7999999999999972,
+      "min_ca_dist": 3.8073493867506403
+    },
+    "tmpnn_d_epi_stab": 0.8458
+  },
+  {
+    "pdb": "1G6N_A",
+    "name": "cAMP_Receptor_CRP",
+    "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 2.7633199020115216,
+    "best_at_16": 6.203319902011598,
+    "best_at_24": 6.203319902011598,
+    "best_muts": [
+      "C92V",
+      "S117R",
+      "N133R",
+      "A144R"
+    ],
+    "best_metrics": {
+      "reward": 6.203319902011598,
+      "evoef2_stab": 9.490000000000009,
+      "mpnn_llr": 1.0444281697273254,
+      "hydro_surf": 0.04778673199227664,
+      "vdw_clash": 8.429999999999993,
+      "min_ca_dist": 10.875066744457927
+    },
+    "tmpnn_d_epi_stab": 1.5026
+  },
+  {
+    "pdb": "1G6N_A",
+    "name": "cAMP_Receptor_CRP",
+    "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 6.169999999999959,
+    "best_at_16": 9.059999999999945,
+    "best_at_24": 10.980000000000018,
+    "best_muts": [
+      "M114K",
+      "N133R",
+      "G184S",
+      "A198R"
+    ],
+    "best_metrics": {
+      "reward": 10.980000000000018,
+      "evoef2_stab": 10.980000000000018,
+      "mpnn_llr": 2.950717568397522,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.519999999999996,
+      "min_ca_dist": 10.332539525231445
+    },
+    "tmpnn_d_epi_stab": 1.6967
+  },
+  {
+    "pdb": "1G6N_A",
+    "name": "cAMP_Receptor_CRP",
+    "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 6.098761183950296,
+    "best_at_16": 6.434133737516529,
+    "best_at_24": 6.647730889729088,
+    "best_muts": [
+      "S117M",
+      "N133W",
+      "N149W",
+      "A198I"
+    ],
+    "best_metrics": {
+      "reward": 6.647730889729088,
+      "evoef2_stab": 11.850000000000023,
+      "mpnn_llr": 1.2600919604301453,
+      "hydro_surf": 2.9948460735139557,
+      "vdw_clash": 3.4200000000000017,
+      "min_ca_dist": 11.915103433003065
+    },
+    "tmpnn_d_epi_stab": 2.888
+  },
+  {
+    "pdb": "1G6N_A",
+    "name": "cAMP_Receptor_CRP",
+    "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 10.629999999999995,
+    "best_at_16": 12.340000000000032,
+    "best_at_24": 12.340000000000032,
+    "best_muts": [
+      "H19Q",
+      "S117E",
+      "G132W",
+      "A198Q"
+    ],
+    "best_metrics": {
+      "reward": 12.340000000000032,
+      "evoef2_stab": 12.340000000000032,
+      "mpnn_llr": 1.1681362986564636,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.3200000000000074,
+      "min_ca_dist": 21.926795419533303
+    },
+    "tmpnn_d_epi_stab": 0.9927
+  },
+  {
+    "pdb": "1G6N_A",
+    "name": "cAMP_Receptor_CRP",
+    "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 8.919999999999959,
+    "best_at_16": 11.840000000000032,
+    "best_at_24": 11.840000000000032,
+    "best_muts": [
+      "H31R",
+      "T38K",
+      "M114K",
+      "S117K"
+    ],
+    "best_metrics": {
+      "reward": 11.840000000000032,
+      "evoef2_stab": 11.840000000000032,
+      "mpnn_llr": 1.3195039927959442,
+      "hydro_surf": 0.0,
+      "vdw_clash": -0.5100000000000051,
+      "min_ca_dist": 5.0803776290757225
+    },
+    "tmpnn_d_epi_stab": 0.3807
+  },
+  {
+    "pdb": "1G6N_A",
+    "name": "cAMP_Receptor_CRP",
+    "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 10.165000000000013,
+    "best_at_16": 11.740000000000009,
+    "best_at_24": 11.740000000000009,
+    "best_muts": [
+      "A91D",
+      "N133R",
+      "G184S",
+      "A198R"
+    ],
+    "best_metrics": {
+      "reward": 11.740000000000009,
+      "evoef2_stab": 11.740000000000009,
+      "mpnn_llr": 2.825169026851654,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.6500000000000057,
+      "min_ca_dist": 10.332539525231445
+    },
+    "tmpnn_d_epi_stab": 1.9293
+  }
+]

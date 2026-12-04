@@ -1,6 +1,7 @@
-import os
 """Finalize complete 75/75 ESMFold v1 structure fidelity analysis, Table 5 (.csv/.md/.tex), and Fig 5 (.pdf/.png)."""
 from __future__ import annotations
+
+import os
 
 import csv
 import json

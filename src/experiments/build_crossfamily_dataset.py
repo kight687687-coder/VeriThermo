@@ -1,6 +1,7 @@
-import os
 """Phase 4.1: Build MMseqs2-verified (<30% identity) 8-Train + 15-Unseen-Family-Test Protein Benchmark."""
 from __future__ import annotations
+
+import os
 
 import json
 import subprocess

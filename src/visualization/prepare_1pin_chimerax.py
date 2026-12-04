@@ -1,4 +1,3 @@
-import os
 """Prepare catalytic-domain-aligned (PDB 45-163) 1PIN_A PDBs and UCSF ChimeraX rendering script.
 
 Superimposes ONLY the 3 requested ESMFold v1 structures (no crystal structure):
@@ -16,6 +15,8 @@ Operations:
 - Writes a reproducible headless UCSF ChimeraX command script (.cxc) for 2400x2400 supersample-4 PNG export.
 """
 from __future__ import annotations
+
+import os
 
 import json
 from pathlib import Path

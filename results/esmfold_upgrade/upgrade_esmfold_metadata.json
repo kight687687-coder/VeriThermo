@@ -1,0 +1,942 @@
+[
+  {
+    "seq_id": "MAIN15__4LYZ_A__M5_Exact_ModeB",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "4LYZ_A",
+    "group": "M5_Exact_ModeB",
+    "muts": [
+      "A10Q",
+      "N27D",
+      "V109P",
+      "A122K"
+    ],
+    "reward": 20.22999999999996,
+    "length": 129
+  },
+  {
+    "seq_id": "MAIN15__4LYZ_A__M5_Exact_ModeA",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "4LYZ_A",
+    "group": "M5_Exact_ModeA",
+    "muts": [
+      "N27D",
+      "N37G",
+      "V109P",
+      "A122R"
+    ],
+    "reward": 18.5,
+    "length": 129
+  },
+  {
+    "seq_id": "MAIN15__1BVC_A__M5_Exact_ModeB",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1BVC_A",
+    "group": "M5_Exact_ModeB",
+    "muts": [
+      "V13I",
+      "A19Q",
+      "H116K",
+      "N132R"
+    ],
+    "reward": 8.25750729431681,
+    "length": 153
+  },
+  {
+    "seq_id": "MAIN15__1BVC_A__M5_Exact_ModeA",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1BVC_A",
+    "group": "M5_Exact_ModeA",
+    "muts": [
+      "V13I",
+      "H81N",
+      "H116K",
+      "N132K"
+    ],
+    "reward": 6.719999999999914,
+    "length": 153
+  },
+  {
+    "seq_id": "MAIN15__1SNC_A__M5_Exact_ModeB",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1SNC_A",
+    "group": "M5_Exact_ModeB",
+    "muts": [
+      "H46N",
+      "S59Q",
+      "V66L",
+      "A130E"
+    ],
+    "reward": 13.079999999999927,
+    "length": 135
+  },
+  {
+    "seq_id": "MAIN15__1SNC_A__M5_Exact_ModeA",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1SNC_A",
+    "group": "M5_Exact_ModeA",
+    "muts": [
+      "A17V",
+      "H46N",
+      "V66L",
+      "A130E"
+    ],
+    "reward": 18.340000000000032,
+    "length": 135
+  },
+  {
+    "seq_id": "MAIN15__1UBQ_A__M5_Exact_ModeB",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1UBQ_A",
+    "group": "M5_Exact_ModeB",
+    "muts": [
+      "A28K",
+      "G53D",
+      "S57K",
+      "E64D"
+    ],
+    "reward": 14.810000000000002,
+    "length": 76
+  },
+  {
+    "seq_id": "MAIN15__1UBQ_A__M5_Exact_ModeA",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1UBQ_A",
+    "group": "M5_Exact_ModeA",
+    "muts": [
+      "A28K",
+      "G53D",
+      "S57K",
+      "E64N"
+    ],
+    "reward": 12.460000000000036,
+    "length": 76
+  },
+  {
+    "seq_id": "MAIN15__2AFG_A__M5_Exact_ModeB",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "2AFG_A",
+    "group": "M5_Exact_ModeB",
+    "muts": [
+      "Q40R",
+      "S47E",
+      "D70N",
+      "P121D"
+    ],
+    "reward": 11.889999999999986,
+    "length": 129
+  },
+  {
+    "seq_id": "MAIN15__2AFG_A__M5_Exact_ModeA",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "2AFG_A",
+    "group": "M5_Exact_ModeA",
+    "muts": [
+      "S17R",
+      "V51E",
+      "P121D",
+      "R122E"
+    ],
+    "reward": 15.339999999999975,
+    "length": 129
+  },
+  {
+    "seq_id": "MAIN15__1CEY_A__M5_Exact_ModeB",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1CEY_A",
+    "group": "M5_Exact_ModeB",
+    "muts": [
+      "G39P",
+      "M63G",
+      "I96E",
+      "T115E"
+    ],
+    "reward": 32.349999999999994,
+    "length": 128
+  },
+  {
+    "seq_id": "MAIN15__1CEY_A__M5_Exact_ModeA",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1CEY_A",
+    "group": "M5_Exact_ModeA",
+    "muts": [
+      "V21I",
+      "V40E",
+      "A90V",
+      "Y106T"
+    ],
+    "reward": 20.120000000000005,
+    "length": 128
+  },
+  {
+    "seq_id": "MAIN15__2IFB_A__M5_Exact_ModeB",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "2IFB_A",
+    "group": "M5_Exact_ModeB",
+    "muts": [
+      "K7R",
+      "V25E",
+      "S71K",
+      "S109K"
+    ],
+    "reward": 7.740000000000009,
+    "length": 131
+  },
+  {
+    "seq_id": "MAIN15__2IFB_A__M5_Exact_ModeA",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "2IFB_A",
+    "group": "M5_Exact_ModeA",
+    "muts": [
+      "N24D",
+      "S71T",
+      "A104I",
+      "N111G"
+    ],
+    "reward": 11.210000000000036,
+    "length": 131
+  },
+  {
+    "seq_id": "MAIN15__1TEN_A__M5_Exact_ModeB",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1TEN_A",
+    "group": "M5_Exact_ModeB",
+    "muts": [
+      "A805P",
+      "F824E",
+      "A828D",
+      "G861T"
+    ],
+    "reward": 11.5,
+    "length": 89
+  },
+  {
+    "seq_id": "MAIN15__1TEN_A__M5_Exact_ModeA",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1TEN_A",
+    "group": "M5_Exact_ModeA",
+    "muts": [
+      "A805P",
+      "Q808N",
+      "A828D",
+      "G861T"
+    ],
+    "reward": 11.639999999999986,
+    "length": 89
+  },
+  {
+    "seq_id": "MAIN15__1RTB_A__M5_Exact_ModeB",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1RTB_A",
+    "group": "M5_Exact_ModeB",
+    "muts": [
+      "A6K",
+      "A64T",
+      "A96T",
+      "S123W"
+    ],
+    "reward": 21.310000000000002,
+    "length": 124
+  },
+  {
+    "seq_id": "MAIN15__1RTB_A__M5_Exact_ModeA",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1RTB_A",
+    "group": "M5_Exact_ModeA",
+    "muts": [
+      "N34G",
+      "E49A",
+      "A96E",
+      "A122S"
+    ],
+    "reward": 12.160000000000025,
+    "length": 124
+  },
+  {
+    "seq_id": "MAIN15__1FKB_A__M5_Exact_ModeB",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1FKB_A",
+    "group": "M5_Exact_ModeB",
+    "muts": [
+      "T14N",
+      "C22V",
+      "M29W",
+      "Q70E"
+    ],
+    "reward": 9.885000000000002,
+    "length": 107
+  },
+  {
+    "seq_id": "MAIN15__1FKB_A__M5_Exact_ModeA",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1FKB_A",
+    "group": "M5_Exact_ModeA",
+    "muts": [
+      "M29W",
+      "M49V",
+      "K73R",
+      "H87Y"
+    ],
+    "reward": 7.430000000000014,
+    "length": 107
+  },
+  {
+    "seq_id": "MAIN15__2ABD_A__M5_Exact_ModeB",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "2ABD_A",
+    "group": "M5_Exact_ModeB",
+    "muts": [
+      "A20S",
+      "I39D",
+      "M70K",
+      "D75E"
+    ],
+    "reward": 24.059999999999974,
+    "length": 86
+  },
+  {
+    "seq_id": "MAIN15__2ABD_A__M5_Exact_ModeA",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "2ABD_A",
+    "group": "M5_Exact_ModeA",
+    "muts": [
+      "A3G",
+      "E42G",
+      "G51E",
+      "A72K"
+    ],
+    "reward": 25.819999999999993,
+    "length": 86
+  },
+  {
+    "seq_id": "MAIN15__1XNB_A__M5_Exact_ModeB",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1XNB_A",
+    "group": "M5_Exact_ModeB",
+    "muts": [
+      "S74N",
+      "A142N",
+      "M158L",
+      "A165G"
+    ],
+    "reward": 15.30664045676652,
+    "length": 185
+  },
+  {
+    "seq_id": "MAIN15__1XNB_A__M5_Exact_ModeA",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1XNB_A",
+    "group": "M5_Exact_ModeA",
+    "muts": [
+      "G56S",
+      "S117T",
+      "D121G",
+      "M158L"
+    ],
+    "reward": 11.589999999999918,
+    "length": 185
+  },
+  {
+    "seq_id": "MAIN15__1BTL_A__M5_Exact_ModeB",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1BTL_A",
+    "group": "M5_Exact_ModeB",
+    "muts": [
+      "G78A",
+      "T140K",
+      "T188R",
+      "S258E"
+    ],
+    "reward": 16.544999999999963,
+    "length": 263
+  },
+  {
+    "seq_id": "MAIN15__1BTL_A__M5_Exact_ModeA",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1BTL_A",
+    "group": "M5_Exact_ModeA",
+    "muts": [
+      "G78A",
+      "T140K",
+      "L201P",
+      "S258E"
+    ],
+    "reward": 15.070000000000064,
+    "length": 263
+  },
+  {
+    "seq_id": "MAIN15__1CA2_A__M5_Exact_ModeB",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1CA2_A",
+    "group": "M5_Exact_ModeB",
+    "muts": [
+      "S48E",
+      "L100N",
+      "V223M",
+      "A248P"
+    ],
+    "reward": 14.939999999999827,
+    "length": 256
+  },
+  {
+    "seq_id": "MAIN15__1CA2_A__M5_Exact_ModeA",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1CA2_A",
+    "group": "M5_Exact_ModeA",
+    "muts": [
+      "S48E",
+      "L100T",
+      "K111G",
+      "V223M"
+    ],
+    "reward": 15.849999999999909,
+    "length": 256
+  },
+  {
+    "seq_id": "MAIN15__1PIN_A__M5_Exact_ModeB",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1PIN_A",
+    "group": "M5_Exact_ModeB",
+    "muts": [
+      "S16K",
+      "S18N",
+      "S32E",
+      "G91E"
+    ],
+    "reward": 9.950000000000045,
+    "length": 153
+  },
+  {
+    "seq_id": "MAIN15__1PIN_A__M5_Exact_ModeA",
+    "suite": "MAIN15_UPGRADE1",
+    "pdb": "1PIN_A",
+    "group": "M5_Exact_ModeA",
+    "muts": [
+      "S18G",
+      "G20N",
+      "G91E",
+      "A118N"
+    ],
+    "reward": 10.870000000000005,
+    "length": 153
+  },
+  {
+    "seq_id": "HINGE__1PIN_A__WT",
+    "suite": "HINGE_STRESS",
+    "pdb": "1PIN_A",
+    "group": "WT",
+    "muts": [],
+    "reward": 0.0,
+    "length": 153
+  },
+  {
+    "seq_id": "HINGE__1PIN_A__M1_TopK_Stacking",
+    "suite": "HINGE_STRESS",
+    "pdb": "1PIN_A",
+    "group": "M1_TopK_Stacking",
+    "muts": [
+      "S18G",
+      "C57V",
+      "G91M",
+      "S138A"
+    ],
+    "reward": 5.385442944006791,
+    "length": 153
+  },
+  {
+    "seq_id": "HINGE__1PIN_A__M3_Evo_GA",
+    "suite": "HINGE_STRESS",
+    "pdb": "1PIN_A",
+    "group": "M3_Evo_GA",
+    "muts": [
+      "G20N",
+      "G91R",
+      "S108R",
+      "T143K"
+    ],
+    "reward": 11.170000000000073,
+    "length": 153
+  },
+  {
+    "seq_id": "HINGE__1PIN_A__M6_PLM_MCMC",
+    "suite": "HINGE_STRESS",
+    "pdb": "1PIN_A",
+    "group": "M6_PLM_MCMC",
+    "muts": [
+      "S18N",
+      "G91E",
+      "S108A",
+      "A118N"
+    ],
+    "reward": 9.913254556791639,
+    "length": 153
+  },
+  {
+    "seq_id": "HINGE__1PIN_A__M5_VeriThermo_Exact",
+    "suite": "HINGE_STRESS",
+    "pdb": "1PIN_A",
+    "group": "M5_VeriThermo_Exact",
+    "muts": [
+      "S16E",
+      "G91E",
+      "A118R",
+      "T143K"
+    ],
+    "reward": 8.350000000000023,
+    "length": 153
+  },
+  {
+    "seq_id": "HINGE__1CLL_A__WT",
+    "suite": "HINGE_STRESS",
+    "pdb": "1CLL_A",
+    "group": "WT",
+    "muts": [],
+    "reward": 0.0,
+    "length": 144
+  },
+  {
+    "seq_id": "HINGE__1CLL_A__M1_TopK_Stacking",
+    "suite": "HINGE_STRESS",
+    "pdb": "1CLL_A",
+    "group": "M1_TopK_Stacking",
+    "muts": [
+      "D50K",
+      "M71W",
+      "D80R",
+      "D122L"
+    ],
+    "reward": 8.568293181531185,
+    "length": 144
+  },
+  {
+    "seq_id": "HINGE__1CLL_A__M3_Evo_GA",
+    "suite": "HINGE_STRESS",
+    "pdb": "1CLL_A",
+    "group": "M3_Evo_GA",
+    "muts": [
+      "D80Q",
+      "E87K",
+      "T110E",
+      "D122K"
+    ],
+    "reward": 15.080000000000041,
+    "length": 144
+  },
+  {
+    "seq_id": "HINGE__1CLL_A__M6_PLM_MCMC",
+    "suite": "HINGE_STRESS",
+    "pdb": "1CLL_A",
+    "group": "M6_PLM_MCMC",
+    "muts": [
+      "L4M",
+      "D50K",
+      "E87R",
+      "D122K"
+    ],
+    "reward": 16.350000000000023,
+    "length": 144
+  },
+  {
+    "seq_id": "HINGE__1CLL_A__M5_VeriThermo_Exact",
+    "suite": "HINGE_STRESS",
+    "pdb": "1CLL_A",
+    "group": "M5_VeriThermo_Exact",
+    "muts": [
+      "D50K",
+      "D80R",
+      "H107E",
+      "D122K"
+    ],
+    "reward": 17.440000000000055,
+    "length": 144
+  },
+  {
+    "seq_id": "HINGE__4AKE_A__WT",
+    "suite": "HINGE_STRESS",
+    "pdb": "4AKE_A",
+    "group": "WT",
+    "muts": [],
+    "reward": 0.0,
+    "length": 214
+  },
+  {
+    "seq_id": "HINGE__4AKE_A__M1_TopK_Stacking",
+    "suite": "HINGE_STRESS",
+    "pdb": "4AKE_A",
+    "group": "M1_TopK_Stacking",
+    "muts": [
+      "A17V",
+      "E98R",
+      "G180E",
+      "S183M"
+    ],
+    "reward": 9.06278892107872,
+    "length": 214
+  },
+  {
+    "seq_id": "HINGE__4AKE_A__M3_Evo_GA",
+    "suite": "HINGE_STRESS",
+    "pdb": "4AKE_A",
+    "group": "M3_Evo_GA",
+    "muts": [
+      "P91K",
+      "P128K",
+      "V169E",
+      "S183Q"
+    ],
+    "reward": 13.309999999999945,
+    "length": 214
+  },
+  {
+    "seq_id": "HINGE__4AKE_A__M6_PLM_MCMC",
+    "suite": "HINGE_STRESS",
+    "pdb": "4AKE_A",
+    "group": "M6_PLM_MCMC",
+    "muts": [
+      "S41E",
+      "L58R",
+      "P91K",
+      "G180R"
+    ],
+    "reward": 13.430000000000064,
+    "length": 214
+  },
+  {
+    "seq_id": "HINGE__4AKE_A__M5_VeriThermo_Exact",
+    "suite": "HINGE_STRESS",
+    "pdb": "4AKE_A",
+    "group": "M5_VeriThermo_Exact",
+    "muts": [
+      "L58K",
+      "D94Q",
+      "T163E",
+      "G180E"
+    ],
+    "reward": 17.730000000000018,
+    "length": 214
+  },
+  {
+    "seq_id": "HINGE__2LAO_A__WT",
+    "suite": "HINGE_STRESS",
+    "pdb": "2LAO_A",
+    "group": "WT",
+    "muts": [],
+    "reward": 0.0,
+    "length": 238
+  },
+  {
+    "seq_id": "HINGE__2LAO_A__M1_TopK_Stacking",
+    "suite": "HINGE_STRESS",
+    "pdb": "2LAO_A",
+    "group": "M1_TopK_Stacking",
+    "muts": [
+      "Y14R",
+      "A97K",
+      "S166L",
+      "T195V"
+    ],
+    "reward": 6.784415239702673,
+    "length": 238
+  },
+  {
+    "seq_id": "HINGE__2LAO_A__M3_Evo_GA",
+    "suite": "HINGE_STRESS",
+    "pdb": "2LAO_A",
+    "group": "M3_Evo_GA",
+    "muts": [
+      "A15P",
+      "L145Q",
+      "S166M",
+      "S184P"
+    ],
+    "reward": 10.929139966696727,
+    "length": 238
+  },
+  {
+    "seq_id": "HINGE__2LAO_A__M6_PLM_MCMC",
+    "suite": "HINGE_STRESS",
+    "pdb": "2LAO_A",
+    "group": "M6_PLM_MCMC",
+    "muts": [
+      "Y14R",
+      "S148Q",
+      "T151S",
+      "S166L"
+    ],
+    "reward": 7.865201424742652,
+    "length": 238
+  },
+  {
+    "seq_id": "HINGE__2LAO_A__M5_VeriThermo_Exact",
+    "suite": "HINGE_STRESS",
+    "pdb": "2LAO_A",
+    "group": "M5_VeriThermo_Exact",
+    "muts": [
+      "A15P",
+      "A124K",
+      "S148Q",
+      "S166R"
+    ],
+    "reward": 9.019999999999982,
+    "length": 238
+  },
+  {
+    "seq_id": "HINGE__1G6N_A__WT",
+    "suite": "HINGE_STRESS",
+    "pdb": "1G6N_A",
+    "group": "WT",
+    "muts": [],
+    "reward": 0.0,
+    "length": 200
+  },
+  {
+    "seq_id": "HINGE__1G6N_A__M1_TopK_Stacking",
+    "suite": "HINGE_STRESS",
+    "pdb": "1G6N_A",
+    "group": "M1_TopK_Stacking",
+    "muts": [
+      "S117M",
+      "G132W",
+      "S197R",
+      "A198I"
+    ],
+    "reward": 7.568761183950274,
+    "length": 200
+  },
+  {
+    "seq_id": "HINGE__1G6N_A__M3_Evo_GA",
+    "suite": "HINGE_STRESS",
+    "pdb": "1G6N_A",
+    "group": "M3_Evo_GA",
+    "muts": [
+      "H19K",
+      "S117R",
+      "S197R",
+      "A198V"
+    ],
+    "reward": 13.39574908466355,
+    "length": 200
+  },
+  {
+    "seq_id": "HINGE__1G6N_A__M6_PLM_MCMC",
+    "suite": "HINGE_STRESS",
+    "pdb": "1G6N_A",
+    "group": "M6_PLM_MCMC",
+    "muts": [
+      "S117R",
+      "G132R",
+      "A144R",
+      "S197R"
+    ],
+    "reward": 12.539999999999964,
+    "length": 200
+  },
+  {
+    "seq_id": "HINGE__1G6N_A__M5_VeriThermo_Exact",
+    "suite": "HINGE_STRESS",
+    "pdb": "1G6N_A",
+    "group": "M5_VeriThermo_Exact",
+    "muts": [
+      "A91D",
+      "N133R",
+      "G184S",
+      "A198R"
+    ],
+    "reward": 11.740000000000009,
+    "length": 200
+  },
+  {
+    "seq_id": "HINGE__9PAP_A__WT",
+    "suite": "HINGE_STRESS",
+    "pdb": "9PAP_A",
+    "group": "WT",
+    "muts": [],
+    "reward": 0.0,
+    "length": 211
+  },
+  {
+    "seq_id": "HINGE__9PAP_A__M1_TopK_Stacking",
+    "suite": "HINGE_STRESS",
+    "pdb": "9PAP_A",
+    "group": "M1_TopK_Stacking",
+    "muts": [
+      "K39Y",
+      "R83A",
+      "S124A",
+      "K211W"
+    ],
+    "reward": -30.907410072019097,
+    "length": 211
+  },
+  {
+    "seq_id": "HINGE__9PAP_A__M3_Evo_GA",
+    "suite": "HINGE_STRESS",
+    "pdb": "9PAP_A",
+    "group": "M3_Evo_GA",
+    "muts": [
+      "R83E",
+      "G119N",
+      "Y123E",
+      "L143N"
+    ],
+    "reward": 8.076345105273111,
+    "length": 211
+  },
+  {
+    "seq_id": "HINGE__9PAP_A__M6_PLM_MCMC",
+    "suite": "HINGE_STRESS",
+    "pdb": "9PAP_A",
+    "group": "M6_PLM_MCMC",
+    "muts": [
+      "I38W",
+      "Y94Q",
+      "Q118E",
+      "S131A"
+    ],
+    "reward": 8.936081416853627,
+    "length": 211
+  },
+  {
+    "seq_id": "HINGE__9PAP_A__M5_VeriThermo_Exact",
+    "suite": "HINGE_STRESS",
+    "pdb": "9PAP_A",
+    "group": "M5_VeriThermo_Exact",
+    "muts": [
+      "Y94E",
+      "Q118E",
+      "G138S",
+      "L143N"
+    ],
+    "reward": 13.670000000000073,
+    "length": 211
+  },
+  {
+    "seq_id": "HINGE__4GCR_A__WT",
+    "suite": "HINGE_STRESS",
+    "pdb": "4GCR_A",
+    "group": "WT",
+    "muts": [],
+    "reward": 0.0,
+    "length": 174
+  },
+  {
+    "seq_id": "HINGE__4GCR_A__M1_TopK_Stacking",
+    "suite": "HINGE_STRESS",
+    "pdb": "4GCR_A",
+    "group": "M1_TopK_Stacking",
+    "muts": [
+      "C18V",
+      "S103Y",
+      "N125L",
+      "R147M"
+    ],
+    "reward": 3.7019099138617415,
+    "length": 174
+  },
+  {
+    "seq_id": "HINGE__4GCR_A__M3_Evo_GA",
+    "suite": "HINGE_STRESS",
+    "pdb": "4GCR_A",
+    "group": "M3_Evo_GA",
+    "muts": [
+      "S103W",
+      "N125E",
+      "S138H",
+      "M160T"
+    ],
+    "reward": 10.129999999999995,
+    "length": 174
+  },
+  {
+    "seq_id": "HINGE__4GCR_A__M6_PLM_MCMC",
+    "suite": "HINGE_STRESS",
+    "pdb": "4GCR_A",
+    "group": "M6_PLM_MCMC",
+    "muts": [
+      "C18V",
+      "S103W",
+      "M160A",
+      "F173P"
+    ],
+    "reward": 9.699725154830254,
+    "length": 174
+  },
+  {
+    "seq_id": "HINGE__4GCR_A__M5_VeriThermo_Exact",
+    "suite": "HINGE_STRESS",
+    "pdb": "4GCR_A",
+    "group": "M5_VeriThermo_Exact",
+    "muts": [
+      "C18V",
+      "S103H",
+      "M136E",
+      "M160S"
+    ],
+    "reward": 14.429725154830173,
+    "length": 174
+  },
+  {
+    "seq_id": "HINGE__1MZP_A__WT",
+    "suite": "HINGE_STRESS",
+    "pdb": "1MZP_A",
+    "group": "WT",
+    "muts": [],
+    "reward": 0.0,
+    "length": 213
+  },
+  {
+    "seq_id": "HINGE__1MZP_A__M1_TopK_Stacking",
+    "suite": "HINGE_STRESS",
+    "pdb": "1MZP_A",
+    "group": "M1_TopK_Stacking",
+    "muts": [
+      "K101E",
+      "G121W",
+      "E191M",
+      "N202D"
+    ],
+    "reward": 51.7309023697972,
+    "length": 213
+  },
+  {
+    "seq_id": "HINGE__1MZP_A__M3_Evo_GA",
+    "suite": "HINGE_STRESS",
+    "pdb": "1MZP_A",
+    "group": "M3_Evo_GA",
+    "muts": [
+      "T18E",
+      "V22G",
+      "Q106D",
+      "N202D"
+    ],
+    "reward": 61.870000000000005,
+    "length": 213
+  },
+  {
+    "seq_id": "HINGE__1MZP_A__M6_PLM_MCMC",
+    "suite": "HINGE_STRESS",
+    "pdb": "1MZP_A",
+    "group": "M6_PLM_MCMC",
+    "muts": [
+      "T18P",
+      "V22D",
+      "G121S",
+      "N202D"
+    ],
+    "reward": 58.200000000000045,
+    "length": 213
+  },
+  {
+    "seq_id": "HINGE__1MZP_A__M5_VeriThermo_Exact",
+    "suite": "HINGE_STRESS",
+    "pdb": "1MZP_A",
+    "group": "M5_VeriThermo_Exact",
+    "muts": [
+      "L12I",
+      "V22P",
+      "G121Q",
+      "N202D"
+    ],
+    "reward": 61.057382988787694,
+    "length": 213
+  }
+]

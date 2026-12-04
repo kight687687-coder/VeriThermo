@@ -1,0 +1,1766 @@
+[
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -8.622530356448003,
+    "best_at_16": -8.622530356448003,
+    "best_at_24": -3.629942508012011,
+    "best_muts": [
+      "Q2V",
+      "E24A",
+      "A28R",
+      "Q40W"
+    ],
+    "best_metrics": {
+      "reward": -3.629942508012011,
+      "evoef2_stab": 5.770000000000039,
+      "mpnn_llr": 0.06322520971298218,
+      "hydro_surf": 6.2666283386747,
+      "vdw_clash": 0.21999999999999886,
+      "min_ca_dist": 6.375218578799901
+    },
+    "tmpnn_d_epi_stab": 1.3237
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": -1.7969058206050073,
+    "best_at_16": 4.2900000000000205,
+    "best_at_24": 4.2900000000000205,
+    "best_muts": [
+      "Q2E",
+      "F4K",
+      "K11R",
+      "T14E"
+    ],
+    "best_metrics": {
+      "reward": 4.2900000000000205,
+      "evoef2_stab": 4.2900000000000205,
+      "mpnn_llr": 0.07818874716758728,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.509999999999998,
+      "min_ca_dist": 4.620087867251789
+    },
+    "tmpnn_d_epi_stab": -2.6393
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 13.009999999999991,
+    "best_at_16": 13.310000000000002,
+    "best_at_24": 13.310000000000002,
+    "best_muts": [
+      "N25Q",
+      "A28R",
+      "G53S",
+      "E64D"
+    ],
+    "best_metrics": {
+      "reward": 13.310000000000002,
+      "evoef2_stab": 13.310000000000002,
+      "mpnn_llr": 0.5984771251678467,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.3500000000000014,
+      "min_ca_dist": 5.016128663796524
+    },
+    "tmpnn_d_epi_stab": 0.1127
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 8.370000000000005,
+    "best_at_16": 9.980000000000018,
+    "best_at_24": 10.810000000000002,
+    "best_muts": [
+      "Q2R",
+      "N25R",
+      "G53D",
+      "L73P"
+    ],
+    "best_metrics": {
+      "reward": 10.810000000000002,
+      "evoef2_stab": 10.810000000000002,
+      "mpnn_llr": 0.3936325013637543,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.8999999999999986,
+      "min_ca_dist": 9.140913752139937
+    },
+    "tmpnn_d_epi_stab": -0.0622
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 5.313544948242634,
+    "best_at_16": 5.939999999999998,
+    "best_at_24": 6.420000000000016,
+    "best_muts": [
+      "N25E",
+      "A28K",
+      "G53H",
+      "S57K"
+    ],
+    "best_metrics": {
+      "reward": 6.420000000000016,
+      "evoef2_stab": 6.420000000000016,
+      "mpnn_llr": 0.4004386067390442,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.6799999999999997,
+      "min_ca_dist": 5.016128663796524
+    },
+    "tmpnn_d_epi_stab": 0.1149
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 9.590000000000032,
+    "best_at_16": 10.709999999999994,
+    "best_at_24": 10.709999999999994,
+    "best_muts": [
+      "V5I",
+      "A28K",
+      "S57K",
+      "E64D"
+    ],
+    "best_metrics": {
+      "reward": 10.709999999999994,
+      "evoef2_stab": 10.819999999999993,
+      "mpnn_llr": 0.29886624217033386,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.219999999999999,
+      "min_ca_dist": 10.014374527323607
+    },
+    "tmpnn_d_epi_stab": 0.7257
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -8.622530356448003,
+    "best_at_16": -8.622530356448003,
+    "best_at_24": -6.959134769373265,
+    "best_muts": [
+      "Q2V",
+      "A28R",
+      "D32E",
+      "R72W"
+    ],
+    "best_metrics": {
+      "reward": -6.959134769373265,
+      "evoef2_stab": -0.3199999999999932,
+      "mpnn_llr": -0.1740054190158844,
+      "hydro_surf": 4.426089846248848,
+      "vdw_clash": 0.3999999999999915,
+      "min_ca_dist": 6.097873812481207
+    },
+    "tmpnn_d_epi_stab": 1.1997
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": 2.8100000000000023,
+    "best_at_16": 8.410000000000025,
+    "best_at_24": 10.139999999999986,
+    "best_muts": [
+      "A28R",
+      "D32K",
+      "G53S",
+      "E64D"
+    ],
+    "best_metrics": {
+      "reward": 10.139999999999986,
+      "evoef2_stab": 10.139999999999986,
+      "mpnn_llr": 0.653619647026062,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.9299999999999926,
+      "min_ca_dist": 6.097873812481207
+    },
+    "tmpnn_d_epi_stab": 0.0599
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 12.069999999999993,
+    "best_at_16": 13.79000000000002,
+    "best_at_24": 13.879999999999995,
+    "best_muts": [
+      "N25K",
+      "A28K",
+      "E64D",
+      "L73K"
+    ],
+    "best_metrics": {
+      "reward": 13.879999999999995,
+      "evoef2_stab": 13.879999999999995,
+      "mpnn_llr": 0.5571217238903046,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.3500000000000014,
+      "min_ca_dist": 5.016128663796524
+    },
+    "tmpnn_d_epi_stab": 0.3625
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 5.595217157026972,
+    "best_at_16": 8.329282516021756,
+    "best_at_24": 8.329282516021756,
+    "best_muts": [
+      "E24R",
+      "A28Q",
+      "D39E",
+      "Q40H"
+    ],
+    "best_metrics": {
+      "reward": 8.329282516021756,
+      "evoef2_stab": 8.420000000000016,
+      "mpnn_llr": 0.23301860690116882,
+      "hydro_surf": 0.06047832265217373,
+      "vdw_clash": 0.7999999999999972,
+      "min_ca_dist": 3.8117434035899853
+    },
+    "tmpnn_d_epi_stab": -1.073
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 8.370000000000005,
+    "best_at_16": 10.449999999999989,
+    "best_at_24": 14.308094179394958,
+    "best_muts": [
+      "N25K",
+      "A28K",
+      "E64D",
+      "S65A"
+    ],
+    "best_metrics": {
+      "reward": 14.308094179394958,
+      "evoef2_stab": 14.759999999999991,
+      "mpnn_llr": 0.6427085697650909,
+      "hydro_surf": 0.30127054707002215,
+      "vdw_clash": -0.4100000000000037,
+      "min_ca_dist": 3.783432632757163
+    },
+    "tmpnn_d_epi_stab": 0.5698
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 8.255000000000035,
+    "best_at_16": 8.255000000000035,
+    "best_at_24": 8.255000000000035,
+    "best_muts": [
+      "Q2R",
+      "V5I",
+      "A28R",
+      "L73P"
+    ],
+    "best_metrics": {
+      "reward": 8.255000000000035,
+      "evoef2_stab": 8.400000000000034,
+      "mpnn_llr": 0.10753601789474487,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.289999999999999,
+      "min_ca_dist": 10.078154091885704
+    },
+    "tmpnn_d_epi_stab": 0.8291
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -8.622530356448003,
+    "best_at_16": -8.622530356448003,
+    "best_at_24": -0.6192980289719916,
+    "best_muts": [
+      "Q2V",
+      "A28R",
+      "Q40W",
+      "S57R"
+    ],
+    "best_metrics": {
+      "reward": -0.6192980289719916,
+      "evoef2_stab": 4.520000000000039,
+      "mpnn_llr": -0.43092477321624756,
+      "hydro_surf": 3.426198685981354,
+      "vdw_clash": 0.4399999999999977,
+      "min_ca_dist": 11.502639900392474
+    },
+    "tmpnn_d_epi_stab": 1.3982
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": 11.920000000000016,
+    "best_at_16": 11.920000000000016,
+    "best_at_24": 11.920000000000016,
+    "best_muts": [
+      "D32E",
+      "G53D",
+      "E64D",
+      "L73P"
+    ],
+    "best_metrics": {
+      "reward": 11.920000000000016,
+      "evoef2_stab": 11.920000000000016,
+      "mpnn_llr": 1.1827675700187683,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.3299999999999983,
+      "min_ca_dist": 18.154676578939206
+    },
+    "tmpnn_d_epi_stab": -0.0685
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 11.020000000000039,
+    "best_at_16": 11.020000000000039,
+    "best_at_24": 11.020000000000039,
+    "best_muts": [
+      "E24K",
+      "N25E",
+      "A28R",
+      "E64N"
+    ],
+    "best_metrics": {
+      "reward": 11.020000000000039,
+      "evoef2_stab": 11.020000000000039,
+      "mpnn_llr": 0.7063367366790771,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.4099999999999966,
+      "min_ca_dist": 3.8147742336085337
+    },
+    "tmpnn_d_epi_stab": 0.079
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 6.60834967237186,
+    "best_at_16": 10.920000000000016,
+    "best_at_24": 10.920000000000016,
+    "best_muts": [
+      "E16D",
+      "N25K",
+      "A28R",
+      "L73S"
+    ],
+    "best_metrics": {
+      "reward": 10.920000000000016,
+      "evoef2_stab": 10.920000000000016,
+      "mpnn_llr": -0.021725773811340332,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.3299999999999983,
+      "min_ca_dist": 5.016128663796524
+    },
+    "tmpnn_d_epi_stab": 0.0696
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 5.520000000000039,
+    "best_at_16": 5.520000000000039,
+    "best_at_24": 7.960000000000036,
+    "best_muts": [
+      "T14E",
+      "E24Q",
+      "N25Q",
+      "A28R"
+    ],
+    "best_metrics": {
+      "reward": 7.960000000000036,
+      "evoef2_stab": 7.960000000000036,
+      "mpnn_llr": 0.24067607522010803,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.6000000000000014,
+      "min_ca_dist": 3.8147742336085337
+    },
+    "tmpnn_d_epi_stab": -0.4731
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 4.3500000000000085,
+    "best_at_16": 4.3500000000000085,
+    "best_at_24": 7.1750000000000185,
+    "best_muts": [
+      "V5I",
+      "N25Q",
+      "Q40E",
+      "E64N"
+    ],
+    "best_metrics": {
+      "reward": 7.1750000000000185,
+      "evoef2_stab": 7.230000000000018,
+      "mpnn_llr": 0.5512572824954987,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.1099999999999994,
+      "min_ca_dist": 10.014374527323607
+    },
+    "tmpnn_d_epi_stab": 0.1298
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -19.771665125821308,
+    "best_at_16": -15.243585291327545,
+    "best_at_24": -11.329298028972014,
+    "best_muts": [
+      "Q2V",
+      "N25Q",
+      "A28R",
+      "D32E",
+      "Q40W",
+      "Q41M"
+    ],
+    "best_metrics": {
+      "reward": -11.329298028972014,
+      "evoef2_stab": -2.1399999999999864,
+      "mpnn_llr": 0.002428710460662842,
+      "hydro_surf": 3.426198685981354,
+      "vdw_clash": 10.099999999999994,
+      "min_ca_dist": 3.8201786750630364
+    },
+    "tmpnn_d_epi_stab": 2.1615
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": 2.6048627495819425,
+    "best_at_16": 5.970000000000027,
+    "best_at_24": 15.020000000000039,
+    "best_muts": [
+      "V5I",
+      "N25K",
+      "A28K",
+      "D32R",
+      "G53N",
+      "E64D"
+    ],
+    "best_metrics": {
+      "reward": 15.020000000000039,
+      "evoef2_stab": 15.020000000000039,
+      "mpnn_llr": 0.3487854798634847,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.8699999999999974,
+      "min_ca_dist": 5.016128663796524
+    },
+    "tmpnn_d_epi_stab": 0.2721
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 10.930000000000007,
+    "best_at_16": 13.29000000000002,
+    "best_at_24": 14.439999999999998,
+    "best_muts": [
+      "A28R",
+      "D32R",
+      "G53D",
+      "S57K",
+      "E64N",
+      "L73P"
+    ],
+    "best_metrics": {
+      "reward": 14.439999999999998,
+      "evoef2_stab": 14.439999999999998,
+      "mpnn_llr": 0.7896847128868103,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.0,
+      "min_ca_dist": 6.097873812481207
+    },
+    "tmpnn_d_epi_stab": 0.3196
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 7.819999999999993,
+    "best_at_16": 8.134984740311289,
+    "best_at_24": 10.509999999999991,
+    "best_muts": [
+      "Q2R",
+      "K6R",
+      "T14Q",
+      "N25K",
+      "G53N",
+      "E64N"
+    ],
+    "best_metrics": {
+      "reward": 10.509999999999991,
+      "evoef2_stab": 10.509999999999991,
+      "mpnn_llr": 0.15297494331995645,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.019999999999996,
+      "min_ca_dist": 5.544664952751884
+    },
+    "tmpnn_d_epi_stab": -1.1076
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 9.159999999999986,
+    "best_at_16": 10.288094179394976,
+    "best_at_24": 10.288094179394976,
+    "best_muts": [
+      "Q2R",
+      "K11R",
+      "N25Q",
+      "A28R",
+      "S57R",
+      "S65A"
+    ],
+    "best_metrics": {
+      "reward": 10.288094179394976,
+      "evoef2_stab": 10.740000000000009,
+      "mpnn_llr": 0.0064291755358378095,
+      "hydro_surf": 0.30127054707002215,
+      "vdw_clash": 0.6099999999999923,
+      "min_ca_dist": 5.016128663796524
+    },
+    "tmpnn_d_epi_stab": 0.8426
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 1.380000000000006,
+    "best_at_16": 8.490000000000009,
+    "best_at_24": 8.490000000000009,
+    "best_muts": [
+      "V5I",
+      "T22S",
+      "A28R",
+      "Q40E",
+      "S57R",
+      "E64N"
+    ],
+    "best_metrics": {
+      "reward": 8.490000000000009,
+      "evoef2_stab": 8.490000000000009,
+      "mpnn_llr": -0.014594574769337973,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.6699999999999946,
+      "min_ca_dist": 8.783631120992318
+    },
+    "tmpnn_d_epi_stab": -0.2202
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -19.771665125821308,
+    "best_at_16": -11.796862673518293,
+    "best_at_24": -11.796862673518293,
+    "best_muts": [
+      "E24A",
+      "A28R",
+      "D32E",
+      "Q40W",
+      "Q41M",
+      "S57R"
+    ],
+    "best_metrics": {
+      "reward": -11.796862673518293,
+      "evoef2_stab": -3.1100000000000136,
+      "mpnn_llr": 0.15438534816106161,
+      "hydro_surf": 3.3645751156788526,
+      "vdw_clash": 9.280000000000001,
+      "min_ca_dist": 3.8201786750630364
+    },
+    "tmpnn_d_epi_stab": 2.4106
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": 3.787614952067454,
+    "best_at_16": 6.4230789197062075,
+    "best_at_24": 14.100000000000023,
+    "best_muts": [
+      "N25K",
+      "A28Q",
+      "D32E",
+      "G53S",
+      "N60D",
+      "E64D"
+    ],
+    "best_metrics": {
+      "reward": 14.100000000000023,
+      "evoef2_stab": 14.100000000000023,
+      "mpnn_llr": 0.6101469397544861,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.8999999999999986,
+      "min_ca_dist": 5.016128663796524
+    },
+    "tmpnn_d_epi_stab": -0.8032
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 11.748349672371903,
+    "best_at_16": 13.968349672371874,
+    "best_at_24": 13.968349672371874,
+    "best_muts": [
+      "E24K",
+      "N25Q",
+      "A28Q",
+      "Q40E",
+      "R54K",
+      "E64D"
+    ],
+    "best_metrics": {
+      "reward": 13.968349672371874,
+      "evoef2_stab": 14.370000000000005,
+      "mpnn_llr": 0.7258343895276388,
+      "hydro_surf": 0.2677668850854209,
+      "vdw_clash": 1.0499999999999972,
+      "min_ca_dist": 3.8147742336085337
+    },
+    "tmpnn_d_epi_stab": -0.9352
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 7.774984740311275,
+    "best_at_16": 11.714984740311273,
+    "best_at_24": 11.714984740311273,
+    "best_muts": [
+      "T14E",
+      "N25Q",
+      "A28K",
+      "Q40E",
+      "G53D",
+      "R72E"
+    ],
+    "best_metrics": {
+      "reward": 11.714984740311273,
+      "evoef2_stab": 12.350000000000023,
+      "mpnn_llr": 0.7368386387825012,
+      "hydro_surf": 0.4233435064591668,
+      "vdw_clash": 1.2999999999999972,
+      "min_ca_dist": 4.81821083974104
+    },
+    "tmpnn_d_epi_stab": -1.1873
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 8.817234325452644,
+    "best_at_16": 8.817234325452644,
+    "best_at_24": 10.924984740311253,
+    "best_muts": [
+      "N25R",
+      "A28N",
+      "G53N",
+      "E64D",
+      "R72E",
+      "L73R"
+    ],
+    "best_metrics": {
+      "reward": 10.924984740311253,
+      "evoef2_stab": 11.560000000000002,
+      "mpnn_llr": 0.13685103257497153,
+      "hydro_surf": 0.4233435064591668,
+      "vdw_clash": 0.9799999999999969,
+      "min_ca_dist": 3.831094759652262
+    },
+    "tmpnn_d_epi_stab": -0.3962
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 10.840000000000032,
+    "best_at_16": 10.840000000000032,
+    "best_at_24": 11.028349672371904,
+    "best_muts": [
+      "V5I",
+      "A28R",
+      "Q40E",
+      "R54K",
+      "S57K",
+      "E64D"
+    ],
+    "best_metrics": {
+      "reward": 11.028349672371904,
+      "evoef2_stab": 11.650000000000034,
+      "mpnn_llr": 0.5776204665501913,
+      "hydro_surf": 0.2677668850854209,
+      "vdw_clash": 2.4399999999999977,
+      "min_ca_dist": 8.201072405170555
+    },
+    "tmpnn_d_epi_stab": 0.5346
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -19.771665125821308,
+    "best_at_16": -11.80727312935775,
+    "best_at_24": -11.80727312935775,
+    "best_muts": [
+      "N25Q",
+      "A28R",
+      "D32E",
+      "Q40W",
+      "Q41M",
+      "R72W"
+    ],
+    "best_metrics": {
+      "reward": -11.80727312935775,
+      "evoef2_stab": -4.759999999999991,
+      "mpnn_llr": -0.2889830470085144,
+      "hydro_surf": 2.0481820862385067,
+      "vdw_clash": 9.949999999999996,
+      "min_ca_dist": 3.8201786750630364
+    },
+    "tmpnn_d_epi_stab": 1.8521
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": 10.208094179394992,
+    "best_at_16": 10.208094179394992,
+    "best_at_24": 10.208094179394992,
+    "best_muts": [
+      "E24Q",
+      "A28R",
+      "D32K",
+      "S57E",
+      "E64D",
+      "S65A"
+    ],
+    "best_metrics": {
+      "reward": 10.208094179394992,
+      "evoef2_stab": 10.660000000000025,
+      "mpnn_llr": 0.25931358337402344,
+      "hydro_surf": 0.30127054707002215,
+      "vdw_clash": 0.14000000000000057,
+      "min_ca_dist": 3.783432632757163
+    },
+    "tmpnn_d_epi_stab": 0.6658
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 10.930000000000007,
+    "best_at_16": 15.960000000000036,
+    "best_at_24": 15.960000000000036,
+    "best_muts": [
+      "Q2K",
+      "N25Q",
+      "A28Q",
+      "G53D",
+      "E64N",
+      "L73P"
+    ],
+    "best_metrics": {
+      "reward": 15.960000000000036,
+      "evoef2_stab": 15.960000000000036,
+      "mpnn_llr": 0.9148449103037516,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.6999999999999957,
+      "min_ca_dist": 5.016128663796524
+    },
+    "tmpnn_d_epi_stab": -0.4949
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 4.109282516021728,
+    "best_at_16": 4.899282516021748,
+    "best_at_24": 8.550000000000011,
+    "best_muts": [
+      "T14K",
+      "A28K",
+      "D32R",
+      "G53E",
+      "E64N",
+      "L73D"
+    ],
+    "best_metrics": {
+      "reward": 8.550000000000011,
+      "evoef2_stab": 8.550000000000011,
+      "mpnn_llr": 0.37219079335530597,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.1699999999999946,
+      "min_ca_dist": 6.097873812481207
+    },
+    "tmpnn_d_epi_stab": -0.4821
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 6.009999999999991,
+    "best_at_16": 7.364999999999995,
+    "best_at_24": 10.53000000000003,
+    "best_muts": [
+      "E18D",
+      "E24R",
+      "A28R",
+      "G53S",
+      "E64D",
+      "L73F"
+    ],
+    "best_metrics": {
+      "reward": 10.53000000000003,
+      "evoef2_stab": 10.53000000000003,
+      "mpnn_llr": 0.10255612929662068,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.1399999999999935,
+      "min_ca_dist": 6.375218578799901
+    },
+    "tmpnn_d_epi_stab": -0.3247
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 7.500000000000014,
+    "best_at_16": 13.094282516021753,
+    "best_at_24": 13.094282516021753,
+    "best_muts": [
+      "V5I",
+      "A28K",
+      "Q40H",
+      "G53D",
+      "S57K",
+      "E64N"
+    ],
+    "best_metrics": {
+      "reward": 13.094282516021753,
+      "evoef2_stab": 13.300000000000011,
+      "mpnn_llr": 0.44121497869491577,
+      "hydro_surf": 0.06047832265217373,
+      "vdw_clash": 2.229999999999997,
+      "min_ca_dist": 10.014374527323607
+    },
+    "tmpnn_d_epi_stab": 0.2074
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -37.90861720812505,
+    "best_at_16": -14.451254669981822,
+    "best_at_24": -14.451254669981822,
+    "best_muts": [
+      "Q2V",
+      "E24A",
+      "N25Q",
+      "A28R",
+      "D32E",
+      "Q40W",
+      "Q41M",
+      "E64G"
+    ],
+    "best_metrics": {
+      "reward": -14.451254669981822,
+      "evoef2_stab": 0.8700000000000045,
+      "mpnn_llr": 0.43029893934726715,
+      "hydro_surf": 7.764169779987887,
+      "vdw_clash": 9.349999999999994,
+      "min_ca_dist": 3.8147742336085337
+    },
+    "tmpnn_d_epi_stab": 2.1576
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M4_BO_UCB",
+    "best_at_8": 5.200599368018153,
+    "best_at_16": 7.250412998691884,
+    "best_at_24": 7.250412998691884,
+    "best_muts": [
+      "T14Q",
+      "E24Q",
+      "N25K",
+      "A28R",
+      "D32E",
+      "Q40W",
+      "R74K",
+      "G76Q"
+    ],
+    "best_metrics": {
+      "reward": 7.250412998691884,
+      "evoef2_stab": 9.629999999999995,
+      "mpnn_llr": -0.042706817388534546,
+      "hydro_surf": 0.9863913342054085,
+      "vdw_clash": 3.799999999999997,
+      "min_ca_dist": 3.8147742336085337
+    },
+    "tmpnn_d_epi_stab": 0.1345
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 16.860000000000014,
+    "best_at_16": 17.69999999999999,
+    "best_at_24": 19.0,
+    "best_muts": [
+      "Q2K",
+      "N25K",
+      "A28Q",
+      "D39E",
+      "Q40E",
+      "G53D",
+      "S57E",
+      "E64N"
+    ],
+    "best_metrics": {
+      "reward": 19.0,
+      "evoef2_stab": 19.0,
+      "mpnn_llr": 0.7406395226716995,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.4899999999999949,
+      "min_ca_dist": 3.8117434035899853
+    },
+    "tmpnn_d_epi_stab": -1.2958
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 8.980000000000018,
+    "best_at_16": 9.658349672371864,
+    "best_at_24": 9.658349672371864,
+    "best_muts": [
+      "V5I",
+      "E18Q",
+      "E24R",
+      "N25Q",
+      "A28H",
+      "Q40E",
+      "G53E",
+      "R54K"
+    ],
+    "best_metrics": {
+      "reward": 9.658349672371864,
+      "evoef2_stab": 10.069999999999993,
+      "mpnn_llr": 0.07747192680835724,
+      "hydro_surf": 0.2677668850854209,
+      "vdw_clash": 2.019999999999996,
+      "min_ca_dist": 3.8147742336085337
+    },
+    "tmpnn_d_epi_stab": -0.86
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": -1.495000000000001,
+    "best_at_16": 3.8892825160217397,
+    "best_at_24": 5.970000000000006,
+    "best_muts": [
+      "E18N",
+      "V26L",
+      "A28S",
+      "D32K",
+      "G53K",
+      "Q62E",
+      "E64D",
+      "L73H"
+    ],
+    "best_metrics": {
+      "reward": 5.970000000000006,
+      "evoef2_stab": 8.560000000000002,
+      "mpnn_llr": -0.016883954405784607,
+      "hydro_surf": 0.0,
+      "vdw_clash": 7.179999999999993,
+      "min_ca_dist": 5.378903024072469
+    },
+    "tmpnn_d_epi_stab": 1.8311
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": -1.8449999999999598,
+    "best_at_16": 4.255000000000017,
+    "best_at_24": 5.395000000000028,
+    "best_muts": [
+      "V5I",
+      "A28R",
+      "E34D",
+      "I36V",
+      "G53D",
+      "S57K",
+      "E64N",
+      "L73P"
+    ],
+    "best_metrics": {
+      "reward": 5.395000000000028,
+      "evoef2_stab": 7.160000000000025,
+      "mpnn_llr": 0.011756479740142822,
+      "hydro_surf": 0.0,
+      "vdw_clash": 5.529999999999994,
+      "min_ca_dist": 5.76333682926475
+    },
+    "tmpnn_d_epi_stab": 0.1484
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -37.90861720812505,
+    "best_at_16": -23.802309604861296,
+    "best_at_24": -15.41422977036757,
+    "best_muts": [
+      "E24A",
+      "N25Q",
+      "A28R",
+      "D32E",
+      "Q40W",
+      "Q41M",
+      "E64G",
+      "R72W"
+    ],
+    "best_metrics": {
+      "reward": -15.41422977036757,
+      "evoef2_stab": -2.240000000000009,
+      "mpnn_llr": 0.21174012124538422,
+      "hydro_surf": 6.38615318024504,
+      "vdw_clash": 9.189999999999998,
+      "min_ca_dist": 3.8147742336085337
+    },
+    "tmpnn_d_epi_stab": 1.8797
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M4_BO_UCB",
+    "best_at_8": 6.19163119317014,
+    "best_at_16": 16.50999999999999,
+    "best_at_24": 16.50999999999999,
+    "best_muts": [
+      "Q2K",
+      "T14R",
+      "E18K",
+      "E24K",
+      "N25K",
+      "A28R",
+      "G53D",
+      "L73K"
+    ],
+    "best_metrics": {
+      "reward": 16.50999999999999,
+      "evoef2_stab": 16.50999999999999,
+      "mpnn_llr": 0.19595439732074738,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.3100000000000023,
+      "min_ca_dist": 3.8147742336085337
+    },
+    "tmpnn_d_epi_stab": 0.4475
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 16.978349672371856,
+    "best_at_16": 17.88834967237189,
+    "best_at_24": 17.88834967237189,
+    "best_muts": [
+      "Q2K",
+      "N25K",
+      "A28R",
+      "D32E",
+      "G53N",
+      "R54K",
+      "E64D",
+      "L73P"
+    ],
+    "best_metrics": {
+      "reward": 17.88834967237189,
+      "evoef2_stab": 18.410000000000025,
+      "mpnn_llr": 0.9686381965875626,
+      "hydro_surf": 0.2677668850854209,
+      "vdw_clash": 2.240000000000002,
+      "min_ca_dist": 3.8208037670621047
+    },
+    "tmpnn_d_epi_stab": 0.8722
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 9.008094179395004,
+    "best_at_16": 15.548094179394967,
+    "best_at_24": 15.548094179394967,
+    "best_muts": [
+      "Q2R",
+      "T14Q",
+      "E24K",
+      "N25K",
+      "A28R",
+      "D32E",
+      "G53N",
+      "S65A"
+    ],
+    "best_metrics": {
+      "reward": 15.548094179394967,
+      "evoef2_stab": 16.0,
+      "mpnn_llr": 0.26038485765457153,
+      "hydro_surf": 0.30127054707002215,
+      "vdw_clash": 0.6799999999999997,
+      "min_ca_dist": 3.8147742336085337
+    },
+    "tmpnn_d_epi_stab": -0.0377
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 3.975000000000012,
+    "best_at_16": 3.975000000000012,
+    "best_at_24": 3.975000000000012,
+    "best_muts": [
+      "Q2K",
+      "T14R",
+      "E18D",
+      "S20E",
+      "G53K",
+      "S57N",
+      "E64N",
+      "G76K"
+    ],
+    "best_metrics": {
+      "reward": 3.975000000000012,
+      "evoef2_stab": 4.800000000000011,
+      "mpnn_llr": -0.21651454269886017,
+      "hydro_surf": 0.0,
+      "vdw_clash": 3.6499999999999986,
+      "min_ca_dist": 5.239783646097948
+    },
+    "tmpnn_d_epi_stab": -0.4885
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": 0.9450000000000287,
+    "best_at_16": 0.9450000000000287,
+    "best_at_24": 0.9450000000000287,
+    "best_muts": [
+      "Q2K",
+      "V5I",
+      "P19Q",
+      "N25Q",
+      "D32E",
+      "I36V",
+      "D52N",
+      "L73P"
+    ],
+    "best_metrics": {
+      "reward": 0.9450000000000287,
+      "evoef2_stab": 1.160000000000025,
+      "mpnn_llr": -0.2867107689380646,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.4299999999999926,
+      "min_ca_dist": 7.93811461597676
+    },
+    "tmpnn_d_epi_stab": -1.6957
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": -37.90861720812505,
+    "best_at_16": -14.451254669981822,
+    "best_at_24": -14.451254669981822,
+    "best_muts": [
+      "Q2V",
+      "E24A",
+      "N25Q",
+      "A28R",
+      "D32E",
+      "Q40W",
+      "Q41M",
+      "E64G"
+    ],
+    "best_metrics": {
+      "reward": -14.451254669981822,
+      "evoef2_stab": 0.8700000000000045,
+      "mpnn_llr": 0.43029893934726715,
+      "hydro_surf": 7.764169779987887,
+      "vdw_clash": 9.349999999999994,
+      "min_ca_dist": 3.8147742336085337
+    },
+    "tmpnn_d_epi_stab": 2.1576
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M4_BO_UCB",
+    "best_at_8": 4.909348030133332,
+    "best_at_16": 4.909348030133332,
+    "best_at_24": 8.690000000000019,
+    "best_muts": [
+      "Q2R",
+      "T14R",
+      "E24R",
+      "N25R",
+      "A28Q",
+      "D32N",
+      "S57R",
+      "L73F"
+    ],
+    "best_metrics": {
+      "reward": 8.690000000000019,
+      "evoef2_stab": 8.920000000000016,
+      "mpnn_llr": -0.338581383228302,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.4599999999999937,
+      "min_ca_dist": 3.8147742336085337
+    },
+    "tmpnn_d_epi_stab": -0.5955
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M2_Greedy_Local",
+    "best_at_8": 14.629999999999995,
+    "best_at_16": 16.61500000000004,
+    "best_at_24": 16.61500000000004,
+    "best_muts": [
+      "Q2R",
+      "N25R",
+      "A28K",
+      "D32K",
+      "Q40E",
+      "G53D",
+      "S57K",
+      "E64N"
+    ],
+    "best_metrics": {
+      "reward": 16.61500000000004,
+      "evoef2_stab": 16.77000000000004,
+      "mpnn_llr": 0.5971617102622986,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.309999999999995,
+      "min_ca_dist": 5.016128663796524
+    },
+    "tmpnn_d_epi_stab": -0.1386
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 7.331877412216659,
+    "best_at_16": 7.331877412216659,
+    "best_at_24": 10.384984740311289,
+    "best_muts": [
+      "Q2R",
+      "T14E",
+      "N25K",
+      "A28S",
+      "D32R",
+      "G53T",
+      "E64D",
+      "R72E"
+    ],
+    "best_metrics": {
+      "reward": 10.384984740311289,
+      "evoef2_stab": 11.020000000000039,
+      "mpnn_llr": 0.2684635818004608,
+      "hydro_surf": 0.4233435064591668,
+      "vdw_clash": 1.2100000000000009,
+      "min_ca_dist": 5.016128663796524
+    },
+    "tmpnn_d_epi_stab": -1.502
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": -2.1449999999999783,
+    "best_at_16": 5.319282516021764,
+    "best_at_24": 9.119282516021777,
+    "best_muts": [
+      "Q2N",
+      "T14E",
+      "E24Q",
+      "N25K",
+      "D39E",
+      "Q40H",
+      "Q62K",
+      "L73P"
+    ],
+    "best_metrics": {
+      "reward": 9.119282516021777,
+      "evoef2_stab": 9.210000000000036,
+      "mpnn_llr": 0.30224359035491943,
+      "hydro_surf": 0.06047832265217373,
+      "vdw_clash": 1.9099999999999966,
+      "min_ca_dist": 3.8117434035899853
+    },
+    "tmpnn_d_epi_stab": -3.0278
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "A1_TEH2_NoRepair",
+    "best_at_8": -2.5050000000000097,
+    "best_at_16": 4.255000000000017,
+    "best_at_24": 5.421159339600954,
+    "best_muts": [
+      "V5I",
+      "P19Q",
+      "V26I",
+      "D32E",
+      "Q40H",
+      "G53D",
+      "S57K",
+      "E64N"
+    ],
+    "best_metrics": {
+      "reward": 5.421159339600954,
+      "evoef2_stab": 7.680000000000007,
+      "mpnn_llr": 0.044617608189582825,
+      "hydro_surf": 0.06256044026603566,
+      "vdw_clash": 6.329999999999998,
+      "min_ca_dist": 4.738095573612839
+    },
+    "tmpnn_d_epi_stab": 0.4648
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 7.100000000000023,
+    "best_at_16": 7.300000000000011,
+    "best_at_24": 8.960000000000036,
+    "best_muts": [
+      "Q2R",
+      "A28R",
+      "D39E",
+      "L73P"
+    ],
+    "best_metrics": {
+      "reward": 8.960000000000036,
+      "evoef2_stab": 8.960000000000036,
+      "mpnn_llr": 0.4994471073150635,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.999999999999993,
+      "min_ca_dist": 8.448370491819253
+    },
+    "tmpnn_d_epi_stab": 0.386
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 9.920000000000016,
+    "best_at_16": 10.900000000000034,
+    "best_at_24": 10.900000000000034,
+    "best_muts": [
+      "N25Q",
+      "A28R",
+      "S57K",
+      "E64N"
+    ],
+    "best_metrics": {
+      "reward": 10.900000000000034,
+      "evoef2_stab": 10.900000000000034,
+      "mpnn_llr": 0.749051034450531,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.0,
+      "min_ca_dist": 5.016128663796524
+    },
+    "tmpnn_d_epi_stab": 0.6066
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 4,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 9.410000000000025,
+    "best_at_16": 9.410000000000025,
+    "best_at_24": 9.410000000000025,
+    "best_muts": [
+      "A28R",
+      "S57K",
+      "E64N",
+      "L73P"
+    ],
+    "best_metrics": {
+      "reward": 9.410000000000025,
+      "evoef2_stab": 9.410000000000025,
+      "mpnn_llr": 0.896666020154953,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.759999999999998,
+      "min_ca_dist": 13.50197797481283
+    },
+    "tmpnn_d_epi_stab": 0.8314
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 8.25,
+    "best_at_16": 10.730000000000018,
+    "best_at_24": 10.730000000000018,
+    "best_muts": [
+      "Q2K",
+      "A28R",
+      "D39E",
+      "G53D",
+      "Q62K",
+      "L73P"
+    ],
+    "best_metrics": {
+      "reward": 10.730000000000018,
+      "evoef2_stab": 10.730000000000018,
+      "mpnn_llr": 0.6297183632850647,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.8099999999999952,
+      "min_ca_dist": 8.448370491819253
+    },
+    "tmpnn_d_epi_stab": 0.1423
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 13.710000000000022,
+    "best_at_16": 13.710000000000022,
+    "best_at_24": 13.710000000000022,
+    "best_muts": [
+      "Q2R",
+      "A28K",
+      "D39E",
+      "G53D",
+      "S57K",
+      "L73P"
+    ],
+    "best_metrics": {
+      "reward": 13.710000000000022,
+      "evoef2_stab": 14.04000000000002,
+      "mpnn_llr": 0.5776723225911459,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.6599999999999966,
+      "min_ca_dist": 8.448370491819253
+    },
+    "tmpnn_d_epi_stab": 0.066
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 6,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 5.7368768235792444,
+    "best_at_16": 14.600000000000023,
+    "best_at_24": 15.745000000000005,
+    "best_muts": [
+      "N25E",
+      "D32E",
+      "D39E",
+      "G53D",
+      "E64D",
+      "L73P"
+    ],
+    "best_metrics": {
+      "reward": 15.745000000000005,
+      "evoef2_stab": 15.810000000000002,
+      "mpnn_llr": 1.072628955046336,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.1299999999999955,
+      "min_ca_dist": 8.448370491819253
+    },
+    "tmpnn_d_epi_stab": -0.3957
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 3.9400000000000226,
+    "best_at_16": 5.284999999999993,
+    "best_at_24": 5.284999999999993,
+    "best_muts": [
+      "Q2K",
+      "T14R",
+      "P19Q",
+      "N25Q",
+      "D32E",
+      "D39E",
+      "D52N",
+      "L73R"
+    ],
+    "best_metrics": {
+      "reward": 5.284999999999993,
+      "evoef2_stab": 5.509999999999991,
+      "mpnn_llr": -0.010312452912330627,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.4499999999999957,
+      "min_ca_dist": 6.62123639615499
+    },
+    "tmpnn_d_epi_stab": -1.8319
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 17.694999999999993,
+    "best_at_16": 17.825000000000014,
+    "best_at_24": 17.825000000000014,
+    "best_muts": [
+      "K11R",
+      "T14K",
+      "E18N",
+      "A28R",
+      "D39E",
+      "G53D",
+      "S57K",
+      "E64D"
+    ],
+    "best_metrics": {
+      "reward": 17.825000000000014,
+      "evoef2_stab": 18.30000000000001,
+      "mpnn_llr": 0.3869943767786026,
+      "hydro_surf": 0.0,
+      "vdw_clash": 2.9499999999999957,
+      "min_ca_dist": 8.53424945432164
+    },
+    "tmpnn_d_epi_stab": 0.2174
+  },
+  {
+    "pdb": "1UBQ_A",
+    "name": "Ubiquitin",
+    "K": 8,
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 5.9419524709967115,
+    "best_at_16": 16.92928251602178,
+    "best_at_24": 17.129999999999995,
+    "best_muts": [
+      "F4Y",
+      "K11R",
+      "E18D",
+      "A28R",
+      "D39E",
+      "G53D",
+      "E64D",
+      "L73R"
+    ],
+    "best_metrics": {
+      "reward": 17.129999999999995,
+      "evoef2_stab": 17.129999999999995,
+      "mpnn_llr": 0.2837945967912674,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.75,
+      "min_ca_dist": 6.551199189625137
+    },
+    "tmpnn_d_epi_stab": -0.3984
+  }
+]

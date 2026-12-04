@@ -1,7 +1,8 @@
-import os
 """Step 3: Export 75 sequences (15 WT + 30 M5_TEH2_Full + 15 M1_TopK_Stacking + 15 M3_Evo_GA) for ESMFold structure fidelity validation,
 probe/run free ESM Atlas API (computing pLDDT & Ca-RMSD vs WT), and ALWAYS generate a zero-config 1-click Google Colab notebook."""
 from __future__ import annotations
+
+import os
 
 import csv
 import json

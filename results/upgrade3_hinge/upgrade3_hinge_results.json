@@ -1,0 +1,3030 @@
+{
+  "n_hinge_proteins": 8,
+  "proteins": [
+    {
+      "pdb_id": "1PIN",
+      "chain": "A",
+      "name": "Pin1_PPIase",
+      "cath_topology": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "domain_a": [
+        [
+          6,
+          39
+        ]
+      ],
+      "domain_b": [
+        [
+          45,
+          163
+        ]
+      ],
+      "hinge_span": [
+        39,
+        45
+      ],
+      "core_sites": [
+        59,
+        68,
+        113,
+        154,
+        157
+      ],
+      "already_in_main_test": true,
+      "key": "1PIN_A",
+      "length": 153,
+      "res_min": 6,
+      "res_max": 163,
+      "seq": "KLPPGWEKRMSRSSGRVYYFNHITNASQWERPSGGKNGQGEPARVRCSHLLVKHSQSRRPSSWRQEKITRTKEEALELINGYIQKIKSGEEDFESLASQFSDCSSAKARGDLGAFSRGQMQKPFEDASFALRTGEMSGPVFTDSGIHIILRTE",
+      "pdb_path": "d:\\lunwen\\\u7b2c\u4e09\u7bc7\\\u6570\u636e\\v4_formal\\hinge_stress\\pdbs\\1PIN.pdb",
+      "wt_evoef2_total": -726.65
+    },
+    {
+      "pdb_id": "1CLL",
+      "chain": "A",
+      "name": "Calmodulin",
+      "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "domain_a": [
+        [
+          4,
+          75
+        ]
+      ],
+      "domain_b": [
+        [
+          82,
+          147
+        ]
+      ],
+      "hinge_span": [
+        75,
+        82
+      ],
+      "core_sites": [
+        20,
+        56,
+        93,
+        129
+      ],
+      "already_in_main_test": false,
+      "key": "1CLL_A",
+      "length": 144,
+      "res_min": 4,
+      "res_max": 147,
+      "seq": "LTEEQIAEFKEAFSLFDKDGDGTITTKELGTVMRSLGQNPTEAELQDMINEVDADGNGTIDFPEFLTMMARKMKDTDSEEEIREAFRVFDKDGNGYISAAELRHVMTNLGEKLTDEEVDEMIREADIDGDGQVNYEEFVQMMTA",
+      "pdb_path": "d:\\lunwen\\\u7b2c\u4e09\u7bc7\\\u6570\u636e\\v4_formal\\hinge_stress\\pdbs\\1CLL.pdb",
+      "wt_evoef2_total": -692.16
+    },
+    {
+      "pdb_id": "4AKE",
+      "chain": "A",
+      "name": "Adenylate_Kinase",
+      "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "domain_a": [
+        [
+          1,
+          29
+        ],
+        [
+          60,
+          121
+        ],
+        [
+          160,
+          214
+        ]
+      ],
+      "domain_b": [
+        [
+          122,
+          159
+        ]
+      ],
+      "hinge_span": [
+        118,
+        125
+      ],
+      "core_sites": [
+        12,
+        13,
+        88,
+        123,
+        156
+      ],
+      "already_in_main_test": false,
+      "key": "4AKE_A",
+      "length": 214,
+      "res_min": 1,
+      "res_max": 214,
+      "seq": "MRIILLGAPGAGKGTQAQFIMEKYGIPQISTGDMLRAAVKSGSELGKQAKDIMDAGKLVTDELVIALVKERIAQEDCRNGFLLDGFPRTIPQADAMKEAGINVDYVLEFDVPDELIVDRIVGRRVHAPSGRVYHVKFNPPKVEGKDDVTGEELTTRKDDQEETVRKRLVEYHQMTAPLIGYYSKEAEAGNTKYAKVDGTKPVAEVRADLEKILG",
+      "pdb_path": "d:\\lunwen\\\u7b2c\u4e09\u7bc7\\\u6570\u636e\\v4_formal\\hinge_stress\\pdbs\\4AKE.pdb",
+      "wt_evoef2_total": -1018.05
+    },
+    {
+      "pdb_id": "2LAO",
+      "chain": "A",
+      "name": "LAO_Binding_Protein",
+      "cath_topology": "PBP_VenusFlytrap(3.40.190.10)",
+      "domain_a": [
+        [
+          1,
+          88
+        ],
+        [
+          195,
+          238
+        ]
+      ],
+      "domain_b": [
+        [
+          89,
+          194
+        ]
+      ],
+      "hinge_span": [
+        87,
+        94
+      ],
+      "core_sites": [
+        11,
+        52,
+        77,
+        117,
+        161
+      ],
+      "already_in_main_test": false,
+      "key": "2LAO_A",
+      "length": 238,
+      "res_min": 1,
+      "res_max": 238,
+      "seq": "ALPQTVRIGTDTTYAPFSSKDAKGEFIGFDIDLGNEMCKRMQVKCTWVASDFDALIPSLKAKKIDAIISSLSITDKRQQEIAFSDKLYAADSRLIAAKGSPIQPTLESLKGKHVGVLQGSTQEAYANDNWRTKGVDVVAYANQDLIYSDLTAGRLDAALQDEVAASEGFLKQPAGKEYAFAGPSVKDKKYFGDGTGVGLRKDDTELKAAFDKALTELRQDGTYDKMAKKYFDFNVYGD",
+      "pdb_path": "d:\\lunwen\\\u7b2c\u4e09\u7bc7\\\u6570\u636e\\v4_formal\\hinge_stress\\pdbs\\2LAO.pdb",
+      "wt_evoef2_total": -1274.23
+    },
+    {
+      "pdb_id": "1G6N",
+      "chain": "A",
+      "name": "cAMP_Receptor_CRP",
+      "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "domain_a": [
+        [
+          9,
+          134
+        ]
+      ],
+      "domain_b": [
+        [
+          139,
+          208
+        ]
+      ],
+      "hinge_span": [
+        133,
+        141
+      ],
+      "core_sites": [
+        71,
+        72,
+        82,
+        83,
+        127
+      ],
+      "already_in_main_test": false,
+      "key": "1G6N_A",
+      "length": 200,
+      "res_min": 7,
+      "res_max": 206,
+      "seq": "TDPTLEWFLSHCHIHKYPSKSTLIHQGEKAETLYYIVKGSVAVLIKDEEGKEMILSYLNQGDFIGELGLFEEGQERSAWVRAKTACEVAEISYKKFRQLIQVNPDILMRLSAQMARRLQVTSEKVGNLAFLDVTGRIAQTLLNLAKQPDAMTHPDGMQIKITRQEIGQIVGCSRETVGRILKMLEDQNLISAHGKTIVVY",
+      "pdb_path": "d:\\lunwen\\\u7b2c\u4e09\u7bc7\\\u6570\u636e\\v4_formal\\hinge_stress\\pdbs\\1G6N.pdb",
+      "wt_evoef2_total": -995.73
+    },
+    {
+      "pdb_id": "9PAP",
+      "chain": "A",
+      "name": "Papain_Protease",
+      "cath_topology": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "domain_a": [
+        [
+          12,
+          110
+        ]
+      ],
+      "domain_b": [
+        [
+          111,
+          212
+        ]
+      ],
+      "hinge_span": [
+        108,
+        115
+      ],
+      "core_sites": [
+        19,
+        159,
+        175
+      ],
+      "already_in_main_test": false,
+      "key": "9PAP_A",
+      "length": 211,
+      "res_min": 1,
+      "res_max": 212,
+      "seq": "IPEYVDWRQKGAVTPVKNQGSCGSWAFSAVVTIEGIIKIRTGNLNQYSEQELLDCDRRSYGCNGGYPWSALQLVAQYGIHYRNTYPYEGVQRYCRSREKGPYAAKTDGVRQVQPYNQGALLYSIANQPVSVVLQAAGKDFQLYRGGIFVGPCGNKVDHAVAAVGYGPNYILIKNSWGTGWGENGYIRIKRGTGNSYGVCGLYTSSFYPVKN",
+      "pdb_path": "d:\\lunwen\\\u7b2c\u4e09\u7bc7\\\u6570\u636e\\v4_formal\\hinge_stress\\pdbs\\9PAP.pdb",
+      "wt_evoef2_total": -961.15
+    },
+    {
+      "pdb_id": "4GCR",
+      "chain": "A",
+      "name": "GammaB_Crystallin",
+      "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "domain_a": [
+        [
+          1,
+          82
+        ]
+      ],
+      "domain_b": [
+        [
+          89,
+          174
+        ]
+      ],
+      "hinge_span": [
+        81,
+        90
+      ],
+      "core_sites": [
+        42,
+        68,
+        131,
+        157
+      ],
+      "already_in_main_test": false,
+      "key": "4GCR_A",
+      "length": 174,
+      "res_min": 1,
+      "res_max": 174,
+      "seq": "GKITFYEDRGFQGHCYECSSDCPNLQPYFSRCNSIRVDSGCWMLYERPNYQGHQYFLRRGDYPDYQQWMGFNDSIRSCRLIPQHTGTFRMRIYERDDFRGQMSEITDDCPSLQDRFHLTEVHSLNVLEGSWVLYEMPSYRGRQYLLRPGEYRRYLDWGAMNAKVGSLRRVMDFY",
+      "pdb_path": "d:\\lunwen\\\u7b2c\u4e09\u7bc7\\\u6570\u636e\\v4_formal\\hinge_stress\\pdbs\\4GCR.pdb",
+      "wt_evoef2_total": -807.86
+    },
+    {
+      "pdb_id": "1MZP",
+      "chain": "A",
+      "name": "Ribosomal_L1",
+      "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "domain_a": [
+        [
+          1,
+          66
+        ],
+        [
+          161,
+          216
+        ]
+      ],
+      "domain_b": [
+        [
+          67,
+          160
+        ]
+      ],
+      "hinge_span": [
+        64,
+        70
+      ],
+      "core_sites": [
+        36,
+        54,
+        135,
+        164,
+        211
+      ],
+      "already_in_main_test": false,
+      "key": "1MZP_A",
+      "length": 213,
+      "res_min": 1,
+      "res_max": 217,
+      "seq": "MLADKESLIEALKLALSTEYNVKRNFTQSVEIILTFKGIDKKGDLKLREIVPLPKQPSKAKRVLVVPSSEQLEYAKKASPKVVITREELQKLQGQKRPVKKLARQNEWFLINQESALAGRILGPALGPRGKFPTPLPNTADISEYINRFKRSVLVKTKDQPQVQVFIGTEDKPEDLAENAIAVLNAIENKAKVETNLRNIYVKTTGKAVKVKR",
+      "pdb_path": "d:\\lunwen\\\u7b2c\u4e09\u7bc7\\\u6570\u636e\\v4_formal\\hinge_stress\\pdbs\\1MZP.pdb",
+      "wt_evoef2_total": -922.65
+    }
+  ],
+  "summary": {
+    "M1_TopK_Stacking": {
+      "R24_mean": 6.163,
+      "Hydro_mean": 1.727,
+      "ESM2_LLR_mean": -1.1943,
+      "Consensus_Rate": 0.2083
+    },
+    "M3_Evo_GA": {
+      "R24_mean": 16.616,
+      "Hydro_mean": 0.087,
+      "ESM2_LLR_mean": -0.233,
+      "Consensus_Rate": 0.7083
+    },
+    "M6_PLM_MCMC": {
+      "R24_mean": 13.328,
+      "Hydro_mean": 0.124,
+      "ESM2_LLR_mean": -0.4253,
+      "Consensus_Rate": 0.5417
+    },
+    "M5_VeriThermo_Exact": {
+      "R24_mean": 17.756,
+      "Hydro_mean": 0.02,
+      "ESM2_LLR_mean": -0.1714,
+      "Consensus_Rate": 0.6667
+    }
+  },
+  "runs": [
+    {
+      "pdb": "1PIN_A",
+      "name": "Pin1_PPIase",
+      "cath_topology": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 4.15269794064632,
+      "best_at_16": 5.385442944006791,
+      "best_at_24": 5.385442944006791,
+      "best_muts": [
+        "S18G",
+        "C57V",
+        "G91M",
+        "S138A"
+      ],
+      "best_metrics": {
+        "reward": 5.385442944006791,
+        "evoef2_stab": 7.290000000000077,
+        "mpnn_llr": 1.3340287804603577,
+        "hydro_surf": 0.9230380373288601,
+        "vdw_clash": 3.039999999999992,
+        "min_ca_dist": 7.153574965493131
+      },
+      "tmpnn_d_epi_stab": 1.7171,
+      "esm2_joint_llr": 0.7931,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1PIN_A",
+      "name": "Pin1_PPIase",
+      "cath_topology": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M3_Evo_GA",
+      "best_at_8": 6.9500000000000455,
+      "best_at_16": 7.970000000000027,
+      "best_at_24": 7.970000000000027,
+      "best_muts": [
+        "G39D",
+        "G91Q",
+        "Q109K",
+        "T143P"
+      ],
+      "best_metrics": {
+        "reward": 7.970000000000027,
+        "evoef2_stab": 7.970000000000027,
+        "mpnn_llr": 0.4300602376461029,
+        "hydro_surf": 0.0,
+        "vdw_clash": 1.559999999999988,
+        "min_ca_dist": 13.98745916483182
+      },
+      "tmpnn_d_epi_stab": 0.596,
+      "esm2_joint_llr": 0.5366,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1PIN_A",
+      "name": "Pin1_PPIase",
+      "cath_topology": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 6.509999999999991,
+      "best_at_16": 7.197745003360467,
+      "best_at_24": 8.537745003360406,
+      "best_muts": [
+        "S18G",
+        "K46R",
+        "C57V",
+        "G91R"
+      ],
+      "best_metrics": {
+        "reward": 8.537745003360406,
+        "evoef2_stab": 9.529999999999973,
+        "mpnn_llr": 1.3204623460769653,
+        "hydro_surf": 0.3415033310930462,
+        "vdw_clash": 2.9599999999999937,
+        "min_ca_dist": 20.30523010738518
+      },
+      "tmpnn_d_epi_stab": 1.6507,
+      "esm2_joint_llr": 0.5079,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1PIN_A",
+      "name": "Pin1_PPIase",
+      "cath_topology": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 7.230000000000018,
+      "best_at_16": 7.230000000000018,
+      "best_at_24": 7.230000000000018,
+      "best_muts": [
+        "G20D",
+        "G91E",
+        "F110Y",
+        "A118N"
+      ],
+      "best_metrics": {
+        "reward": 7.230000000000018,
+        "evoef2_stab": 7.230000000000018,
+        "mpnn_llr": 1.4720129072666168,
+        "hydro_surf": 0.0,
+        "vdw_clash": -0.3100000000000023,
+        "min_ca_dist": 11.67328341935374
+      },
+      "tmpnn_d_epi_stab": 0.4248,
+      "esm2_joint_llr": -0.4934,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1PIN_A",
+      "name": "Pin1_PPIase",
+      "cath_topology": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 4.15269794064632,
+      "best_at_16": 5.385442944006791,
+      "best_at_24": 5.385442944006791,
+      "best_muts": [
+        "S18G",
+        "C57V",
+        "G91M",
+        "S138A"
+      ],
+      "best_metrics": {
+        "reward": 5.385442944006791,
+        "evoef2_stab": 7.290000000000077,
+        "mpnn_llr": 1.3340287804603577,
+        "hydro_surf": 0.9230380373288601,
+        "vdw_clash": 3.039999999999992,
+        "min_ca_dist": 7.153574965493131
+      },
+      "tmpnn_d_epi_stab": 1.7171,
+      "esm2_joint_llr": 0.7931,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1PIN_A",
+      "name": "Pin1_PPIase",
+      "cath_topology": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M3_Evo_GA",
+      "best_at_8": 4.0261878104459505,
+      "best_at_16": 6.220000000000027,
+      "best_at_24": 11.170000000000073,
+      "best_muts": [
+        "G20N",
+        "G91R",
+        "S108R",
+        "T143K"
+      ],
+      "best_metrics": {
+        "reward": 11.170000000000073,
+        "evoef2_stab": 11.170000000000073,
+        "mpnn_llr": 0.9332286715507507,
+        "hydro_surf": 0.0,
+        "vdw_clash": -1.1400000000000148,
+        "min_ca_dist": 15.748044448615937
+      },
+      "tmpnn_d_epi_stab": 0.3803,
+      "esm2_joint_llr": -0.3806,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1PIN_A",
+      "name": "Pin1_PPIase",
+      "cath_topology": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 4.070000000000078,
+      "best_at_16": 5.0150000000000645,
+      "best_at_24": 9.913254556791639,
+      "best_muts": [
+        "S18N",
+        "G91E",
+        "S108A",
+        "A118N"
+      ],
+      "best_metrics": {
+        "reward": 9.913254556791639,
+        "evoef2_stab": 10.769999999999982,
+        "mpnn_llr": 1.6461998522281647,
+        "hydro_surf": 0.5711636288055622,
+        "vdw_clash": -0.6000000000000085,
+        "min_ca_dist": 7.2215631960019895
+      },
+      "tmpnn_d_epi_stab": 1.064,
+      "esm2_joint_llr": 0.0749,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1PIN_A",
+      "name": "Pin1_PPIase",
+      "cath_topology": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 5.600000000000023,
+      "best_at_16": 7.3700000000000045,
+      "best_at_24": 7.3700000000000045,
+      "best_muts": [
+        "S16E",
+        "S32E",
+        "G91E",
+        "A118R"
+      ],
+      "best_metrics": {
+        "reward": 7.3700000000000045,
+        "evoef2_stab": 7.3700000000000045,
+        "mpnn_llr": 1.4525587558746338,
+        "hydro_surf": 0.0,
+        "vdw_clash": 1.4199999999999875,
+        "min_ca_dist": 10.686184591949983
+      },
+      "tmpnn_d_epi_stab": 1.495,
+      "esm2_joint_llr": -1.8552,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1PIN_A",
+      "name": "Pin1_PPIase",
+      "cath_topology": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 4.15269794064632,
+      "best_at_16": 5.385442944006791,
+      "best_at_24": 5.385442944006791,
+      "best_muts": [
+        "S18G",
+        "C57V",
+        "G91M",
+        "S138A"
+      ],
+      "best_metrics": {
+        "reward": 5.385442944006791,
+        "evoef2_stab": 7.290000000000077,
+        "mpnn_llr": 1.3340287804603577,
+        "hydro_surf": 0.9230380373288601,
+        "vdw_clash": 3.039999999999992,
+        "min_ca_dist": 7.153574965493131
+      },
+      "tmpnn_d_epi_stab": 1.7171,
+      "esm2_joint_llr": 0.7931,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1PIN_A",
+      "name": "Pin1_PPIase",
+      "cath_topology": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M3_Evo_GA",
+      "best_at_8": 8.730000000000018,
+      "best_at_16": 9.82000000000005,
+      "best_at_24": 9.82000000000005,
+      "best_muts": [
+        "S16E",
+        "S18D",
+        "G91E",
+        "A118N"
+      ],
+      "best_metrics": {
+        "reward": 9.82000000000005,
+        "evoef2_stab": 9.82000000000005,
+        "mpnn_llr": 1.4441332817077637,
+        "hydro_surf": 0.0,
+        "vdw_clash": 0.7799999999999869,
+        "min_ca_dist": 6.37623435524145
+      },
+      "tmpnn_d_epi_stab": 1.5026,
+      "esm2_joint_llr": -0.5278,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1PIN_A",
+      "name": "Pin1_PPIase",
+      "cath_topology": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 9.759999999999991,
+      "best_at_16": 9.759999999999991,
+      "best_at_24": 9.759999999999991,
+      "best_muts": [
+        "S16D",
+        "G91Q",
+        "S138A",
+        "T143R"
+      ],
+      "best_metrics": {
+        "reward": 9.759999999999991,
+        "evoef2_stab": 9.759999999999991,
+        "mpnn_llr": 1.0308797359466553,
+        "hydro_surf": 0.0,
+        "vdw_clash": 1.519999999999996,
+        "min_ca_dist": 9.919048357626625
+      },
+      "tmpnn_d_epi_stab": 1.4234,
+      "esm2_joint_llr": 0.7901,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1PIN_A",
+      "name": "Pin1_PPIase",
+      "cath_topology": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 5.210000000000036,
+      "best_at_16": 7.040000000000077,
+      "best_at_24": 8.350000000000023,
+      "best_muts": [
+        "S16E",
+        "G91E",
+        "A118R",
+        "T143K"
+      ],
+      "best_metrics": {
+        "reward": 8.350000000000023,
+        "evoef2_stab": 8.350000000000023,
+        "mpnn_llr": 1.4884926080703735,
+        "hydro_surf": 0.0,
+        "vdw_clash": 0.44999999999998863,
+        "min_ca_dist": 18.048555945929717
+      },
+      "tmpnn_d_epi_stab": 1.1248,
+      "esm2_joint_llr": -0.1525,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1CLL_A",
+      "name": "Calmodulin",
+      "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 4.865176032915607,
+      "best_at_16": 6.740520292102634,
+      "best_at_24": 6.740520292102634,
+      "best_muts": [
+        "D50K",
+        "S81R",
+        "A88L",
+        "E114W"
+      ],
+      "best_metrics": {
+        "reward": 6.740520292102634,
+        "evoef2_stab": 9.200000000000045,
+        "mpnn_llr": 1.0469147264957428,
+        "hydro_surf": 1.6396531385982749,
+        "vdw_clash": -0.13999999999998636,
+        "min_ca_dist": 11.088604095466511
+      },
+      "tmpnn_d_epi_stab": 2.6949,
+      "esm2_joint_llr": -5.502,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1CLL_A",
+      "name": "Calmodulin",
+      "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M3_Evo_GA",
+      "best_at_8": 13.950000000000045,
+      "best_at_16": 14.305027133037623,
+      "best_at_24": 14.610000000000014,
+      "best_muts": [
+        "D50E",
+        "A73Q",
+        "S81K",
+        "H107D"
+      ],
+      "best_metrics": {
+        "reward": 14.610000000000014,
+        "evoef2_stab": 14.610000000000014,
+        "mpnn_llr": 1.7324144840240479,
+        "hydro_surf": 0.0,
+        "vdw_clash": 0.4200000000000017,
+        "min_ca_dist": 12.807707322772934
+      },
+      "tmpnn_d_epi_stab": 0.6657,
+      "esm2_joint_llr": -0.8148,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1CLL_A",
+      "name": "Calmodulin",
+      "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 12.550000000000068,
+      "best_at_16": 12.550000000000068,
+      "best_at_24": 16.350000000000023,
+      "best_muts": [
+        "L4M",
+        "D50K",
+        "E87R",
+        "D122K"
+      ],
+      "best_metrics": {
+        "reward": 16.350000000000023,
+        "evoef2_stab": 16.350000000000023,
+        "mpnn_llr": 0.9168272316455841,
+        "hydro_surf": 0.0,
+        "vdw_clash": 0.8900000000000006,
+        "min_ca_dist": 23.031555997926404
+      },
+      "tmpnn_d_epi_stab": 1.6604,
+      "esm2_joint_llr": -1.3016,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1CLL_A",
+      "name": "Calmodulin",
+      "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 13.840000000000032,
+      "best_at_16": 15.740000000000009,
+      "best_at_24": 15.82000000000005,
+      "best_muts": [
+        "D50K",
+        "S81R",
+        "H107E",
+        "D122K"
+      ],
+      "best_metrics": {
+        "reward": 15.82000000000005,
+        "evoef2_stab": 15.82000000000005,
+        "mpnn_llr": 1.818281501531601,
+        "hydro_surf": 0.0,
+        "vdw_clash": 0.8700000000000045,
+        "min_ca_dist": 13.036781462624734
+      },
+      "tmpnn_d_epi_stab": 1.9128,
+      "esm2_joint_llr": -1.2526,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1CLL_A",
+      "name": "Calmodulin",
+      "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 4.865176032915607,
+      "best_at_16": 6.740520292102634,
+      "best_at_24": 6.800520292102579,
+      "best_muts": [
+        "D50K",
+        "A88L",
+        "T110E",
+        "E114W"
+      ],
+      "best_metrics": {
+        "reward": 6.800520292102579,
+        "evoef2_stab": 9.259999999999991,
+        "mpnn_llr": 0.9097273647785187,
+        "hydro_surf": 1.6396531385982749,
+        "vdw_clash": -0.0899999999999892,
+        "min_ca_dist": 4.880799002118238
+      },
+      "tmpnn_d_epi_stab": 2.1819,
+      "esm2_joint_llr": -6.661,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1CLL_A",
+      "name": "Calmodulin",
+      "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M3_Evo_GA",
+      "best_at_8": 12.330000000000041,
+      "best_at_16": 12.330000000000041,
+      "best_at_24": 14.600000000000023,
+      "best_muts": [
+        "E11K",
+        "A73E",
+        "T79E",
+        "D122K"
+      ],
+      "best_metrics": {
+        "reward": 14.600000000000023,
+        "evoef2_stab": 14.600000000000023,
+        "mpnn_llr": 1.4977327585220337,
+        "hydro_surf": 0.0,
+        "vdw_clash": 1.1099999999999994,
+        "min_ca_dist": 9.910703887564875
+      },
+      "tmpnn_d_epi_stab": 1.1803,
+      "esm2_joint_llr": -1.8317,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1CLL_A",
+      "name": "Calmodulin",
+      "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 11.509999999999991,
+      "best_at_16": 13.600000000000023,
+      "best_at_24": 14.030000000000086,
+      "best_muts": [
+        "D50K",
+        "D78E",
+        "E84K",
+        "H107D"
+      ],
+      "best_metrics": {
+        "reward": 14.030000000000086,
+        "evoef2_stab": 14.030000000000086,
+        "mpnn_llr": 1.363207072019577,
+        "hydro_surf": 0.0,
+        "vdw_clash": 0.46000000000000796,
+        "min_ca_dist": 9.990680285578629
+      },
+      "tmpnn_d_epi_stab": 1.1215,
+      "esm2_joint_llr": -2.273,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1CLL_A",
+      "name": "Calmodulin",
+      "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 13.680000000000064,
+      "best_at_16": 17.440000000000055,
+      "best_at_24": 17.440000000000055,
+      "best_muts": [
+        "D50K",
+        "D80R",
+        "H107E",
+        "D122K"
+      ],
+      "best_metrics": {
+        "reward": 17.440000000000055,
+        "evoef2_stab": 17.440000000000055,
+        "mpnn_llr": 1.7404629290103912,
+        "hydro_surf": 0.0,
+        "vdw_clash": 0.75,
+        "min_ca_dist": 13.036781462624734
+      },
+      "tmpnn_d_epi_stab": 1.8494,
+      "esm2_joint_llr": -2.1728,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1CLL_A",
+      "name": "Calmodulin",
+      "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 4.865176032915607,
+      "best_at_16": 8.568293181531185,
+      "best_at_24": 8.568293181531185,
+      "best_muts": [
+        "D50K",
+        "M71W",
+        "D80R",
+        "D122L"
+      ],
+      "best_metrics": {
+        "reward": 8.568293181531185,
+        "evoef2_stab": 12.210000000000036,
+        "mpnn_llr": 1.4377667009830475,
+        "hydro_surf": 2.4278045456459,
+        "vdw_clash": 0.75,
+        "min_ca_dist": 14.343723434960657
+      },
+      "tmpnn_d_epi_stab": 2.3513,
+      "esm2_joint_llr": -3.7211,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1CLL_A",
+      "name": "Calmodulin",
+      "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M3_Evo_GA",
+      "best_at_8": 11.960000000000036,
+      "best_at_16": 12.740000000000009,
+      "best_at_24": 15.080000000000041,
+      "best_muts": [
+        "D80Q",
+        "E87K",
+        "T110E",
+        "D122K"
+      ],
+      "best_metrics": {
+        "reward": 15.080000000000041,
+        "evoef2_stab": 15.080000000000041,
+        "mpnn_llr": 1.1588488519191742,
+        "hydro_surf": 0.0,
+        "vdw_clash": 0.6700000000000017,
+        "min_ca_dist": 10.616638965919462
+      },
+      "tmpnn_d_epi_stab": 1.6373,
+      "esm2_joint_llr": -2.9299,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1CLL_A",
+      "name": "Calmodulin",
+      "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 10.57000000000005,
+      "best_at_16": 12.840000000000032,
+      "best_at_24": 15.190000000000055,
+      "best_muts": [
+        "T34E",
+        "D50K",
+        "S81Y",
+        "D122Q"
+      ],
+      "best_metrics": {
+        "reward": 15.190000000000055,
+        "evoef2_stab": 15.190000000000055,
+        "mpnn_llr": 1.0238616466522217,
+        "hydro_surf": 0.0,
+        "vdw_clash": 1.5700000000000074,
+        "min_ca_dist": 15.768010489288127
+      },
+      "tmpnn_d_epi_stab": 1.5523,
+      "esm2_joint_llr": -1.3982,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1CLL_A",
+      "name": "Calmodulin",
+      "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 12.769999999999982,
+      "best_at_16": 16.75,
+      "best_at_24": 16.75,
+      "best_muts": [
+        "A73E",
+        "S81K",
+        "T110E",
+        "D122K"
+      ],
+      "best_metrics": {
+        "reward": 16.75,
+        "evoef2_stab": 16.75,
+        "mpnn_llr": 1.75631183385849,
+        "hydro_surf": 0.0,
+        "vdw_clash": 1.1799999999999926,
+        "min_ca_dist": 12.807707322772934
+      },
+      "tmpnn_d_epi_stab": 1.4631,
+      "esm2_joint_llr": -1.916,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "4AKE_A",
+      "name": "Adenylate_Kinase",
+      "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 2.9827990397415993,
+      "best_at_16": 2.9827990397415993,
+      "best_at_24": 9.06278892107872,
+      "best_muts": [
+        "A17V",
+        "E98R",
+        "G180E",
+        "S183M"
+      ],
+      "best_metrics": {
+        "reward": 9.06278892107872,
+        "evoef2_stab": 10.830000000000155,
+        "mpnn_llr": 0.7140368223190308,
+        "hydro_surf": 0.6681407192809563,
+        "vdw_clash": 3.530000000000001,
+        "min_ca_dist": 5.127294019879729
+      },
+      "tmpnn_d_epi_stab": 2.5141,
+      "esm2_joint_llr": -1.3476,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "4AKE_A",
+      "name": "Adenylate_Kinase",
+      "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M3_Evo_GA",
+      "best_at_8": 7.160000000000082,
+      "best_at_16": 10.5,
+      "best_at_24": 10.5,
+      "best_muts": [
+        "V64L",
+        "P91E",
+        "V169Q",
+        "G180Q"
+      ],
+      "best_metrics": {
+        "reward": 10.5,
+        "evoef2_stab": 10.5,
+        "mpnn_llr": 1.5738340020179749,
+        "hydro_surf": 0.0,
+        "vdw_clash": -5.780000000000001,
+        "min_ca_dist": 11.938245209766986
+      },
+      "tmpnn_d_epi_stab": 1.0128,
+      "esm2_joint_llr": -1.8359,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "4AKE_A",
+      "name": "Adenylate_Kinase",
+      "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 8.061775755195493,
+      "best_at_16": 10.230000000000018,
+      "best_at_24": 10.720630470737639,
+      "best_muts": [
+        "P91E",
+        "V169R",
+        "G180E",
+        "V205I"
+      ],
+      "best_metrics": {
+        "reward": 10.720630470737639,
+        "evoef2_stab": 10.730000000000018,
+        "mpnn_llr": 1.6408236622810364,
+        "hydro_surf": 0.006246352841585771,
+        "vdw_clash": -2.3400000000000034,
+        "min_ca_dist": 13.01504438087835
+      },
+      "tmpnn_d_epi_stab": 1.4652,
+      "esm2_joint_llr": -0.6093,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "4AKE_A",
+      "name": "Adenylate_Kinase",
+      "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 13.420000000000073,
+      "best_at_16": 13.730000000000018,
+      "best_at_24": 16.309999999999945,
+      "best_muts": [
+        "D94Q",
+        "T163E",
+        "V169A",
+        "S183R"
+      ],
+      "best_metrics": {
+        "reward": 16.309999999999945,
+        "evoef2_stab": 16.309999999999945,
+        "mpnn_llr": 1.6408568620681763,
+        "hydro_surf": 0.0,
+        "vdw_clash": -0.539999999999992,
+        "min_ca_dist": 10.2628707490551
+      },
+      "tmpnn_d_epi_stab": 2.2035,
+      "esm2_joint_llr": 0.7436,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "4AKE_A",
+      "name": "Adenylate_Kinase",
+      "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 2.9827990397415993,
+      "best_at_16": 2.9827990397415993,
+      "best_at_24": 7.826295183781891,
+      "best_muts": [
+        "D94R",
+        "H172R",
+        "G180E",
+        "S183M"
+      ],
+      "best_metrics": {
+        "reward": 7.826295183781891,
+        "evoef2_stab": 8.660000000000082,
+        "mpnn_llr": 1.1647506058216095,
+        "hydro_surf": 0.5558032108121269,
+        "vdw_clash": 1.7099999999999795,
+        "min_ca_dist": 5.127294019879729
+      },
+      "tmpnn_d_epi_stab": 2.5193,
+      "esm2_joint_llr": 0.7905,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "4AKE_A",
+      "name": "Adenylate_Kinase",
+      "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M3_Evo_GA",
+      "best_at_8": 6.38047612936552,
+      "best_at_16": 12.0,
+      "best_at_24": 13.309999999999945,
+      "best_muts": [
+        "P91K",
+        "P128K",
+        "V169E",
+        "S183Q"
+      ],
+      "best_metrics": {
+        "reward": 13.309999999999945,
+        "evoef2_stab": 13.309999999999945,
+        "mpnn_llr": 2.0854877829551697,
+        "hydro_surf": 0.0,
+        "vdw_clash": -9.670000000000016,
+        "min_ca_dist": 15.511707269851632
+      },
+      "tmpnn_d_epi_stab": 1.8483,
+      "esm2_joint_llr": 0.1015,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "4AKE_A",
+      "name": "Adenylate_Kinase",
+      "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 13.430000000000064,
+      "best_at_16": 13.430000000000064,
+      "best_at_24": 13.430000000000064,
+      "best_muts": [
+        "S41E",
+        "L58R",
+        "P91K",
+        "G180R"
+      ],
+      "best_metrics": {
+        "reward": 13.430000000000064,
+        "evoef2_stab": 13.430000000000064,
+        "mpnn_llr": 1.3284085094928741,
+        "hydro_surf": 0.0,
+        "vdw_clash": -3.9099999999999966,
+        "min_ca_dist": 13.01504438087835
+      },
+      "tmpnn_d_epi_stab": 0.7768,
+      "esm2_joint_llr": -3.8061,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "4AKE_A",
+      "name": "Adenylate_Kinase",
+      "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 5.8631377650544545,
+      "best_at_16": 13.009999999999991,
+      "best_at_24": 13.009999999999991,
+      "best_muts": [
+        "L58K",
+        "D94Q",
+        "V169E",
+        "G180E"
+      ],
+      "best_metrics": {
+        "reward": 13.009999999999991,
+        "evoef2_stab": 13.009999999999991,
+        "mpnn_llr": 1.99672532081604,
+        "hydro_surf": 0.0,
+        "vdw_clash": 0.12999999999999545,
+        "min_ca_dist": 12.624203979090263
+      },
+      "tmpnn_d_epi_stab": 1.7042,
+      "esm2_joint_llr": -0.2111,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "4AKE_A",
+      "name": "Adenylate_Kinase",
+      "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 2.9827990397415993,
+      "best_at_16": 2.9827990397415993,
+      "best_at_24": 2.9827990397415993,
+      "best_muts": [
+        "T31I",
+        "D94R",
+        "G180E",
+        "S183M"
+      ],
+      "best_metrics": {
+        "reward": 2.9827990397415993,
+        "evoef2_stab": 6.509999999999991,
+        "mpnn_llr": 1.6298221349716187,
+        "hydro_surf": 1.281467306838925,
+        "vdw_clash": 5.210000000000008,
+        "min_ca_dist": 5.127294019879729
+      },
+      "tmpnn_d_epi_stab": 3.2524,
+      "esm2_joint_llr": -0.7207,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "4AKE_A",
+      "name": "Adenylate_Kinase",
+      "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M3_Evo_GA",
+      "best_at_8": 5.5200000000000955,
+      "best_at_16": 8.909999999999954,
+      "best_at_24": 9.30000000000011,
+      "best_muts": [
+        "A37E",
+        "D94N",
+        "G180Q",
+        "S183E"
+      ],
+      "best_metrics": {
+        "reward": 9.30000000000011,
+        "evoef2_stab": 9.620000000000118,
+        "mpnn_llr": 1.3766453862190247,
+        "hydro_surf": 0.0,
+        "vdw_clash": 2.640000000000015,
+        "min_ca_dist": 5.127294019879729
+      },
+      "tmpnn_d_epi_stab": 1.1414,
+      "esm2_joint_llr": 0.4773,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "4AKE_A",
+      "name": "Adenylate_Kinase",
+      "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 7.220000000000027,
+      "best_at_16": 7.220000000000027,
+      "best_at_24": 9.11649373729688,
+      "best_muts": [
+        "A17V",
+        "D94E",
+        "H172K",
+        "S183K"
+      ],
+      "best_metrics": {
+        "reward": 9.11649373729688,
+        "evoef2_stab": 9.860000000000127,
+        "mpnn_llr": 1.5560111999511719,
+        "hydro_surf": 0.11233750846882944,
+        "vdw_clash": 3.1500000000000057,
+        "min_ca_dist": 13.348589465710285
+      },
+      "tmpnn_d_epi_stab": 2.2743,
+      "esm2_joint_llr": -0.7422,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "4AKE_A",
+      "name": "Adenylate_Kinase",
+      "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 7.2999999999999545,
+      "best_at_16": 13.5,
+      "best_at_24": 17.730000000000018,
+      "best_muts": [
+        "L58K",
+        "D94Q",
+        "T163E",
+        "G180E"
+      ],
+      "best_metrics": {
+        "reward": 17.730000000000018,
+        "evoef2_stab": 17.730000000000018,
+        "mpnn_llr": 1.7815334796905518,
+        "hydro_surf": 0.0,
+        "vdw_clash": 0.3100000000000023,
+        "min_ca_dist": 12.624203979090263
+      },
+      "tmpnn_d_epi_stab": 1.8462,
+      "esm2_joint_llr": -1.8016,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "2LAO_A",
+      "name": "LAO_Binding_Protein",
+      "cath_topology": "PBP_VenusFlytrap(3.40.190.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": -29.265584760297365,
+      "best_at_16": 1.3217892824959385,
+      "best_at_24": 1.3217892824959385,
+      "best_muts": [
+        "Y14R",
+        "T151M",
+        "S166L",
+        "V185I"
+      ],
+      "best_metrics": {
+        "reward": 1.3217892824959385,
+        "evoef2_stab": 5.309999999999945,
+        "mpnn_llr": 0.815504789352417,
+        "hydro_surf": 1.6588071450026665,
+        "vdw_clash": 5.000000000000014,
+        "min_ca_dist": 13.628828975226352
+      },
+      "tmpnn_d_epi_stab": 2.3825,
+      "esm2_joint_llr": -2.5507,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "2LAO_A",
+      "name": "LAO_Binding_Protein",
+      "cath_topology": "PBP_VenusFlytrap(3.40.190.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M3_Evo_GA",
+      "best_at_8": 1.6600000000000819,
+      "best_at_16": 8.490000000000009,
+      "best_at_24": 10.929139966696727,
+      "best_muts": [
+        "A15P",
+        "L145Q",
+        "S166M",
+        "S184P"
+      ],
+      "best_metrics": {
+        "reward": 10.929139966696727,
+        "evoef2_stab": 11.289999999999964,
+        "mpnn_llr": 1.1288337409496307,
+        "hydro_surf": 0.2405733555354913,
+        "vdw_clash": 1.9300000000000068,
+        "min_ca_dist": 11.973622117670326
+      },
+      "tmpnn_d_epi_stab": 0.7594,
+      "esm2_joint_llr": 0.5816,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "2LAO_A",
+      "name": "LAO_Binding_Protein",
+      "cath_topology": "PBP_VenusFlytrap(3.40.190.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 4.78921381495999,
+      "best_at_16": 5.899213814960047,
+      "best_at_24": 5.899213814960047,
+      "best_muts": [
+        "T121S",
+        "T151K",
+        "S166R",
+        "T195V"
+      ],
+      "best_metrics": {
+        "reward": 5.899213814960047,
+        "evoef2_stab": 7.319999999999936,
+        "mpnn_llr": 1.5991637706756592,
+        "hydro_surf": 0.03052412335992634,
+        "vdw_clash": 4.75,
+        "min_ca_dist": 14.808716934559245
+      },
+      "tmpnn_d_epi_stab": 1.8305,
+      "esm2_joint_llr": 0.9466,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "2LAO_A",
+      "name": "LAO_Binding_Protein",
+      "cath_topology": "PBP_VenusFlytrap(3.40.190.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 4.629999999999882,
+      "best_at_16": 6.089999999999918,
+      "best_at_24": 8.509999999999991,
+      "best_muts": [
+        "A15P",
+        "T46E",
+        "L145A",
+        "T151K"
+      ],
+      "best_metrics": {
+        "reward": 8.509999999999991,
+        "evoef2_stab": 8.509999999999991,
+        "mpnn_llr": 2.019332617521286,
+        "hydro_surf": 0.0,
+        "vdw_clash": 0.9899999999999949,
+        "min_ca_dist": 9.58445073716231
+      },
+      "tmpnn_d_epi_stab": 0.0981,
+      "esm2_joint_llr": 2.0385,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "2LAO_A",
+      "name": "LAO_Binding_Protein",
+      "cath_topology": "PBP_VenusFlytrap(3.40.190.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": -29.265584760297365,
+      "best_at_16": -12.81904224891273,
+      "best_at_24": 6.784415239702673,
+      "best_muts": [
+        "Y14R",
+        "A97K",
+        "S166L",
+        "T195V"
+      ],
+      "best_metrics": {
+        "reward": 6.784415239702673,
+        "evoef2_stab": 7.579999999999927,
+        "mpnn_llr": 1.3367608785629272,
+        "hydro_surf": 0.44038984019817073,
+        "vdw_clash": 2.269999999999996,
+        "min_ca_dist": 13.628828975226352
+      },
+      "tmpnn_d_epi_stab": 2.4922,
+      "esm2_joint_llr": -1.4669,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "2LAO_A",
+      "name": "LAO_Binding_Protein",
+      "cath_topology": "PBP_VenusFlytrap(3.40.190.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M3_Evo_GA",
+      "best_at_8": 4.364213814960036,
+      "best_at_16": 6.429999999999936,
+      "best_at_24": 8.930000000000064,
+      "best_muts": [
+        "D21N",
+        "A97K",
+        "S148E",
+        "T151K"
+      ],
+      "best_metrics": {
+        "reward": 8.930000000000064,
+        "evoef2_stab": 8.930000000000064,
+        "mpnn_llr": 0.8370762169361115,
+        "hydro_surf": 0.0,
+        "vdw_clash": 1.5100000000000051,
+        "min_ca_dist": 4.879131492721132
+      },
+      "tmpnn_d_epi_stab": 0.5406,
+      "esm2_joint_llr": 1.1916,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "2LAO_A",
+      "name": "LAO_Binding_Protein",
+      "cath_topology": "PBP_VenusFlytrap(3.40.190.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 1.0842753226337458,
+      "best_at_16": 1.619999999999962,
+      "best_at_24": 7.865201424742652,
+      "best_muts": [
+        "Y14R",
+        "S148Q",
+        "T151S",
+        "S166L"
+      ],
+      "best_metrics": {
+        "reward": 7.865201424742652,
+        "evoef2_stab": 8.480000000000018,
+        "mpnn_llr": 1.08449387550354,
+        "hydro_surf": 0.4098657168382444,
+        "vdw_clash": -1.3599999999999994,
+        "min_ca_dist": 4.879131492721132
+      },
+      "tmpnn_d_epi_stab": 1.57,
+      "esm2_joint_llr": -1.8751,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "2LAO_A",
+      "name": "LAO_Binding_Protein",
+      "cath_topology": "PBP_VenusFlytrap(3.40.190.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 5.420000000000073,
+      "best_at_16": 5.420000000000073,
+      "best_at_24": 5.420000000000073,
+      "best_muts": [
+        "Y14R",
+        "T46E",
+        "A124R",
+        "T151R"
+      ],
+      "best_metrics": {
+        "reward": 5.420000000000073,
+        "evoef2_stab": 5.420000000000073,
+        "mpnn_llr": 1.3375813364982605,
+        "hydro_surf": 0.0,
+        "vdw_clash": 0.6799999999999926,
+        "min_ca_dist": 18.442040384193902
+      },
+      "tmpnn_d_epi_stab": 1.0847,
+      "esm2_joint_llr": -1.2752,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "2LAO_A",
+      "name": "LAO_Binding_Protein",
+      "cath_topology": "PBP_VenusFlytrap(3.40.190.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": -29.265584760297365,
+      "best_at_16": -12.81904224891273,
+      "best_at_24": 1.8744152397027332,
+      "best_muts": [
+        "S72R",
+        "A97K",
+        "S166L",
+        "T195V"
+      ],
+      "best_metrics": {
+        "reward": 1.8744152397027332,
+        "evoef2_stab": 5.009999999999991,
+        "mpnn_llr": 1.6046118140220642,
+        "hydro_surf": 0.44038984019817073,
+        "vdw_clash": 6.950000000000003,
+        "min_ca_dist": 3.8338270807654493
+      },
+      "tmpnn_d_epi_stab": 2.3318,
+      "esm2_joint_llr": -0.9096,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "2LAO_A",
+      "name": "LAO_Binding_Protein",
+      "cath_topology": "PBP_VenusFlytrap(3.40.190.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M3_Evo_GA",
+      "best_at_8": 2.759415239702774,
+      "best_at_16": 2.9600000000000364,
+      "best_at_24": 9.735201424742542,
+      "best_muts": [
+        "D21N",
+        "T151Q",
+        "S166L",
+        "S184P"
+      ],
+      "best_metrics": {
+        "reward": 9.735201424742542,
+        "evoef2_stab": 10.349999999999909,
+        "mpnn_llr": 1.087510883808136,
+        "hydro_surf": 0.4098657168382444,
+        "vdw_clash": 0.710000000000008,
+        "min_ca_dist": 12.145182837481725
+      },
+      "tmpnn_d_epi_stab": 1.4975,
+      "esm2_joint_llr": 0.3839,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "2LAO_A",
+      "name": "LAO_Binding_Protein",
+      "cath_topology": "PBP_VenusFlytrap(3.40.190.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 5.680000000000057,
+      "best_at_16": 6.204999999999885,
+      "best_at_24": 7.060000000000009,
+      "best_muts": [
+        "A15P",
+        "H113R",
+        "L145D",
+        "S166W"
+      ],
+      "best_metrics": {
+        "reward": 7.060000000000009,
+        "evoef2_stab": 7.490000000000009,
+        "mpnn_llr": 2.4035398066043854,
+        "hydro_surf": 0.0,
+        "vdw_clash": 2.8599999999999994,
+        "min_ca_dist": 11.973622117670326
+      },
+      "tmpnn_d_epi_stab": 1.4676,
+      "esm2_joint_llr": 1.0726,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "2LAO_A",
+      "name": "LAO_Binding_Protein",
+      "cath_topology": "PBP_VenusFlytrap(3.40.190.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 5.2999999999999545,
+      "best_at_16": 9.019999999999982,
+      "best_at_24": 9.019999999999982,
+      "best_muts": [
+        "A15P",
+        "A124K",
+        "S148Q",
+        "S166R"
+      ],
+      "best_metrics": {
+        "reward": 9.019999999999982,
+        "evoef2_stab": 9.019999999999982,
+        "mpnn_llr": 1.5205268561840057,
+        "hydro_surf": 0.0,
+        "vdw_clash": 0.6200000000000045,
+        "min_ca_dist": 11.973622117670326
+      },
+      "tmpnn_d_epi_stab": 1.2517,
+      "esm2_joint_llr": 1.4247,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1G6N_A",
+      "name": "cAMP_Receptor_CRP",
+      "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 6.098761183950296,
+      "best_at_16": 6.434133737516529,
+      "best_at_24": 6.434133737516529,
+      "best_muts": [
+        "S117M",
+        "G132W",
+        "N133W",
+        "A198I"
+      ],
+      "best_metrics": {
+        "reward": 6.434133737516529,
+        "evoef2_stab": 10.5,
+        "mpnn_llr": 1.3202314376831055,
+        "hydro_surf": 2.230577508322315,
+        "vdw_clash": 3.4399999999999977,
+        "min_ca_dist": 3.7995462834831595
+      },
+      "tmpnn_d_epi_stab": 3.3023,
+      "esm2_joint_llr": -1.5903,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1G6N_A",
+      "name": "cAMP_Receptor_CRP",
+      "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M3_Evo_GA",
+      "best_at_8": 8.720000000000027,
+      "best_at_16": 9.315749084663508,
+      "best_at_24": 11.769999999999982,
+      "best_muts": [
+        "H19R",
+        "S117Q",
+        "G132R",
+        "S197R"
+      ],
+      "best_metrics": {
+        "reward": 11.769999999999982,
+        "evoef2_stab": 11.769999999999982,
+        "mpnn_llr": 1.27499720454216,
+        "hydro_surf": 0.0,
+        "vdw_clash": 1.6400000000000006,
+        "min_ca_dist": 21.926795419533303
+      },
+      "tmpnn_d_epi_stab": 1.3916,
+      "esm2_joint_llr": 0.0426,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1G6N_A",
+      "name": "cAMP_Receptor_CRP",
+      "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 7.759999999999991,
+      "best_at_16": 10.129999999999995,
+      "best_at_24": 12.539999999999964,
+      "best_muts": [
+        "S117R",
+        "G132R",
+        "A144R",
+        "S197R"
+      ],
+      "best_metrics": {
+        "reward": 12.539999999999964,
+        "evoef2_stab": 12.539999999999964,
+        "mpnn_llr": 1.162832349538803,
+        "hydro_surf": 0.0,
+        "vdw_clash": 1.8700000000000045,
+        "min_ca_dist": 12.585688992511791
+      },
+      "tmpnn_d_epi_stab": 1.5737,
+      "esm2_joint_llr": -1.5058,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1G6N_A",
+      "name": "cAMP_Receptor_CRP",
+      "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 9.184999999999938,
+      "best_at_16": 11.249999999999964,
+      "best_at_24": 11.249999999999964,
+      "best_muts": [
+        "N133R",
+        "A144R",
+        "G184S",
+        "A198R"
+      ],
+      "best_metrics": {
+        "reward": 11.249999999999964,
+        "evoef2_stab": 11.789999999999964,
+        "mpnn_llr": 2.793148636817932,
+        "hydro_surf": 0.0,
+        "vdw_clash": 3.0799999999999983,
+        "min_ca_dist": 10.332539525231445
+      },
+      "tmpnn_d_epi_stab": 1.9378,
+      "esm2_joint_llr": -0.7598,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1G6N_A",
+      "name": "cAMP_Receptor_CRP",
+      "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 6.098761183950296,
+      "best_at_16": 6.434133737516529,
+      "best_at_24": 7.568761183950274,
+      "best_muts": [
+        "S117M",
+        "G132W",
+        "S197R",
+        "A198I"
+      ],
+      "best_metrics": {
+        "reward": 7.568761183950274,
+        "evoef2_stab": 11.079999999999927,
+        "mpnn_llr": 0.972730964422226,
+        "hydro_surf": 1.7474925440331022,
+        "vdw_clash": 3.780000000000001,
+        "min_ca_dist": 3.8073493867506403
+      },
+      "tmpnn_d_epi_stab": 2.0597,
+      "esm2_joint_llr": 0.2392,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1G6N_A",
+      "name": "cAMP_Receptor_CRP",
+      "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M3_Evo_GA",
+      "best_at_8": 8.58574908466349,
+      "best_at_16": 11.210749084663512,
+      "best_at_24": 13.39574908466355,
+      "best_muts": [
+        "H19K",
+        "S117R",
+        "S197R",
+        "A198V"
+      ],
+      "best_metrics": {
+        "reward": 13.39574908466355,
+        "evoef2_stab": 14.720000000000027,
+        "mpnn_llr": 1.5474623143672943,
+        "hydro_surf": 0.882833943557652,
+        "vdw_clash": 0.7999999999999972,
+        "min_ca_dist": 3.8073493867506403
+      },
+      "tmpnn_d_epi_stab": 0.8458,
+      "esm2_joint_llr": -0.2738,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1G6N_A",
+      "name": "cAMP_Receptor_CRP",
+      "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 2.7633199020115216,
+      "best_at_16": 6.203319902011598,
+      "best_at_24": 6.203319902011598,
+      "best_muts": [
+        "C92V",
+        "S117R",
+        "N133R",
+        "A144R"
+      ],
+      "best_metrics": {
+        "reward": 6.203319902011598,
+        "evoef2_stab": 9.490000000000009,
+        "mpnn_llr": 1.0444281697273254,
+        "hydro_surf": 0.04778673199227664,
+        "vdw_clash": 8.429999999999993,
+        "min_ca_dist": 10.875066744457927
+      },
+      "tmpnn_d_epi_stab": 1.5026,
+      "esm2_joint_llr": -2.5144,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1G6N_A",
+      "name": "cAMP_Receptor_CRP",
+      "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 6.169999999999959,
+      "best_at_16": 9.059999999999945,
+      "best_at_24": 10.980000000000018,
+      "best_muts": [
+        "M114K",
+        "N133R",
+        "G184S",
+        "A198R"
+      ],
+      "best_metrics": {
+        "reward": 10.980000000000018,
+        "evoef2_stab": 10.980000000000018,
+        "mpnn_llr": 2.950717568397522,
+        "hydro_surf": 0.0,
+        "vdw_clash": 1.519999999999996,
+        "min_ca_dist": 10.332539525231445
+      },
+      "tmpnn_d_epi_stab": 1.6967,
+      "esm2_joint_llr": -0.478,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1G6N_A",
+      "name": "cAMP_Receptor_CRP",
+      "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 6.098761183950296,
+      "best_at_16": 6.434133737516529,
+      "best_at_24": 6.647730889729088,
+      "best_muts": [
+        "S117M",
+        "N133W",
+        "N149W",
+        "A198I"
+      ],
+      "best_metrics": {
+        "reward": 6.647730889729088,
+        "evoef2_stab": 11.850000000000023,
+        "mpnn_llr": 1.2600919604301453,
+        "hydro_surf": 2.9948460735139557,
+        "vdw_clash": 3.4200000000000017,
+        "min_ca_dist": 11.915103433003065
+      },
+      "tmpnn_d_epi_stab": 2.888,
+      "esm2_joint_llr": -0.9907,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1G6N_A",
+      "name": "cAMP_Receptor_CRP",
+      "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M3_Evo_GA",
+      "best_at_8": 10.629999999999995,
+      "best_at_16": 12.340000000000032,
+      "best_at_24": 12.340000000000032,
+      "best_muts": [
+        "H19Q",
+        "S117E",
+        "G132W",
+        "A198Q"
+      ],
+      "best_metrics": {
+        "reward": 12.340000000000032,
+        "evoef2_stab": 12.340000000000032,
+        "mpnn_llr": 1.1681362986564636,
+        "hydro_surf": 0.0,
+        "vdw_clash": 0.3200000000000074,
+        "min_ca_dist": 21.926795419533303
+      },
+      "tmpnn_d_epi_stab": 0.9927,
+      "esm2_joint_llr": -1.2844,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1G6N_A",
+      "name": "cAMP_Receptor_CRP",
+      "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 8.919999999999959,
+      "best_at_16": 11.840000000000032,
+      "best_at_24": 11.840000000000032,
+      "best_muts": [
+        "H31R",
+        "T38K",
+        "M114K",
+        "S117K"
+      ],
+      "best_metrics": {
+        "reward": 11.840000000000032,
+        "evoef2_stab": 11.840000000000032,
+        "mpnn_llr": 1.3195039927959442,
+        "hydro_surf": 0.0,
+        "vdw_clash": -0.5100000000000051,
+        "min_ca_dist": 5.0803776290757225
+      },
+      "tmpnn_d_epi_stab": 0.3807,
+      "esm2_joint_llr": -1.5408,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1G6N_A",
+      "name": "cAMP_Receptor_CRP",
+      "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 10.165000000000013,
+      "best_at_16": 11.740000000000009,
+      "best_at_24": 11.740000000000009,
+      "best_muts": [
+        "A91D",
+        "N133R",
+        "G184S",
+        "A198R"
+      ],
+      "best_metrics": {
+        "reward": 11.740000000000009,
+        "evoef2_stab": 11.740000000000009,
+        "mpnn_llr": 2.825169026851654,
+        "hydro_surf": 0.0,
+        "vdw_clash": 1.6500000000000057,
+        "min_ca_dist": 10.332539525231445
+      },
+      "tmpnn_d_epi_stab": 1.9293,
+      "esm2_joint_llr": 0.3566,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "9PAP_A",
+      "name": "Papain_Protease",
+      "cath_topology": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": -36.49398378211068,
+      "best_at_16": -35.07224106075142,
+      "best_at_24": -35.07224106075142,
+      "best_muts": [
+        "I38W",
+        "Q118E",
+        "S124A",
+        "K211W"
+      ],
+      "best_metrics": {
+        "reward": -35.07224106075142,
+        "evoef2_stab": -22.18999999999994,
+        "mpnn_llr": 1.9761320352554321,
+        "hydro_surf": 0.8214940405009868,
+        "vdw_clash": 25.30000000000001,
+        "min_ca_dist": 7.635528666172037
+      },
+      "tmpnn_d_epi_stab": 1.75,
+      "esm2_joint_llr": 1.4279,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "9PAP_A",
+      "name": "Papain_Protease",
+      "cath_topology": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M3_Evo_GA",
+      "best_at_8": 2.6399999999999864,
+      "best_at_16": 2.6399999999999864,
+      "best_at_24": 5.5,
+      "best_muts": [
+        "N46K",
+        "G119D",
+        "Y123K",
+        "L143T"
+      ],
+      "best_metrics": {
+        "reward": 5.5,
+        "evoef2_stab": 5.5,
+        "mpnn_llr": 1.9538574814796448,
+        "hydro_surf": 0.0,
+        "vdw_clash": 0.28000000000000114,
+        "min_ca_dist": 6.25642283410779
+      },
+      "tmpnn_d_epi_stab": 0.0929,
+      "esm2_joint_llr": 0.0876,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "9PAP_A",
+      "name": "Papain_Protease",
+      "cath_topology": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": -3.5549999999999358,
+      "best_at_16": 3.730000000000004,
+      "best_at_24": 8.506345105273061,
+      "best_muts": [
+        "R83E",
+        "Y94D",
+        "G119Q",
+        "L143T"
+      ],
+      "best_metrics": {
+        "reward": 8.506345105273061,
+        "evoef2_stab": 8.779999999999973,
+        "mpnn_llr": 1.8246131837368011,
+        "hydro_surf": 0.18243659648460803,
+        "vdw_clash": -8.5,
+        "min_ca_dist": 16.43316076584196
+      },
+      "tmpnn_d_epi_stab": 0.7627,
+      "esm2_joint_llr": 0.0982,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "9PAP_A",
+      "name": "Papain_Protease",
+      "cath_topology": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 3.0350000000000676,
+      "best_at_16": 10.920000000000073,
+      "best_at_24": 13.670000000000073,
+      "best_muts": [
+        "Y94E",
+        "Q118E",
+        "G138S",
+        "L143N"
+      ],
+      "best_metrics": {
+        "reward": 13.670000000000073,
+        "evoef2_stab": 13.670000000000073,
+        "mpnn_llr": 2.938704878091812,
+        "hydro_surf": 0.0,
+        "vdw_clash": -7.240000000000009,
+        "min_ca_dist": 8.909678272923548
+      },
+      "tmpnn_d_epi_stab": 1.4928,
+      "esm2_joint_llr": 1.0128,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "9PAP_A",
+      "name": "Papain_Protease",
+      "cath_topology": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": -36.49398378211068,
+      "best_at_16": -35.07224106075142,
+      "best_at_24": -35.07224106075142,
+      "best_muts": [
+        "I38W",
+        "Q118E",
+        "S124A",
+        "K211W"
+      ],
+      "best_metrics": {
+        "reward": -35.07224106075142,
+        "evoef2_stab": -22.18999999999994,
+        "mpnn_llr": 1.9761320352554321,
+        "hydro_surf": 0.8214940405009868,
+        "vdw_clash": 25.30000000000001,
+        "min_ca_dist": 7.635528666172037
+      },
+      "tmpnn_d_epi_stab": 1.75,
+      "esm2_joint_llr": 1.4279,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "9PAP_A",
+      "name": "Papain_Protease",
+      "cath_topology": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M3_Evo_GA",
+      "best_at_8": 3.946345105273115,
+      "best_at_16": 8.076345105273111,
+      "best_at_24": 8.076345105273111,
+      "best_muts": [
+        "R83E",
+        "G119N",
+        "Y123E",
+        "L143N"
+      ],
+      "best_metrics": {
+        "reward": 8.076345105273111,
+        "evoef2_stab": 8.350000000000023,
+        "mpnn_llr": 2.269665479660034,
+        "hydro_surf": 0.18243659648460803,
+        "vdw_clash": -0.3900000000000148,
+        "min_ca_dist": 6.25642283410779
+      },
+      "tmpnn_d_epi_stab": 0.3078,
+      "esm2_joint_llr": 0.5957,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "9PAP_A",
+      "name": "Papain_Protease",
+      "cath_topology": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 1.0500000000000682,
+      "best_at_16": 7.009999999999991,
+      "best_at_24": 7.009999999999991,
+      "best_muts": [
+        "Q118E",
+        "Y123E",
+        "A137S",
+        "L143Q"
+      ],
+      "best_metrics": {
+        "reward": 7.009999999999991,
+        "evoef2_stab": 7.009999999999991,
+        "mpnn_llr": 2.6931015253067017,
+        "hydro_surf": 0.0,
+        "vdw_clash": 0.9099999999999966,
+        "min_ca_dist": 8.716431935391592
+      },
+      "tmpnn_d_epi_stab": 0.2333,
+      "esm2_joint_llr": 1.0946,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "9PAP_A",
+      "name": "Papain_Protease",
+      "cath_topology": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 7.340000000000032,
+      "best_at_16": 7.470000000000027,
+      "best_at_24": 7.470000000000027,
+      "best_muts": [
+        "Y94E",
+        "G119Q",
+        "N127E",
+        "L143S"
+      ],
+      "best_metrics": {
+        "reward": 7.470000000000027,
+        "evoef2_stab": 7.470000000000027,
+        "mpnn_llr": 2.3154510855674744,
+        "hydro_surf": 0.0,
+        "vdw_clash": -8.75,
+        "min_ca_dist": 12.820236088009215
+      },
+      "tmpnn_d_epi_stab": 0.9582,
+      "esm2_joint_llr": -0.6592,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "9PAP_A",
+      "name": "Papain_Protease",
+      "cath_topology": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": -36.49398378211068,
+      "best_at_16": -31.543619995423843,
+      "best_at_24": -30.907410072019097,
+      "best_muts": [
+        "K39Y",
+        "R83A",
+        "S124A",
+        "K211W"
+      ],
+      "best_metrics": {
+        "reward": -30.907410072019097,
+        "evoef2_stab": -18.449999999999932,
+        "mpnn_llr": 1.5788809061050415,
+        "hydro_surf": 2.5316067146794463,
+        "vdw_clash": 19.319999999999993,
+        "min_ca_dist": 10.669039039277706
+      },
+      "tmpnn_d_epi_stab": 2.7869,
+      "esm2_joint_llr": 0.0113,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "9PAP_A",
+      "name": "Papain_Protease",
+      "cath_topology": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M3_Evo_GA",
+      "best_at_8": 1.4200000000000728,
+      "best_at_16": 6.170000000000073,
+      "best_at_24": 6.436345105273125,
+      "best_muts": [
+        "R83E",
+        "G119D",
+        "G138S",
+        "L143S"
+      ],
+      "best_metrics": {
+        "reward": 6.436345105273125,
+        "evoef2_stab": 6.710000000000036,
+        "mpnn_llr": 1.8501607477664948,
+        "hydro_surf": 0.18243659648460803,
+        "vdw_clash": -0.8299999999999841,
+        "min_ca_dist": 8.909678272923548
+      },
+      "tmpnn_d_epi_stab": 0.9922,
+      "esm2_joint_llr": 0.3875,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "9PAP_A",
+      "name": "Papain_Protease",
+      "cath_topology": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 8.936081416853627,
+      "best_at_16": 8.936081416853627,
+      "best_at_24": 8.936081416853627,
+      "best_muts": [
+        "I38W",
+        "Y94Q",
+        "Q118E",
+        "S131A"
+      ],
+      "best_metrics": {
+        "reward": 8.936081416853627,
+        "evoef2_stab": 8.990000000000009,
+        "mpnn_llr": 2.063171684741974,
+        "hydro_surf": 0.03594572209758804,
+        "vdw_clash": -7.3300000000000125,
+        "min_ca_dist": 14.057054358878935
+      },
+      "tmpnn_d_epi_stab": 1.6857,
+      "esm2_joint_llr": 1.4058,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "9PAP_A",
+      "name": "Papain_Protease",
+      "cath_topology": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 9.550000000000068,
+      "best_at_16": 9.550000000000068,
+      "best_at_24": 9.550000000000068,
+      "best_muts": [
+        "G23N",
+        "Y94E",
+        "Q118E",
+        "L143S"
+      ],
+      "best_metrics": {
+        "reward": 9.550000000000068,
+        "evoef2_stab": 9.550000000000068,
+        "mpnn_llr": 2.920431435108185,
+        "hydro_surf": 0.0,
+        "vdw_clash": -4.600000000000023,
+        "min_ca_dist": 17.102053390429937
+      },
+      "tmpnn_d_epi_stab": 1.2808,
+      "esm2_joint_llr": 0.229,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "4GCR_A",
+      "name": "GammaB_Crystallin",
+      "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 3.7019099138617415,
+      "best_at_16": 3.7019099138617415,
+      "best_at_24": 3.7019099138617415,
+      "best_muts": [
+        "C18V",
+        "S103Y",
+        "N125L",
+        "R147M"
+      ],
+      "best_metrics": {
+        "reward": 3.7019099138617415,
+        "evoef2_stab": 10.600000000000023,
+        "mpnn_llr": 1.988406240940094,
+        "hydro_surf": 3.098726724092197,
+        "vdw_clash": 6.499999999999972,
+        "min_ca_dist": 9.437529703887494
+      },
+      "tmpnn_d_epi_stab": 4.2542,
+      "esm2_joint_llr": -2.102,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "4GCR_A",
+      "name": "GammaB_Crystallin",
+      "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M3_Evo_GA",
+      "best_at_8": 0.7088800092548984,
+      "best_at_16": 3.568880009254912,
+      "best_at_24": 6.378880009254857,
+      "best_muts": [
+        "C15H",
+        "S103Y",
+        "S138G",
+        "F173K"
+      ],
+      "best_metrics": {
+        "reward": 6.378880009254857,
+        "evoef2_stab": 6.659999999999968,
+        "mpnn_llr": 1.9361344277858734,
+        "hydro_surf": 0.1874133271634072,
+        "vdw_clash": 1.539999999999992,
+        "min_ca_dist": 18.339492359998964
+      },
+      "tmpnn_d_epi_stab": 1.4192,
+      "esm2_joint_llr": 0.0724,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "4GCR_A",
+      "name": "GammaB_Crystallin",
+      "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 9.409725154830177,
+      "best_at_16": 9.699725154830254,
+      "best_at_24": 9.699725154830254,
+      "best_muts": [
+        "C18V",
+        "S103W",
+        "M160A",
+        "F173P"
+      ],
+      "best_metrics": {
+        "reward": 9.699725154830254,
+        "evoef2_stab": 9.850000000000023,
+        "mpnn_llr": 2.478655457496643,
+        "hydro_surf": 0.10018323011317834,
+        "vdw_clash": 1.8899999999999864,
+        "min_ca_dist": 20.23183156401224
+      },
+      "tmpnn_d_epi_stab": 2.0034,
+      "esm2_joint_llr": -1.4124,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "4GCR_A",
+      "name": "GammaB_Crystallin",
+      "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 10.969725154830236,
+      "best_at_16": 10.969725154830236,
+      "best_at_24": 14.429725154830173,
+      "best_muts": [
+        "C18V",
+        "S103H",
+        "M136E",
+        "M160S"
+      ],
+      "best_metrics": {
+        "reward": 14.429725154830173,
+        "evoef2_stab": 14.68999999999994,
+        "mpnn_llr": 2.9206867814064026,
+        "hydro_surf": 0.10018323011317834,
+        "vdw_clash": 2.219999999999999,
+        "min_ca_dist": 13.696425237625194
+      },
+      "tmpnn_d_epi_stab": 1.1237,
+      "esm2_joint_llr": 0.2685,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "4GCR_A",
+      "name": "GammaB_Crystallin",
+      "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 3.7019099138617415,
+      "best_at_16": 3.7019099138617415,
+      "best_at_24": 3.7019099138617415,
+      "best_muts": [
+        "C18V",
+        "S103Y",
+        "N125L",
+        "R147M"
+      ],
+      "best_metrics": {
+        "reward": 3.7019099138617415,
+        "evoef2_stab": 10.600000000000023,
+        "mpnn_llr": 1.988406240940094,
+        "hydro_surf": 3.098726724092197,
+        "vdw_clash": 6.499999999999972,
+        "min_ca_dist": 9.437529703887494
+      },
+      "tmpnn_d_epi_stab": 4.2542,
+      "esm2_joint_llr": -2.102,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "4GCR_A",
+      "name": "GammaB_Crystallin",
+      "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M3_Evo_GA",
+      "best_at_8": 10.129999999999995,
+      "best_at_16": 10.129999999999995,
+      "best_at_24": 10.129999999999995,
+      "best_muts": [
+        "S103W",
+        "N125E",
+        "S138H",
+        "M160T"
+      ],
+      "best_metrics": {
+        "reward": 10.129999999999995,
+        "evoef2_stab": 10.129999999999995,
+        "mpnn_llr": 2.1166484355926514,
+        "hydro_surf": 0.0,
+        "vdw_clash": 0.799999999999983,
+        "min_ca_dist": 10.416768819825622
+      },
+      "tmpnn_d_epi_stab": 1.5476,
+      "esm2_joint_llr": -0.0566,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "4GCR_A",
+      "name": "GammaB_Crystallin",
+      "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 1.1650000000000347,
+      "best_at_16": 1.7778104103568988,
+      "best_at_24": 1.8250587081158591,
+      "best_muts": [
+        "D8E",
+        "S103F",
+        "S138D",
+        "M160A"
+      ],
+      "best_metrics": {
+        "reward": 1.8250587081158591,
+        "evoef2_stab": 2.669999999999959,
+        "mpnn_llr": 1.6894967257976532,
+        "hydro_surf": 0.5632941945893999,
+        "vdw_clash": 1.6099999999999852,
+        "min_ca_dist": 19.2268440692021
+      },
+      "tmpnn_d_epi_stab": 1.5207,
+      "esm2_joint_llr": 1.2715,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "4GCR_A",
+      "name": "GammaB_Crystallin",
+      "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 12.389725154830266,
+      "best_at_16": 12.389725154830266,
+      "best_at_24": 12.389725154830266,
+      "best_muts": [
+        "C18V",
+        "S103Y",
+        "M136E",
+        "M160S"
+      ],
+      "best_metrics": {
+        "reward": 12.389725154830266,
+        "evoef2_stab": 13.970000000000027,
+        "mpnn_llr": 3.169519543647766,
+        "hydro_surf": 0.10018323011317834,
+        "vdw_clash": 4.859999999999985,
+        "min_ca_dist": 13.696425237625194
+      },
+      "tmpnn_d_epi_stab": 1.9941,
+      "esm2_joint_llr": 0.7974,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "4GCR_A",
+      "name": "GammaB_Crystallin",
+      "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 3.7019099138617415,
+      "best_at_16": 3.7019099138617415,
+      "best_at_24": 3.7019099138617415,
+      "best_muts": [
+        "C18V",
+        "S103Y",
+        "N125L",
+        "R147M"
+      ],
+      "best_metrics": {
+        "reward": 3.7019099138617415,
+        "evoef2_stab": 10.600000000000023,
+        "mpnn_llr": 1.988406240940094,
+        "hydro_surf": 3.098726724092197,
+        "vdw_clash": 6.499999999999972,
+        "min_ca_dist": 9.437529703887494
+      },
+      "tmpnn_d_epi_stab": 4.2542,
+      "esm2_joint_llr": -2.102,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "4GCR_A",
+      "name": "GammaB_Crystallin",
+      "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M3_Evo_GA",
+      "best_at_8": 8.25,
+      "best_at_16": 8.25,
+      "best_at_24": 9.124999999999943,
+      "best_muts": [
+        "Q26E",
+        "Q83R",
+        "S103Y",
+        "N125E"
+      ],
+      "best_metrics": {
+        "reward": 9.124999999999943,
+        "evoef2_stab": 9.809999999999945,
+        "mpnn_llr": 1.7386229038238525,
+        "hydro_surf": 0.0,
+        "vdw_clash": 3.3700000000000045,
+        "min_ca_dist": 10.416768819825622
+      },
+      "tmpnn_d_epi_stab": 1.7873,
+      "esm2_joint_llr": 0.0324,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "4GCR_A",
+      "name": "GammaB_Crystallin",
+      "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": -14.28394134638489,
+      "best_at_16": -3.137617011212329,
+      "best_at_24": 1.722441696903541,
+      "best_muts": [
+        "S103F",
+        "M160S",
+        "L167I",
+        "F173P"
+      ],
+      "best_metrics": {
+        "reward": 1.722441696903541,
+        "evoef2_stab": 5.389999999999986,
+        "mpnn_llr": 2.4243317544460297,
+        "hydro_surf": 0.5717055353976381,
+        "vdw_clash": 7.619999999999976,
+        "min_ca_dist": 13.063158629599839
+      },
+      "tmpnn_d_epi_stab": 1.5982,
+      "esm2_joint_llr": 0.7048,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "4GCR_A",
+      "name": "GammaB_Crystallin",
+      "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 4.14472515483022,
+      "best_at_16": 9.559999999999945,
+      "best_at_24": 9.559999999999945,
+      "best_muts": [
+        "C15S",
+        "S103H",
+        "M160S",
+        "M171R"
+      ],
+      "best_metrics": {
+        "reward": 9.559999999999945,
+        "evoef2_stab": 9.559999999999945,
+        "mpnn_llr": 3.114353060722351,
+        "hydro_surf": 0.0,
+        "vdw_clash": -0.3199999999999932,
+        "min_ca_dist": 21.444109161824205
+      },
+      "tmpnn_d_epi_stab": 0.1999,
+      "esm2_joint_llr": 1.8806,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1MZP_A",
+      "name": "Ribosomal_L1",
+      "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 0.4163860228529028,
+      "best_at_16": 48.67507321747112,
+      "best_at_24": 48.67507321747112,
+      "best_muts": [
+        "E31W",
+        "K82A",
+        "G121W",
+        "N202D"
+      ],
+      "best_metrics": {
+        "reward": 48.67507321747112,
+        "evoef2_stab": 53.08000000000004,
+        "mpnn_llr": 0.8652627468109131,
+        "hydro_surf": 2.936617855019276,
+        "vdw_clash": -52.78,
+        "min_ca_dist": 13.494687408797809
+      },
+      "tmpnn_d_epi_stab": 2.8354,
+      "esm2_joint_llr": -1.1676,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1MZP_A",
+      "name": "Ribosomal_L1",
+      "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M3_Evo_GA",
+      "best_at_8": 58.14999999999998,
+      "best_at_16": 60.757382988787626,
+      "best_at_24": 61.870000000000005,
+      "best_muts": [
+        "T18E",
+        "V22G",
+        "Q106D",
+        "N202D"
+      ],
+      "best_metrics": {
+        "reward": 61.870000000000005,
+        "evoef2_stab": 61.870000000000005,
+        "mpnn_llr": 0.9023203253746033,
+        "hydro_surf": 0.0,
+        "vdw_clash": -48.22999999999999,
+        "min_ca_dist": 5.165545055706341
+      },
+      "tmpnn_d_epi_stab": 0.6575,
+      "esm2_joint_llr": 0.5367,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1MZP_A",
+      "name": "Ribosomal_L1",
+      "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 55.22000000000003,
+      "best_at_16": 55.50999999999999,
+      "best_at_24": 58.200000000000045,
+      "best_muts": [
+        "T18P",
+        "V22D",
+        "G121S",
+        "N202D"
+      ],
+      "best_metrics": {
+        "reward": 58.200000000000045,
+        "evoef2_stab": 58.200000000000045,
+        "mpnn_llr": 1.0592678785324097,
+        "hydro_surf": 0.0,
+        "vdw_clash": -48.879999999999995,
+        "min_ca_dist": 5.165545055706341
+      },
+      "tmpnn_d_epi_stab": 0.8637,
+      "esm2_joint_llr": 0.2444,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1MZP_A",
+      "name": "Ribosomal_L1",
+      "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "mode": "solubility_preserving",
+      "seed": 7,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 12.031312805381853,
+      "best_at_16": 55.73000000000002,
+      "best_at_24": 60.05131280538183,
+      "best_muts": [
+        "L14R",
+        "G38D",
+        "K101E",
+        "N202D"
+      ],
+      "best_metrics": {
+        "reward": 60.05131280538183,
+        "evoef2_stab": 60.25,
+        "mpnn_llr": 1.2194508016109467,
+        "hydro_surf": 0.13245812974544327,
+        "vdw_clash": -45.71000000000001,
+        "min_ca_dist": 13.126382850028808
+      },
+      "tmpnn_d_epi_stab": 0.8743,
+      "esm2_joint_llr": -0.0541,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1MZP_A",
+      "name": "Ribosomal_L1",
+      "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 0.4163860228529028,
+      "best_at_16": 48.67507321747112,
+      "best_at_24": 51.7309023697972,
+      "best_muts": [
+        "K101E",
+        "G121W",
+        "E191M",
+        "N202D"
+      ],
+      "best_metrics": {
+        "reward": 51.7309023697972,
+        "evoef2_stab": 54.139999999999986,
+        "mpnn_llr": 0.14177629351615906,
+        "hydro_surf": 1.6060650868018567,
+        "vdw_clash": -46.69,
+        "min_ca_dist": 13.373862847266551
+      },
+      "tmpnn_d_epi_stab": 2.2509,
+      "esm2_joint_llr": -0.8371,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1MZP_A",
+      "name": "Ribosomal_L1",
+      "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M3_Evo_GA",
+      "best_at_8": 7.149999999999977,
+      "best_at_16": 7.290000000000077,
+      "best_at_24": 58.13949100214112,
+      "best_muts": [
+        "V22P",
+        "S145T",
+        "N192K",
+        "N202D"
+      ],
+      "best_metrics": {
+        "reward": 58.13949100214112,
+        "evoef2_stab": 58.15999999999997,
+        "mpnn_llr": 1.9663363993167877,
+        "hydro_surf": 0.013672665239232083,
+        "vdw_clash": -48.47,
+        "min_ca_dist": 18.50867164888196
+      },
+      "tmpnn_d_epi_stab": 1.1922,
+      "esm2_joint_llr": 0.8941,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1MZP_A",
+      "name": "Ribosomal_L1",
+      "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 2.8976295550455338,
+      "best_at_16": 7.680000000000064,
+      "best_at_24": 7.680000000000064,
+      "best_muts": [
+        "T18S",
+        "V22E",
+        "G121Y",
+        "N149R"
+      ],
+      "best_metrics": {
+        "reward": 7.680000000000064,
+        "evoef2_stab": 7.680000000000064,
+        "mpnn_llr": 0.8809394240379333,
+        "hydro_surf": 0.0,
+        "vdw_clash": 1.549999999999983,
+        "min_ca_dist": 5.165545055706341
+      },
+      "tmpnn_d_epi_stab": 0.6471,
+      "esm2_joint_llr": 0.4495,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1MZP_A",
+      "name": "Ribosomal_L1",
+      "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "mode": "solubility_preserving",
+      "seed": 19,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 10.06869579416945,
+      "best_at_16": 58.08000000000004,
+      "best_at_24": 61.03131280538185,
+      "best_muts": [
+        "L14K",
+        "K101E",
+        "I112V",
+        "N202D"
+      ],
+      "best_metrics": {
+        "reward": 61.03131280538185,
+        "evoef2_stab": 61.23000000000002,
+        "mpnn_llr": 1.4201560020446777,
+        "hydro_surf": 0.13245812974544327,
+        "vdw_clash": -49.66999999999999,
+        "min_ca_dist": 16.102713517593386
+      },
+      "tmpnn_d_epi_stab": 0.5506,
+      "esm2_joint_llr": 0.2886,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1MZP_A",
+      "name": "Ribosomal_L1",
+      "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M1_TopK_Stacking",
+      "best_at_8": 0.4163860228529028,
+      "best_at_16": 48.67507321747112,
+      "best_at_24": 48.67507321747112,
+      "best_muts": [
+        "E31W",
+        "K82A",
+        "G121W",
+        "N202D"
+      ],
+      "best_metrics": {
+        "reward": 48.67507321747112,
+        "evoef2_stab": 53.08000000000004,
+        "mpnn_llr": 0.8652627468109131,
+        "hydro_surf": 2.936617855019276,
+        "vdw_clash": -52.78,
+        "min_ca_dist": 13.494687408797809
+      },
+      "tmpnn_d_epi_stab": 2.8354,
+      "esm2_joint_llr": -1.1676,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1MZP_A",
+      "name": "Ribosomal_L1",
+      "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M3_Evo_GA",
+      "best_at_8": 7.39500000000001,
+      "best_at_16": 59.65999999999997,
+      "best_at_24": 59.65999999999997,
+      "best_muts": [
+        "V22P",
+        "S80Q",
+        "G129E",
+        "N202D"
+      ],
+      "best_metrics": {
+        "reward": 59.65999999999997,
+        "evoef2_stab": 59.65999999999997,
+        "mpnn_llr": 2.16792631149292,
+        "hydro_surf": 0.0,
+        "vdw_clash": -47.68000000000001,
+        "min_ca_dist": 23.213966146940884
+      },
+      "tmpnn_d_epi_stab": 1.0539,
+      "esm2_joint_llr": -1.5775,
+      "consensus_pass": false
+    },
+    {
+      "pdb": "1MZP_A",
+      "name": "Ribosomal_L1",
+      "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M6_PLM_MCMC",
+      "best_at_8": 20.470000000000027,
+      "best_at_16": 22.550000000000068,
+      "best_at_24": 57.83000000000004,
+      "best_muts": [
+        "V22D",
+        "S80R",
+        "Q106E",
+        "N202D"
+      ],
+      "best_metrics": {
+        "reward": 57.83000000000004,
+        "evoef2_stab": 57.83000000000004,
+        "mpnn_llr": 1.0855849385261536,
+        "hydro_surf": 0.0,
+        "vdw_clash": -48.30000000000001,
+        "min_ca_dist": 15.646338118103342
+      },
+      "tmpnn_d_epi_stab": 0.8125,
+      "esm2_joint_llr": 0.1109,
+      "consensus_pass": true
+    },
+    {
+      "pdb": "1MZP_A",
+      "name": "Ribosomal_L1",
+      "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "mode": "solubility_preserving",
+      "seed": 43,
+      "method": "M5_VeriThermo_Exact",
+      "best_at_8": 10.85369579416949,
+      "best_at_16": 57.90738298878772,
+      "best_at_24": 61.057382988787694,
+      "best_muts": [
+        "L12I",
+        "V22P",
+        "G121Q",
+        "N202D"
+      ],
+      "best_metrics": {
+        "reward": 61.057382988787694,
+        "evoef2_stab": 61.07000000000005,
+        "mpnn_llr": 2.7879300117492676,
+        "hydro_surf": 0.008411340808238226,
+        "vdw_clash": -49.349999999999994,
+        "min_ca_dist": 14.254358582378314
+      },
+      "tmpnn_d_epi_stab": 1.2021,
+      "esm2_joint_llr": -0.0713,
+      "consensus_pass": true
+    }
+  ],
+  "total_wall_sec": 613.1
+}

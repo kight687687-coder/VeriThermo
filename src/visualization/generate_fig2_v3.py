@@ -1,4 +1,3 @@
-import os
 """Generate and strictly audit Fig. 2 (v3, Nature / BiB restrained editorial edition).
 
 4 complementary panels (183 mm x 134 mm = 7.20 in x 5.28 in):
@@ -16,6 +15,8 @@ pure-black axes boxes with outward ticks, zero promotional annotations; passes a
 """
 from __future__ import annotations
 
+import os
+
 import csv
 import json
 import math
@@ -32,7 +33,7 @@ import numpy as np
 from matplotlib.lines import Line2D
 from matplotlib.transforms import ScaledTranslation
 
-SKILL_SCRIPTS = Path(r"C:\Users\26518\.gemini\config\plugins\nature-skills\skills\nature-figure\scripts")
+SKILL_SCRIPTS = Path(r"")
 if str(SKILL_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SKILL_SCRIPTS))
 

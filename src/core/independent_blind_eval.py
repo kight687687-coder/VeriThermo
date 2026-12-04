@@ -1,4 +1,3 @@
-import os
 """Point 1 Audit: Independent Third-Party Blind Evaluation of all 210 designs from teh2_mvp_results.json.
 
 Evaluates every submitted 4-point mutant with TWO independent judges NOT used as the EvoEF2 search reward:
@@ -8,6 +7,8 @@ Evaluates every submitted 4-point mutant with TWO independent judges NOT used as
 Also computes Multi-Paradigm Consensus Rate (simultaneously stabilizing under Physics + Neural-Epistatic + Evolutionary).
 """
 from __future__ import annotations
+
+import os
 
 import json
 import sys
@@ -26,8 +27,8 @@ sys.path.insert(0, str(ROOT / "src" / "core"))
 from neural_priors import BiophysicalPriorEngine, mutation_additive_tmpnn_ddg
 
 PDB_DIR = ROOT / "数据" / "v4_multi" / "pdbs"
-MVP_JSON = ROOT / "results" / "ptmul_calibration" / "teh2_mvp_results.json"
-OUT_JSON = ROOT / "results" / "ptmul_calibration" / "independent_blind_eval.json"
+MVP_JSON = ROOT / "结果" / "v4_mvp" / "teh2_mvp_results.json"
+OUT_JSON = ROOT / "结果" / "v4_mvp" / "independent_blind_eval.json"
 
 
 class ESM2Scorer:

@@ -14,8 +14,8 @@ from pathlib import Path
 from PIL import Image
 
 CHIMERAX_EXE = Path(r"C:\Program Files\ChimeraX 1.12\bin\ChimeraX-console.exe")
-SRC_DIR = Path(r"d:\lunwen\第三篇\论文材料\figures_v2\chimerax_1pin")
-OUT_DIR = Path(r"d:\lunwen\第三篇\论文材料\figures_v3\07_raw_assets\chimerax_1pin")
+SRC_DIR = Path(r"tables_v4/")
+OUT_DIR = Path(r"tables_v4/")
 OUT_PNG = OUT_DIR / "1PIN_A_superposition_transparent.png"
 
 

@@ -1,0 +1,313 @@
+{
+  "n_proteins": 8,
+  "proteins": [
+    {
+      "pdb_id": "1PIN",
+      "chain": "A",
+      "name": "Pin1_PPIase",
+      "cath_topology": "WW_beta(2.20.25) + Parvulin(3.40.50.1000)",
+      "domain_a": [
+        [
+          6,
+          39
+        ]
+      ],
+      "domain_b": [
+        [
+          45,
+          163
+        ]
+      ],
+      "hinge_span": [
+        39,
+        45
+      ],
+      "core_sites": [
+        59,
+        68,
+        113,
+        154,
+        157
+      ],
+      "already_in_main_test": true,
+      "key": "1PIN_A",
+      "length": 153,
+      "res_min": 6,
+      "res_max": 163,
+      "seq": "KLPPGWEKRMSRSSGRVYYFNHITNASQWERPSGGKNGQGEPARVRCSHLLVKHSQSRRPSSWRQEKITRTKEEALELINGYIQKIKSGEEDFESLASQFSDCSSAKARGDLGAFSRGQMQKPFEDASFALRTGEMSGPVFTDSGIHIILRTE",
+      "pdb_path": "d:\\lunwen\\\u7b2c\u4e09\u7bc7\\\u6570\u636e\\v4_formal\\hinge_stress\\pdbs\\1PIN.pdb",
+      "wt_evoef2_total": -726.65
+    },
+    {
+      "pdb_id": "1CLL",
+      "chain": "A",
+      "name": "Calmodulin",
+      "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+      "domain_a": [
+        [
+          4,
+          75
+        ]
+      ],
+      "domain_b": [
+        [
+          82,
+          147
+        ]
+      ],
+      "hinge_span": [
+        75,
+        82
+      ],
+      "core_sites": [
+        20,
+        56,
+        93,
+        129
+      ],
+      "already_in_main_test": false,
+      "key": "1CLL_A",
+      "length": 144,
+      "res_min": 4,
+      "res_max": 147,
+      "seq": "LTEEQIAEFKEAFSLFDKDGDGTITTKELGTVMRSLGQNPTEAELQDMINEVDADGNGTIDFPEFLTMMARKMKDTDSEEEIREAFRVFDKDGNGYISAAELRHVMTNLGEKLTDEEVDEMIREADIDGDGQVNYEEFVQMMTA",
+      "pdb_path": "d:\\lunwen\\\u7b2c\u4e09\u7bc7\\\u6570\u636e\\v4_formal\\hinge_stress\\pdbs\\1CLL.pdb",
+      "wt_evoef2_total": -692.16
+    },
+    {
+      "pdb_id": "4AKE",
+      "chain": "A",
+      "name": "Adenylate_Kinase",
+      "cath_topology": "Ploop_NTPase_Rossmann(3.40.50.300)",
+      "domain_a": [
+        [
+          1,
+          29
+        ],
+        [
+          60,
+          121
+        ],
+        [
+          160,
+          214
+        ]
+      ],
+      "domain_b": [
+        [
+          122,
+          159
+        ]
+      ],
+      "hinge_span": [
+        118,
+        125
+      ],
+      "core_sites": [
+        12,
+        13,
+        88,
+        123,
+        156
+      ],
+      "already_in_main_test": false,
+      "key": "4AKE_A",
+      "length": 214,
+      "res_min": 1,
+      "res_max": 214,
+      "seq": "MRIILLGAPGAGKGTQAQFIMEKYGIPQISTGDMLRAAVKSGSELGKQAKDIMDAGKLVTDELVIALVKERIAQEDCRNGFLLDGFPRTIPQADAMKEAGINVDYVLEFDVPDELIVDRIVGRRVHAPSGRVYHVKFNPPKVEGKDDVTGEELTTRKDDQEETVRKRLVEYHQMTAPLIGYYSKEAEAGNTKYAKVDGTKPVAEVRADLEKILG",
+      "pdb_path": "d:\\lunwen\\\u7b2c\u4e09\u7bc7\\\u6570\u636e\\v4_formal\\hinge_stress\\pdbs\\4AKE.pdb",
+      "wt_evoef2_total": -1018.05
+    },
+    {
+      "pdb_id": "2LAO",
+      "chain": "A",
+      "name": "LAO_Binding_Protein",
+      "cath_topology": "PBP_VenusFlytrap(3.40.190.10)",
+      "domain_a": [
+        [
+          1,
+          88
+        ],
+        [
+          195,
+          238
+        ]
+      ],
+      "domain_b": [
+        [
+          89,
+          194
+        ]
+      ],
+      "hinge_span": [
+        87,
+        94
+      ],
+      "core_sites": [
+        11,
+        52,
+        77,
+        117,
+        161
+      ],
+      "already_in_main_test": false,
+      "key": "2LAO_A",
+      "length": 238,
+      "res_min": 1,
+      "res_max": 238,
+      "seq": "ALPQTVRIGTDTTYAPFSSKDAKGEFIGFDIDLGNEMCKRMQVKCTWVASDFDALIPSLKAKKIDAIISSLSITDKRQQEIAFSDKLYAADSRLIAAKGSPIQPTLESLKGKHVGVLQGSTQEAYANDNWRTKGVDVVAYANQDLIYSDLTAGRLDAALQDEVAASEGFLKQPAGKEYAFAGPSVKDKKYFGDGTGVGLRKDDTELKAAFDKALTELRQDGTYDKMAKKYFDFNVYGD",
+      "pdb_path": "d:\\lunwen\\\u7b2c\u4e09\u7bc7\\\u6570\u636e\\v4_formal\\hinge_stress\\pdbs\\2LAO.pdb",
+      "wt_evoef2_total": -1274.23
+    },
+    {
+      "pdb_id": "1G6N",
+      "chain": "A",
+      "name": "cAMP_Receptor_CRP",
+      "cath_topology": "JellyRoll_cAMP(2.60.120.10) + HTH(1.10.10.10)",
+      "domain_a": [
+        [
+          9,
+          134
+        ]
+      ],
+      "domain_b": [
+        [
+          139,
+          208
+        ]
+      ],
+      "hinge_span": [
+        133,
+        141
+      ],
+      "core_sites": [
+        71,
+        72,
+        82,
+        83,
+        127
+      ],
+      "already_in_main_test": false,
+      "key": "1G6N_A",
+      "length": 200,
+      "res_min": 7,
+      "res_max": 206,
+      "seq": "TDPTLEWFLSHCHIHKYPSKSTLIHQGEKAETLYYIVKGSVAVLIKDEEGKEMILSYLNQGDFIGELGLFEEGQERSAWVRAKTACEVAEISYKKFRQLIQVNPDILMRLSAQMARRLQVTSEKVGNLAFLDVTGRIAQTLLNLAKQPDAMTHPDGMQIKITRQEIGQIVGCSRETVGRILKMLEDQNLISAHGKTIVVY",
+      "pdb_path": "d:\\lunwen\\\u7b2c\u4e09\u7bc7\\\u6570\u636e\\v4_formal\\hinge_stress\\pdbs\\1G6N.pdb",
+      "wt_evoef2_total": -995.73
+    },
+    {
+      "pdb_id": "9PAP",
+      "chain": "A",
+      "name": "Papain_Protease",
+      "cath_topology": "Papain_TwoDomain_Cleft(3.90.70.10)",
+      "domain_a": [
+        [
+          12,
+          110
+        ]
+      ],
+      "domain_b": [
+        [
+          111,
+          212
+        ]
+      ],
+      "hinge_span": [
+        108,
+        115
+      ],
+      "core_sites": [
+        19,
+        159,
+        175
+      ],
+      "already_in_main_test": false,
+      "key": "9PAP_A",
+      "length": 211,
+      "res_min": 1,
+      "res_max": 212,
+      "seq": "IPEYVDWRQKGAVTPVKNQGSCGSWAFSAVVTIEGIIKIRTGNLNQYSEQELLDCDRRSYGCNGGYPWSALQLVAQYGIHYRNTYPYEGVQRYCRSREKGPYAAKTDGVRQVQPYNQGALLYSIANQPVSVVLQAAGKDFQLYRGGIFVGPCGNKVDHAVAAVGYGPNYILIKNSWGTGWGENGYIRIKRGTGNSYGVCGLYTSSFYPVKN",
+      "pdb_path": "d:\\lunwen\\\u7b2c\u4e09\u7bc7\\\u6570\u636e\\v4_formal\\hinge_stress\\pdbs\\9PAP.pdb",
+      "wt_evoef2_total": -961.15
+    },
+    {
+      "pdb_id": "4GCR",
+      "chain": "A",
+      "name": "GammaB_Crystallin",
+      "cath_topology": "Twin_GreekKey_BetaSandwich(2.60.40.150)",
+      "domain_a": [
+        [
+          1,
+          82
+        ]
+      ],
+      "domain_b": [
+        [
+          89,
+          174
+        ]
+      ],
+      "hinge_span": [
+        81,
+        90
+      ],
+      "core_sites": [
+        42,
+        68,
+        131,
+        157
+      ],
+      "already_in_main_test": false,
+      "key": "4GCR_A",
+      "length": 174,
+      "res_min": 1,
+      "res_max": 174,
+      "seq": "GKITFYEDRGFQGHCYECSSDCPNLQPYFSRCNSIRVDSGCWMLYERPNYQGHQYFLRRGDYPDYQQWMGFNDSIRSCRLIPQHTGTFRMRIYERDDFRGQMSEITDDCPSLQDRFHLTEVHSLNVLEGSWVLYEMPSYRGRQYLLRPGEYRRYLDWGAMNAKVGSLRRVMDFY",
+      "pdb_path": "d:\\lunwen\\\u7b2c\u4e09\u7bc7\\\u6570\u636e\\v4_formal\\hinge_stress\\pdbs\\4GCR.pdb",
+      "wt_evoef2_total": -807.86
+    },
+    {
+      "pdb_id": "1MZP",
+      "chain": "A",
+      "name": "Ribosomal_L1",
+      "cath_topology": "Ribosomal_L1_TwoDomain(3.40.50.1010 + 3.30.1330.10)",
+      "domain_a": [
+        [
+          1,
+          66
+        ],
+        [
+          161,
+          216
+        ]
+      ],
+      "domain_b": [
+        [
+          67,
+          160
+        ]
+      ],
+      "hinge_span": [
+        64,
+        70
+      ],
+      "core_sites": [
+        36,
+        54,
+        135,
+        164,
+        211
+      ],
+      "already_in_main_test": false,
+      "key": "1MZP_A",
+      "length": 213,
+      "res_min": 1,
+      "res_max": 217,
+      "seq": "MLADKESLIEALKLALSTEYNVKRNFTQSVEIILTFKGIDKKGDLKLREIVPLPKQPSKAKRVLVVPSSEQLEYAKKASPKVVITREELQKLQGQKRPVKKLARQNEWFLINQESALAGRILGPALGPRGKFPTPLPNTADISEYINRFKRSVLVKTKDQPQVQVFIGTEDKPEDLAENAIAVLNAIENKAKVETNLRNIYVKTTGKAVKVKR",
+      "pdb_path": "d:\\lunwen\\\u7b2c\u4e09\u7bc7\\\u6570\u636e\\v4_formal\\hinge_stress\\pdbs\\1MZP.pdb",
+      "wt_evoef2_total": -922.65
+    }
+  ]
+}

@@ -1,4 +1,3 @@
-import os
 """Generate and strictly audit Fig. 4 (v3, Nature/Nat. Commun. high-density multi-modality edition).
 
 4 complementary inferential panels (183 mm x 148 mm = 7.20 in x 5.83 in):
@@ -11,6 +10,8 @@ import os
 All 100% real data from phase4_4_formal_results.json; strict pass on all 4 nature-figure QA gates.
 """
 from __future__ import annotations
+
+import os
 
 import csv
 import json
@@ -28,7 +29,7 @@ from matplotlib.lines import Line2D
 from matplotlib.transforms import ScaledTranslation
 from scipy.stats import gaussian_kde
 
-SKILL_SCRIPTS = Path(r"C:\Users\26518\.gemini\config\plugins\nature-skills\skills\nature-figure\scripts")
+SKILL_SCRIPTS = Path(r"")
 if str(SKILL_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SKILL_SCRIPTS))
 

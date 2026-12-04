@@ -1,4 +1,3 @@
-import os
 """Phase 4.3: Scaled LoRA-SFT + LoRA-DPO Biophysical Repair Planner (8 Train Folds -> 15 MMseqs2-Unseen Test Folds).
 
 Includes:
@@ -9,6 +8,8 @@ Includes:
   - Strict truncation & NaN fail-fast assertions, safe for RTX 4060 8GB (~5.5 GiB peak)
 """
 from __future__ import annotations
+
+import os
 
 import gc
 import json

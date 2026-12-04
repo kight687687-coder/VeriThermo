@@ -1,0 +1,314 @@
+[
+  {
+    "pdb": "1CLL_A",
+    "name": "Calmodulin",
+    "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 4.865176032915607,
+    "best_at_16": 6.740520292102634,
+    "best_at_24": 6.740520292102634,
+    "best_muts": [
+      "D50K",
+      "S81R",
+      "A88L",
+      "E114W"
+    ],
+    "best_metrics": {
+      "reward": 6.740520292102634,
+      "evoef2_stab": 9.200000000000045,
+      "mpnn_llr": 1.0469147264957428,
+      "hydro_surf": 1.6396531385982749,
+      "vdw_clash": -0.13999999999998636,
+      "min_ca_dist": 11.088604095466511
+    },
+    "tmpnn_d_epi_stab": 2.6949
+  },
+  {
+    "pdb": "1CLL_A",
+    "name": "Calmodulin",
+    "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M3_Evo_GA",
+    "best_at_8": 13.950000000000045,
+    "best_at_16": 14.305027133037623,
+    "best_at_24": 14.610000000000014,
+    "best_muts": [
+      "D50E",
+      "A73Q",
+      "S81K",
+      "H107D"
+    ],
+    "best_metrics": {
+      "reward": 14.610000000000014,
+      "evoef2_stab": 14.610000000000014,
+      "mpnn_llr": 1.7324144840240479,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.4200000000000017,
+      "min_ca_dist": 12.807707322772934
+    },
+    "tmpnn_d_epi_stab": 0.6657
+  },
+  {
+    "pdb": "1CLL_A",
+    "name": "Calmodulin",
+    "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 12.550000000000068,
+    "best_at_16": 12.550000000000068,
+    "best_at_24": 16.350000000000023,
+    "best_muts": [
+      "L4M",
+      "D50K",
+      "E87R",
+      "D122K"
+    ],
+    "best_metrics": {
+      "reward": 16.350000000000023,
+      "evoef2_stab": 16.350000000000023,
+      "mpnn_llr": 0.9168272316455841,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.8900000000000006,
+      "min_ca_dist": 23.031555997926404
+    },
+    "tmpnn_d_epi_stab": 1.6604
+  },
+  {
+    "pdb": "1CLL_A",
+    "name": "Calmodulin",
+    "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+    "mode": "solubility_preserving",
+    "seed": 7,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 13.840000000000032,
+    "best_at_16": 15.740000000000009,
+    "best_at_24": 15.82000000000005,
+    "best_muts": [
+      "D50K",
+      "S81R",
+      "H107E",
+      "D122K"
+    ],
+    "best_metrics": {
+      "reward": 15.82000000000005,
+      "evoef2_stab": 15.82000000000005,
+      "mpnn_llr": 1.818281501531601,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.8700000000000045,
+      "min_ca_dist": 13.036781462624734
+    },
+    "tmpnn_d_epi_stab": 1.9128
+  },
+  {
+    "pdb": "1CLL_A",
+    "name": "Calmodulin",
+    "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 4.865176032915607,
+    "best_at_16": 6.740520292102634,
+    "best_at_24": 6.800520292102579,
+    "best_muts": [
+      "D50K",
+      "A88L",
+      "T110E",
+      "E114W"
+    ],
+    "best_metrics": {
+      "reward": 6.800520292102579,
+      "evoef2_stab": 9.259999999999991,
+      "mpnn_llr": 0.9097273647785187,
+      "hydro_surf": 1.6396531385982749,
+      "vdw_clash": -0.0899999999999892,
+      "min_ca_dist": 4.880799002118238
+    },
+    "tmpnn_d_epi_stab": 2.1819
+  },
+  {
+    "pdb": "1CLL_A",
+    "name": "Calmodulin",
+    "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M3_Evo_GA",
+    "best_at_8": 12.330000000000041,
+    "best_at_16": 12.330000000000041,
+    "best_at_24": 14.600000000000023,
+    "best_muts": [
+      "E11K",
+      "A73E",
+      "T79E",
+      "D122K"
+    ],
+    "best_metrics": {
+      "reward": 14.600000000000023,
+      "evoef2_stab": 14.600000000000023,
+      "mpnn_llr": 1.4977327585220337,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.1099999999999994,
+      "min_ca_dist": 9.910703887564875
+    },
+    "tmpnn_d_epi_stab": 1.1803
+  },
+  {
+    "pdb": "1CLL_A",
+    "name": "Calmodulin",
+    "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 11.509999999999991,
+    "best_at_16": 13.600000000000023,
+    "best_at_24": 14.030000000000086,
+    "best_muts": [
+      "D50K",
+      "D78E",
+      "E84K",
+      "H107D"
+    ],
+    "best_metrics": {
+      "reward": 14.030000000000086,
+      "evoef2_stab": 14.030000000000086,
+      "mpnn_llr": 1.363207072019577,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.46000000000000796,
+      "min_ca_dist": 9.990680285578629
+    },
+    "tmpnn_d_epi_stab": 1.1215
+  },
+  {
+    "pdb": "1CLL_A",
+    "name": "Calmodulin",
+    "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+    "mode": "solubility_preserving",
+    "seed": 19,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 13.680000000000064,
+    "best_at_16": 17.440000000000055,
+    "best_at_24": 17.440000000000055,
+    "best_muts": [
+      "D50K",
+      "D80R",
+      "H107E",
+      "D122K"
+    ],
+    "best_metrics": {
+      "reward": 17.440000000000055,
+      "evoef2_stab": 17.440000000000055,
+      "mpnn_llr": 1.7404629290103912,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.75,
+      "min_ca_dist": 13.036781462624734
+    },
+    "tmpnn_d_epi_stab": 1.8494
+  },
+  {
+    "pdb": "1CLL_A",
+    "name": "Calmodulin",
+    "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M1_TopK_Stacking",
+    "best_at_8": 4.865176032915607,
+    "best_at_16": 8.568293181531185,
+    "best_at_24": 8.568293181531185,
+    "best_muts": [
+      "D50K",
+      "M71W",
+      "D80R",
+      "D122L"
+    ],
+    "best_metrics": {
+      "reward": 8.568293181531185,
+      "evoef2_stab": 12.210000000000036,
+      "mpnn_llr": 1.4377667009830475,
+      "hydro_surf": 2.4278045456459,
+      "vdw_clash": 0.75,
+      "min_ca_dist": 14.343723434960657
+    },
+    "tmpnn_d_epi_stab": 2.3513
+  },
+  {
+    "pdb": "1CLL_A",
+    "name": "Calmodulin",
+    "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M3_Evo_GA",
+    "best_at_8": 11.960000000000036,
+    "best_at_16": 12.740000000000009,
+    "best_at_24": 15.080000000000041,
+    "best_muts": [
+      "D80Q",
+      "E87K",
+      "T110E",
+      "D122K"
+    ],
+    "best_metrics": {
+      "reward": 15.080000000000041,
+      "evoef2_stab": 15.080000000000041,
+      "mpnn_llr": 1.1588488519191742,
+      "hydro_surf": 0.0,
+      "vdw_clash": 0.6700000000000017,
+      "min_ca_dist": 10.616638965919462
+    },
+    "tmpnn_d_epi_stab": 1.6373
+  },
+  {
+    "pdb": "1CLL_A",
+    "name": "Calmodulin",
+    "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M6_PLM_MCMC",
+    "best_at_8": 10.57000000000005,
+    "best_at_16": 12.840000000000032,
+    "best_at_24": 15.190000000000055,
+    "best_muts": [
+      "T34E",
+      "D50K",
+      "S81Y",
+      "D122Q"
+    ],
+    "best_metrics": {
+      "reward": 15.190000000000055,
+      "evoef2_stab": 15.190000000000055,
+      "mpnn_llr": 1.0238616466522217,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.5700000000000074,
+      "min_ca_dist": 15.768010489288127
+    },
+    "tmpnn_d_epi_stab": 1.5523
+  },
+  {
+    "pdb": "1CLL_A",
+    "name": "Calmodulin",
+    "cath_topology": "EF_Hand_Orthogonal_Bundle(1.10.238.10)",
+    "mode": "solubility_preserving",
+    "seed": 43,
+    "method": "M5_VeriThermo_Exact",
+    "best_at_8": 12.769999999999982,
+    "best_at_16": 16.75,
+    "best_at_24": 16.75,
+    "best_muts": [
+      "A73E",
+      "S81K",
+      "T110E",
+      "D122K"
+    ],
+    "best_metrics": {
+      "reward": 16.75,
+      "evoef2_stab": 16.75,
+      "mpnn_llr": 1.75631183385849,
+      "hydro_surf": 0.0,
+      "vdw_clash": 1.1799999999999926,
+      "min_ca_dist": 12.807707322772934
+    },
+    "tmpnn_d_epi_stab": 1.4631
+  }
+]

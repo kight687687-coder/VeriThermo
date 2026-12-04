@@ -1,6 +1,7 @@
-import os
 """Step 2: Evaluate Frozen Qwen3-1.7B vs LoRA-SFT Qwen3-1.7B on Neuro-Symbolic Contract Compilation (RTX 4060 8GB)."""
 from __future__ import annotations
+
+import os
 
 import json
 import math

@@ -1,10 +1,11 @@
-import os
 """Classify 1CA2_A into exact TEH 2.0 5 microenvironments (E0-E4) + 6.0 A catalytic shell and render via UCSF ChimeraX 1.12.
 
 Outputs a transparent-background, supersample-4 PNG (`1CA2_A_microenv_transparent.png`) for
 inline data-URI embedding inside New Fig. 1 (v3) editable vector SVG.
 """
 from __future__ import annotations
+
+import os
 
 import json
 import shutil
@@ -18,7 +19,7 @@ from PIL import Image
 ROOT = Path(os.environ.get("VERITHERMO_ROOT", Path(__file__).resolve().parents[2]))
 PDB_IN = ROOT / "结果" / "v4_formal" / "evoef2_cache" / "1CA2_A" / "1CA2_A_clean.pdb"
 OUT_DIR = ROOT / "论文材料" / "figures_v3" / "07_raw_assets" / "chimerax_1ca2"
-ASCII_TMP = Path(r"C:\Users\26518\AppData\Local\Temp\chimerax_1ca2")
+ASCII_TMP = Path(r"")
 CHIMERAX_BIN = Path(r"C:\Program Files\ChimeraX 1.12\bin\ChimeraX-console.exe")
 
 CORE_SITES = [94, 96, 119, 199]

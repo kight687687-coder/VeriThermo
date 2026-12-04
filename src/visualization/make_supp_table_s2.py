@@ -1,6 +1,7 @@
-import os
 """Generate Supplementary Table S2 (CSV & Markdown) from Phase 4.4 and Phase 4.5 JSONs."""
 from __future__ import annotations
+
+import os
 
 import csv
 import json

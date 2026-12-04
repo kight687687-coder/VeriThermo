@@ -1,4 +1,3 @@
-import os
 """Task B — Step 3 Stop-Loss Pilot: Trajectory Distillation (LoRA-SFT + LoRA-DPO) on Qwen3-1.7B (RTX 4060 8GB).
 
 Train proteins (3 folds): 2LZM, 1BNI, 2RN2
@@ -9,6 +8,8 @@ choose the highest-real-physics-reward biophysical repair action among 4 shuffle
 Compares: Random vs Frozen Qwen3-1.7B vs LoRA-SFT Qwen3-1.7B vs LoRA-SFT+DPO Qwen3-1.7B vs Programmatic TEH 2.0 Heuristic vs Oracle.
 """
 from __future__ import annotations
+
+import os
 
 import gc
 import json
